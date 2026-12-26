@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="230" viewBox="0 0 1120 230" role="img" aria-labelledby="t"><title id="t">Paper Reader • PDF</title><g font-family="Arial, Helvetica, sans-serif"><defs><linearGradient id="back" x2="1" y2="0.25"><stop stop-color="#0C2135"/><stop offset="0.66" stop-color="#123850"/><stop offset="1" stop-color="#075858"/></linearGradient></defs><rect x="0" y="0" width="1120" height="230" rx="22" fill="url(#back)" /><g transform="translate(46 56) scale(.46)"><defs>
+    <linearGradient id="navy" x2="0" y2="1">
+      <stop stop-color="#193e5f"/>
+      <stop offset="1" stop-color="#0c2238"/>
+    </linearGradient>
+    <linearGradient id="cover" x2="0" y2="1">
+      <stop stop-color="#69e7d2"/>
+      <stop offset="1" stop-color="#29b9b1"/>
+    </linearGradient>
+    <linearGradient id="left">
+      <stop stop-color="#f6fffe"/>
+      <stop offset=".66" stop-color="#d4f7f4"/>
+      <stop offset="1" stop-color="#91dcd9"/>
+    </linearGradient>
+    <linearGradient id="right">
+      <stop stop-color="#c6edec"/>
+      <stop offset=".38" stop-color="#f7fffd"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <linearGradient id="gold" x2="0" y2="1">
+      <stop stop-color="#ffcf51"/>
+      <stop offset="1" stop-color="#ff9929"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="58" fill="url(#navy)"/>
+  <path fill="url(#cover)" d="M24 86Q24 80 30 80H226Q232 80 232 86V190Q232 197 225 197C192 193 163 196 135 211Q128 215 121 211C93 196 64 193 31 197Q24 197 24 190Z"/>
+  <path fill="#11354c" d="M35 70H221V181Q221 187 215 186C183 182 156 186 128 203C100 186 73 182 41 186Q35 187 35 181Z"/>
+  <path fill="url(#left)" d="M44 58Q44 53 49 52C77 47 104 55 124 70V190C102 177 77 173 49 176Q44 177 44 171Z"/>
+  <path fill="url(#right)" d="M212 58Q212 53 207 52C179 47 152 55 132 70V190C154 177 179 173 207 176Q212 177 212 171Z"/>
+  <path fill="url(#gold)" d="M161 54Q177 49 192 51V127L176.5 115L161 130Z"/>
+</g><text x="196" y="105" fill="#FFFFFF" font-size="60" font-weight="700" text-anchor="start" letter-spacing="-1.9">Paper Reader</text><text x="198" y="151" fill="#CDF4EE" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0">A PDF reader for Windows and Linux</text><g stroke="#86DFD6" stroke-opacity=".16" fill="none"><circle cx="944" cy="130" r="154"/><circle cx="944" cy="130" r="189"/><circle cx="944" cy="130" r="224"/><circle cx="944" cy="130" r="259"/></g><g transform="translate(834 18) rotate(11 95 111)"><rect x="0" y="0" width="194" height="254" rx="11" fill="#4BBCAF" /><rect x="18" y="18" width="156" height="217" rx="6" fill="#AEE6DD" /></g><g transform="translate(778 34) rotate(-9 100 120)"><rect x="0" y="0" width="207" height="274" rx="12" fill="#F6FEFF" /><rect x="22" y="24" width="96" height="7" rx="3" fill="#087A72" /><rect x="22" y="43" width="140" height="14" rx="4" fill="#123850" /><rect x="22" y="63" width="112" height="14" rx="4" fill="#123850" /><rect x="22" y="100" width="153" height="5" rx="2" fill="#506E7C" /><rect x="18" y="112" width="163" height="15" rx="2" fill="#FFDE81" /><rect x="22" y="117" width="146" height="5" rx="2" fill="#506E7C" /><rect x="22" y="134" width="162" height="5" rx="2" fill="#506E7C" /><rect x="22" y="151" width="106" height="5" rx="2" fill="#506E7C" /><rect x="22" y="168" width="152" height="5" rx="2" fill="#506E7C" /><rect x="22" y="185" width="142" height="5" rx="2" fill="#506E7C" /><rect x="164" y="0" width="20" height="49" rx="0" fill="#FFBA41" /><path fill="#FFBA41" d="M164 48v14l10-8 10 8V48z"/></g><rect x="919" y="108" width="148" height="55" rx="13" fill="#08675F" /><rect x="916" y="104" width="148" height="55" rx="13" fill="#8DF0D9" /><path d="M942 157v14l18-14" fill="#8DF0D9"/><text x="990" y="139" fill="#0F3A42" font-size="23" font-weight="700" text-anchor="middle" letter-spacing="0">[1  ·  p. 7]</text></g></svg>

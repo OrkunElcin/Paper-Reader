@@ -39,11 +39,13 @@ Click any screenshot to enlarge it. The examples use fictional practice document
 
 ## Benchmark
 
-We compared **Paper Reader 2.1.4 and Foxit PDF Reader 2026.2.2** on the same Windows 11 PC. Paper Reader showed the first page sooner in both tests. Foxit opened its window sooner and used less RAM.
+We opened the same 11-page article three times each in **Paper Reader 2.1.4** and **one paid PDF editor** on a Windows 11 PC. Paper Reader was already running in the system tray. The editor started a new process each time.
 
-[![First page, RAM, first window and CPU time for four-page and 80-page PDFs](media/comparison.svg)](benchmarks/README.md)
+[![RAM over the first 25 seconds. The editor’s updater briefly used about 2 GiB. Both apps used about 92 MiB at 25 seconds.](media/installed.svg)](benchmarks/README.md)
 
-Each value is the median of eight launches. The two apps used different window sizes. No AI model was loaded for the benchmark. [See every run and how we measured it](benchmarks/README.md) · [Raw CSV](benchmarks/windows-2.1.4.csv)
+Median time to the first window was **0.77 seconds** for Paper Reader and **6.36 seconds** for the editor. The editor’s updater briefly used about 2 GiB. **At 25 seconds both apps used about 92 MiB** including their helpers.
+
+[Method and results](benchmarks/README.md) · [All six launches](benchmarks/installed-trials.csv) · [Separate test with 4- and 80-page samples](benchmarks/synthetic.md)
 
 ## Try it with a paper
 

@@ -1,44 +1,43 @@
-[← Paper Reader](../README.md) · [Türkçe](README.tr.md) · [Raw measurements](windows-2.1.4.csv)
+[← Paper Reader](../README.md) · [Türkçe](README.tr.md) · [Six launches](installed-trials.csv) · [Memory and CPU samples](installed-timeline.csv)
 
-# Paper Reader vs Foxit PDF Reader
+# Opening an 11-page PDF on Windows
 
-**Windows 11 · 26 December 2026**<br>
-We tested two synthetic PDFs on one PC. The four-page report contains vector plots. The 80-page atlas embeds a different JPEG on every page.
+**26 December 2026** · Windows 11 Pro · Intel Core Ultra 7 155H · 16 GB RAM
 
-![Median launch time, memory and CPU](../media/comparison.svg)
+We opened one article in **Paper Reader 2.1.4** and **one paid PDF editor**. Paper Reader was already running in the system tray. The editor started a new process on each launch. This comparison reflects that setup on one PC. Results can change with startup settings, background tasks and update schedules.
 
-## Results
+![Private RAM over 25 seconds, including the editor’s temporary update process](../media/installed.svg)
 
-Each cell is the median of eight launches. The first window can appear before any part of the PDF is visible.
+## What used the memory?
 
-| PDF | Reader | Window | Page one | RAM | CPU |
-|---|---|---:|---:|---:|---:|
-| 4 pages | Paper Reader | 0.54 s | 1.29 s | 86.7 MiB | 1.30 s |
-| 4 pages | Foxit PDF Reader | 0.44 s | 1.77 s | 67.9 MiB | 1.44 s |
-| 80 pages | Paper Reader | 0.59 s | 1.60 s | 127.0 MiB | 1.56 s |
-| 80 pages | Foxit PDF Reader | 0.42 s | 1.76 s | 73.6 MiB | 1.66 s |
+The editor’s updater ran for a median of 11.66 seconds. Its memory use exceeded 1 GiB for about 10 seconds and peaked near 2 GiB. The editor’s main process peaked at 93.6 MiB. At 25 seconds, **both apps used about 92 MiB** including helpers.
 
-![All first page measurements](../media/spread.svg)
+Each value below is the median of three launches. A window can appear before the first page is readable.
 
-The dots show individual launches. Only horizontal position encodes time. We sampled at roughly 50 ms intervals, so small differences may be measurement noise. The results are specific to this PC.
+| Metric | Paper Reader 2.1.4 | Paid PDF editor |
+|---|---:|---:|
+| First window | 0.77 s | 6.36 s |
+| Filename in window title | 0.77 s | 7.80 s |
+| Peak RAM, main process | 70.2 MiB | 93.6 MiB |
+| Peak RAM, including helpers | 92.0 MiB | 2,134.8 MiB |
+| Total RAM at 10 s | 91.9 MiB | 2,134.1 MiB |
+| Main process RAM at 25 s | 70.2 MiB | 89.4 MiB |
+| Total RAM at 25 s | 92.0 MiB | 92.0 MiB |
+| CPU time over 10 s, including helpers | 0.92 s | 11.05 s |
+| CPU time over 25 s, including helpers | 3.28 s | 21.09 s |
 
-## How we tested
+## How to read the results
 
-- **System.** Windows 11 Pro 10.0.26300, Intel Core Ultra 7 155H, 16 GB RAM. Paper Reader 2.1.4 x64 and Foxit PDF Reader 2026.2.2.39862 x64 ran from separate folders extracted from their respective release packages. This excludes installers, file association handling and update services.
-- **Sequence.** We warmed up each reader and file pair once, then measured eight launches per pair, alternating reader order. Each launch started a new process with the PDF path as an argument. Windows file caches stayed warm. Round 0 in the CSV is the excluded warm-up.
-- **Window.** Timing began just before process creation. We recorded the first visible, titled window at least 600 × 400 pixels in size.
-- **Page one.** We sampled each window on a separate Windows desktop until all three colored bars near the top of page one appeared in order. This measures the first visible page content. It does not measure full document indexing or time to interaction.
-- **RAM.** At 10 seconds we summed unique resident memory (USS in MiB) for the app and its live child processes, including the Paper Reader shortcut helper. The CSV also reports working set, which can double-count shared pages, and private committed memory.
-- **CPU.** Cumulative user and kernel CPU seconds for the process tree over the first 10 seconds. This is time spent on the processor, distinct from elapsed time.
-- **Scope.** Each reader used its own opening layout and zoom. Window sizes were 2640 × 1624 for Paper Reader and 2160 × 1241 for Foxit. Different drawing areas and background helpers can affect the numbers. Model preloading and the initial glossary download were off in Paper Reader. We did not run AI tasks, OCR, translation, scrolling or battery tests. These results should not be generalized to other hardware or operating systems.
+- **Launch.** In each round we used File Explorer’s **Open with** menu, first for the editor and then for Paper Reader. We opened the same 3.98 MiB PDF, kept each app’s usual layout and closed its window between launches. We started timing when we selected the app. We did not run chat, translation or OCR tasks.
+- **First page.** Screen capture confirmed readable content by 1.04, 1.22 and 1.18 seconds for Paper Reader and by 9.44 seconds for the editor in round two. Two editor captures failed. Capture time includes recording overhead, so we report no first-page speed ratio.
+- **RAM.** We sampled private working sets about every 51 ms. Total RAM sums the main app and its active helpers at the same instant. Paper Reader includes the tray and background helpers. The editor includes the update service and updater. Standalone model servers are excluded. Each peak is the highest simultaneous total in a run. The line chart uses the median of the nearest samples at 50 ms intervals.
+- **CPU.** We added the user and kernel CPU time used during the stated interval across processes and cores. CPU seconds can exceed elapsed seconds. Very short processes may fall between samples.
+- **Background activity.** An editor process from round two continued running after its window closed. It may have influenced later timings. We recorded its RAM separately in `prior_editor_excluded_mib` and excluded its RAM and CPU from the third launch.
 
-## Try the same files
+## Data and a separate test
 
-[Open the CSV](windows-2.1.4.csv). Window and page times are in milliseconds, CPU time in seconds and memory in MiB. The column `sample_s` records the elapsed time of the resource sample.
+[Launch records](installed-trials.csv) · [Time series](installed-timeline.csv) · [Sample PDF test](synthetic.md)
 
-- [brief.pdf](https://raw.githubusercontent.com/OrkunElcin/Paper-Reader/main/benchmarks/brief.pdf) · 39 KB<br>
-  SHA-256 `1bd27d9a1b76421f5d73581939fc524bb400876bd8af2126558231cb1db64822`
-- [atlas.pdf](https://raw.githubusercontent.com/OrkunElcin/Paper-Reader/main/benchmarks/atlas.pdf) · 20.16 MB<br>
-  SHA-256 `fcca4d86ce8d66111e2206ff8acd1445df9ee2b01567fd1c23e15a19caffb6ae`
+In the CSV files, E identifies the editor and P identifies Paper Reader. Negative times mark the baseline just before selection. An empty page capture field means we could not confirm the time visually.
 
-[Paper Reader 2.1.4](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v2.1.4) · [Foxit PDF Reader](https://www.foxit.com/pdf-reader/)
+The [separate test with 4- and 80-page PDFs](synthetic.md) starts both readers as new processes and excludes update services. It uses a different comparison product. The two tests measure different scenarios.

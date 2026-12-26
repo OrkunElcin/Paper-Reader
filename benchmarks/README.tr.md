@@ -1,44 +1,43 @@
-[← Paper Reader](../README.tr.md) · [English](README.md) · [Ölçüm verileri](windows-2.1.4.csv)
+[← Paper Reader](../README.tr.md) · [English](README.md) · [Altı açılış](installed-trials.csv) · [Bellek ve işlemci ölçümleri](installed-timeline.csv)
 
-# Paper Reader ve Foxit PDF Reader karşılaştırması
+# Windows’ta 11 sayfalık bir PDF açmak
 
-**Windows 11 · 26 Aralık 2026**<br>
-Paper Reader ekibi aynı bilgisayarda iki dosya açtı. Dört sayfalık raporda vektör çizimler, 80 sayfalık belgede her sayfada farklı bir JPEG görsel var. İki PDF de bu test için üretildi.
+**26 Aralık 2026** · Windows 11 Pro · Intel Core Ultra 7 155H · 16 GB RAM
 
-![Ortanca açılış süresi, bellek ve işlemci kullanımı](../media/comparison-tr.svg)
+Aynı makaleyi **Paper Reader 2.1.4** ve **bir ücretli PDF editörü** ile açtık. Paper Reader sistem tepsisinde hazırdı. Editör her açılışta yeni bir işlem başlattı. Sonuçlar bu bilgisayardaki kurulum için geçerli. Başlangıç ayarları, arka plan görevleri ve güncelleme zamanları sonuçları etkileyebilir.
 
-## Sonuçlar
+![Editörün geçici güncelleme işlemi dâhil ilk 25 saniyedeki özel RAM kullanımı](../media/installed-tr.svg)
 
-Her değer sekiz açılışın ortancasıdır. İki programın da ilk penceresi, belgenin ilk sayfasından önce görünebilir.
+## Belleği hangi işlem kullandı?
 
-| PDF | Okuyucu | İlk pencere | İlk sayfa | RAM | İşlemci |
-|---|---|---:|---:|---:|---:|
-| 4 sayfa | Paper Reader | 0,54 sn | 1,29 sn | 86,7 MiB | 1,30 sn |
-| 4 sayfa | Foxit PDF Reader | 0,44 sn | 1,77 sn | 67,9 MiB | 1,44 sn |
-| 80 sayfa | Paper Reader | 0,59 sn | 1,60 sn | 127,0 MiB | 1,56 sn |
-| 80 sayfa | Foxit PDF Reader | 0,42 sn | 1,76 sn | 73,6 MiB | 1,66 sn |
+Ücretli editörün güncelleyicisi üç turda 11,38 ile 12,23 saniye arasında çalıştı. Her turda yaklaşık 10 saniye boyunca 1 GiB’nin üzerinde RAM kullandı ve 2 GiB’ye yaklaştı. Editörün ana işleminde tepe değerlerin ortancası 93,6 MiB oldu. **25. saniyede iki uygulama da yardımcılarıyla birlikte yaklaşık 92 MiB kullandı.**
 
-![İlk sayfanın tüm açılış süreleri](../media/spread-tr.svg)
+Tablodaki her değer üç açılışın ortancasıdır. İlk pencere, PDF okunabilir hâle gelmeden önce görünebilir.
 
-Süreler tek bir bilgisayara ait. Yuvarlama iki ondalık basamağa yapıldı. Ölçümler yaklaşık 50 ms aralıkla alındığı için küçük farklara fazla anlam yüklemeyin. Noktaların yatay konumu süreyi gösterir.
+| Ölçüm | Paper Reader 2.1.4 | Ücretli PDF editörü |
+|---|---:|---:|
+| İlk pencere | 0,77 sn | 6,36 sn |
+| Dosya adının pencere başlığında görünmesi | 0,77 sn | 7,80 sn |
+| Ana işlemin en yüksek RAM kullanımı | 70,2 MiB | 93,6 MiB |
+| Yardımcılarla en yüksek RAM kullanımı | 92,0 MiB | 2.134,8 MiB |
+| 10. saniyede toplam RAM | 91,9 MiB | 2.134,1 MiB |
+| 25. saniyede ana işlemin RAM kullanımı | 70,2 MiB | 89,4 MiB |
+| 25. saniyede toplam RAM | 92,0 MiB | 92,0 MiB |
+| İlk 10 saniyede toplam işlemci süresi | 0,92 sn | 11,05 sn |
+| İlk 25 saniyede toplam işlemci süresi | 3,28 sn | 21,09 sn |
 
 ## Ölçüm yöntemi
 
-- **Ortam.** Windows 11 Pro 10.0.26300, Intel Core Ultra 7 155H, 16 GB RAM. Paper Reader 2.1.4 x64 ve Foxit PDF Reader 2026.2.2.39862 x64, resmi kurulum paketlerinden ayrı klasörlere çıkarıldı. Kurulum sihirbazı, dosya ilişkilendirmeleri ve güncelleme servisleri ölçümün dışında.
-- **Sıra.** Her okuyucu ve dosya eşleşmesi için önce bir ısınma turu yapıldı. Ardından her eşleşme sekiz kez ölçüldü. Uygulama sırası değiştirildi. Her açılış yeni bir işlemle başladı. Windows dosya önbelleği temizlenmedi. CSV’de 0 numaralı tur ısınmadır ve grafiklere dahil edilmedi.
-- **İlk pencere.** Sayaç, PDF yolu verilerek program başlatılmadan hemen önce başladı. Başlıklı, görünür ve en az 600 × 400 piksel olan ilk pencere kaydedildi.
-- **İlk sayfa.** Ayrı bir Windows masaüstünde pencere görüntüsü örneklendi. İlk sayfanın üstündeki üç renkli şerit doğru sırada göründüğünde süre kaydedildi. Bu süre tüm sayfaların işlendiği veya programın etkileşime hazır olduğu anlamına gelmez.
-- **RAM.** Başlangıçtan 10 saniye sonra uygulamaya ve açık alt işlemlerine ait, başka işlemlerle paylaşılmayan fiziksel belleğin toplamı ölçüldü (USS, MiB). Paper Reader’ın kısayol yardımcısı dahildir. CSV’de paylaşılan sayfaları da sayabilen çalışma kümesi ve ayrılmış özel bellek ayrı sütunlardadır.
-- **İşlemci.** İlk 10 saniyede işlem ağacının kullanıcı ve çekirdek modlarında tükettiği toplam işlemci süresidir. Birimi saniyedir.
-- **Kapsam.** Programların kendi pencere boyutları ve yakınlaştırma ayarları kullanıldı. Paper Reader 2640 × 1624, Foxit 2160 × 1241 pikselde açıldı. Çizilen alan ve yardımcı işlemler sonuçları etkileyebilir. Paper Reader’da model ön yüklemesi ve ilk açılış sözlük indirmesi kapalıydı. Yapay zekâ, OCR, çeviri, kaydırma veya pil tüketimi test edilmedi. Bunlar diğer bilgisayarlar ve işletim sistemleri için hız garantisi vermez.
+- **Açılış.** Her turda Dosya Gezgini’nde **Birlikte aç** menüsünden önce editörü, sonra Paper Reader’ı seçtik. Aynı 3,98 MiB boyutundaki PDF’yi uygulamaların kendi görünüm ayarlarıyla açtık. Açılışlar arasında pencereyi kapattık. Süreyi uygulama seçildiğinde başlattık. Sohbet, çeviri ve OCR çalıştırmadık.
+- **İlk sayfa.** Paper Reader’da ilk sayfanın okunabildiğini 1,04, 1,22 ve 1,18 saniye içinde doğruladık. Editörde ikinci turda 9,44 saniye içinde doğruladık. Diğer iki turda editörün ekran görüntüsü alınamadı. Bu süreler görüntüyü kaydetme gecikmesini de içerdiği için ilk sayfa hızına ilişkin bir oran vermiyoruz.
+- **Bellek.** Yaklaşık 51 milisaniyede bir her işlemin kendine özel fiziksel belleğini ölçtük. Paper Reader’ın tepsi ve arka plan yardımcılarını, editörün güncelleme hizmetini ve güncelleyicisini kendi uygulamalarının toplamlarına kattık. Haricî model sunucularını ayrı tuttuk. Her turdaki en yüksek değer, aynı anda çalışan işlemlerin toplamından hesaplandı. Grafikte 50 milisaniye arayla en yakın ölçümlerin ortancası gösteriliyor.
+- **İşlemci.** Belirtilen zaman aralığında süreçlerin kullanıcı ve çekirdek modlarında harcadıkları işlemci sürelerini topladık. Birden çok çekirdek çalıştığında bu toplam geçen süreden uzun olabilir. Çok kısa işlemler iki örnek arasına denk gelebilir.
+- **Arka plan.** İkinci turda editörün bir işlemi pencere kapandıktan sonra da çalıştı. Bu durum sonraki süreleri etkilemiş olabilir. Önceki işlemin belleğini `prior_editor_excluded_mib` sütununda gösterdik. Bu işlemin RAM ve işlemci tüketimini üçüncü açılışın toplamına katmadık.
 
-## Aynı dosyalarla deneyin
+## Veriler ve diğer test
 
-[CSV dosyasını açın](windows-2.1.4.csv). Süreler milisaniye, işlemci süresi saniye ve bellek MiB cinsindendir. Ölçümün yapıldığı an `sample_s` sütunundadır.
+[Açılış kayıtları](installed-trials.csv) · [Zaman serisi](installed-timeline.csv) · [Örnek PDF testi](synthetic.tr.md)
 
-- [brief.pdf](https://raw.githubusercontent.com/OrkunElcin/Paper-Reader/main/benchmarks/brief.pdf) · 39 KB<br>
-  SHA-256 `1bd27d9a1b76421f5d73581939fc524bb400876bd8af2126558231cb1db64822`
-- [atlas.pdf](https://raw.githubusercontent.com/OrkunElcin/Paper-Reader/main/benchmarks/atlas.pdf) · 20.16 MB<br>
-  SHA-256 `fcca4d86ce8d66111e2206ff8acd1445df9ee2b01567fd1c23e15a19caffb6ae`
+CSV dosyalarında E editörü, P ise Paper Reader’ı gösterir. Eksi zaman değerleri seçimden hemen önceki ölçümdür. Sayfa görüntüsü süresinin boş olması, sürenin görsel olarak doğrulanamadığını belirtir.
 
-[Paper Reader 2.1.4](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v2.1.4) · [Foxit PDF Reader](https://www.foxit.com/pdf-reader/)
+[4 ve 80 sayfalık örneklerle yapılan ayrı testte](synthetic.tr.md) her iki okuyucu da yeni bir işlem başlattı. O testte farklı bir PDF okuyucu kullandık ve güncelleme hizmetlerini ölçüm dışında tuttuk. İki test farklı kullanım koşullarını gösteriyor.

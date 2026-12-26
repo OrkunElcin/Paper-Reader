@@ -16,34 +16,36 @@
 
 Paketlerde doğrulanmış yayıncı imzası yok. Önceki GitHub hesabından yüklediysen güncellemeleri yeni adresten almak için bu paketi bir kez elle kur. Bu sürümün macOS paketi henüz hazır değil.
 
-[![Paper Reader ile PDF okuma, bölüm başlıkları ve sohbet paneli](media/reader-tr.png)](media/reader-tr.png)
+[![Paper Reader ile PDF okuma, bölüm başlıkları ve sohbet paneli](media/reader.png)](media/reader.png)
 
 ## Özellikler
 
 | PDF’ye not ekle | Kaynağı kontrol et |
 | :--- | :--- |
-| [![Mavi çerçeveyle işaretlenmiş tablo ve not](media/annotation-tr.png)](media/annotation-tr.png) | [![Örnek sorunun ilk sayfadaki kaynak metni](media/source-tr.png)](media/source-tr.png) |
+| [![Mavi çerçeveyle işaretlenmiş tablo ve not](media/annotation.png)](media/annotation.png) | [![Örnek sorunun ilk sayfadaki kaynak metni](media/source.png)](media/source.png) |
 | Bir cümleyi vurgula, tabloyu çerçeve içine al veya sayfanın üzerine not yaz. | Sorunu sorup sayfa bağlantısını aç. Burada **Yalnızca kaynak alıntıları** seçeneğiyle model kullanmadan ilgili paragraf bulundu. |
 
 | Seçili metni çevir | Teknik terimleri karşılaştır |
 | :--- | :--- |
-| [![Çevrimdışı çeviride 80 °C ve 65 °C değerleri](media/translate-tr.png)](media/translate-tr.png) | [![Creep ve creep resistance için Türkçe karşılıklar](media/glossary-tr.png)](media/glossary-tr.png) |
+| [![Çevrimdışı çeviride 80 °C ve 65 °C değerleri](media/translate.png)](media/translate.png) | [![Creep ve creep resistance için Türkçe karşılıklar](media/glossary.png)](media/glossary.png) |
 | Başka bir uygulamada metni seçip Windows veya Linux X11’de **Ctrl + sağ tık** kullan. Çevrimdışı İngilizce-Türkçe çeviri pakete dahildir. | İngilizce ve Türkçe karşılıkları yan yana gör. Yerleşik 5.033 terimde internetsiz arama yapabilirsin. [Sözlük kaynakları](GUIDE.md#technical-glossary) |
 
 | Taranmış belgeyi gece modunda oku | Modelini seç |
 | :--- | :--- |
-| [![Gece modunda Türkçe ve İngilizce OCR ayarları](media/night-tr.png)](media/night-tr.png) | [![Yerel model ve bulut seçenekleri](media/models-tr.png)](media/models-tr.png) |
+| [![Gece modunda Türkçe ve İngilizce OCR ayarları](media/night.png)](media/night.png) | [![Yerel model ve bulut seçenekleri](media/models.png)](media/models.png) |
 | Optik karakter tanıma (OCR) ile taranmış sayfalarda arama yap. Belgenin tamamını veya bir sayfa aralığını seç. | Ollama üzerinden yerel Qwen kullanabilir veya desteklenen bir bulut hesabı bağlayabilirsin. Model indirme boyutu ve kullanım sınırları seçimine bağlıdır. |
 
-Görüntüleri büyütmek için üzerlerine tıkla. Örnek belgelerdeki veriler eğitim amaçlıdır. Wayland’da masaüstünün onayladığı klavye kısayolunu kullan.
+Görsellerde İngilizce arayüz ve örnek belgeler kullanıldı. Bir görseli büyütmek için üzerine tıkla. Wayland’da masaüstünün onayladığı klavye kısayolunu kullan.
 
 ## Performans
 
-**Paper Reader 2.1.4 ve Foxit PDF Reader 2026.2.2** aynı Windows 11 bilgisayarda karşılaştırıldı. İki belgede de ilk sayfa Paper Reader’da daha erken göründü. Foxit’in penceresi daha önce açıldı ve Foxit daha az RAM kullandı.
+Aynı 11 sayfalık makaleyi Windows 11’de **Paper Reader 2.1.4** ve **bir ücretli PDF editörü** ile üçer kez açtık. Paper Reader sistem tepsisinde hazırdı. Editör her açılışta yeni bir işlem başlattı.
 
-[![4 ve 80 sayfalık PDF’lerde ilk sayfa süresi, RAM, ilk pencere ve işlemci süresi](media/comparison-tr.svg)](benchmarks/README.tr.md)
+[![İlk 25 saniyede bellek kullanımı. Editörün güncelleyicisi kısa süreyle yaklaşık 2 GiB kullandı. 25. saniyede iki uygulama da yaklaşık 92 MiB kullandı.](media/installed-tr.svg)](benchmarks/README.tr.md)
 
-Her değer sekiz ölçümün ortancasıdır. Pencere boyutları farklıydı. Test sırasında yapay zekâ modeli yüklenmedi. [Ölçüm yöntemi ve tüm sonuçlar](benchmarks/README.tr.md) · [Ham veriler](benchmarks/windows-2.1.4.csv)
+İlk pencerenin görünme süresinin ortancası Paper Reader’da **0,77 saniye**, editörde **6,36 saniyeydi**. Editörün güncelleyicisi geçici olarak yaklaşık 2 GiB kullandı. **25. saniyede her iki uygulama da** yardımcılarıyla birlikte **yaklaşık 92 MiB** kullanıyordu.
+
+[Ölçüm yöntemi ve sonuçlar](benchmarks/README.tr.md) · [Altı açılışın verileri](benchmarks/installed-trials.csv) · [4 ve 80 sayfalık örneklerle ayrı test](benchmarks/synthetic.tr.md)
 
 ## İlk belgeni aç
 

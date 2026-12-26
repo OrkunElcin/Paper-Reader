@@ -6,7 +6,7 @@
 
 Aynı makaleyi **Paper Reader 2.1.4** ve **bir ücretli PDF editörü** ile açtık. Paper Reader sistem tepsisinde hazırdı. Editör her açılışta yeni bir işlem başlattı. Sonuçlar bu bilgisayardaki kurulum için geçerli. Başlangıç ayarları, arka plan görevleri ve güncelleme zamanları sonuçları etkileyebilir.
 
-![Editörün geçici güncelleme işlemi dâhil ilk 25 saniyedeki özel RAM kullanımı](../media/installed-tr.svg)
+![Editörün geçici güncelleme işlemi dâhil ilk 25 saniyedeki özel RAM kullanımı](../media/installed.svg)
 
 ## Belleği hangi işlem kullandı?
 

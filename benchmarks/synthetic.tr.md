@@ -8,7 +8,7 @@ Bu ayrı testte Paper Reader 2.1.4 ile başka bir PDF okuyucuyu her seferinde ye
 
 İki dosyada da Paper Reader ilk sayfayı daha erken gösterdi. Diğer okuyucunun penceresi daha önce açıldı ve 10. saniyede daha az RAM kullandı. Bu testte güncelleme hizmetleri devre dışıydı. Açılış sırasındaki en yüksek bellek kullanımı ölçülmedi.
 
-![Ortanca açılış süresi, bellek ve işlemci kullanımı](../media/comparison-tr.svg)
+![Ortanca açılış süresi, bellek ve işlemci kullanımı](../media/comparison.svg)
 
 ## Sonuçlar
 
@@ -21,7 +21,7 @@ Her değer sekiz açılışın ortancasıdır. İki programın da ilk penceresi,
 | 80 sayfa | Paper Reader | 0,59 sn | 1,60 sn | 127,0 MiB | 1,56 sn |
 | 80 sayfa | Diğer okuyucu | 0,42 sn | 1,76 sn | 73,6 MiB | 1,66 sn |
 
-![İlk sayfanın tüm açılış süreleri](../media/spread-tr.svg)
+![İlk sayfanın tüm açılış süreleri](../media/spread.svg)
 
 Süreler tek bir bilgisayara ait. Yuvarlama iki ondalık basamağa yapıldı. Ölçümler yaklaşık 50 ms aralıkla alındığı için küçük farklara fazla anlam yüklemeyin. Noktaların yatay konumu süreyi gösterir.
 

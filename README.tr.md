@@ -1,15 +1,15 @@
 [English](README.md) · **Türkçe** 　/　 [İndir](#kurulum-paketleri) · [Özellikler](#özellikler) · [Performans](#performans) · [Kurulum](GUIDE.md)
 
-![Paper Reader — Windows ve Linux için PDF okuyucu](media/cover-tr.svg)
+![Paper Reader — Windows ve Linux için PDF okuyucu](media/cover.svg)
 
 **Paper Reader**, bir makaleyi okurken not alabileceğin, seçtiğin metni Türkçeye çevirebileceğin ve yanıtların kaynağına dönebileceğin bir **PDF okuyucu**. Okumak, not almak ve belgede arama yapmak için hesap açman gerekmez.
 
 ## Kurulum paketleri
 
 <p align="center">
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.1.4/PaperReader-2.1.4-Windows-Setup.exe"><img src="media/windows-tr.svg" width="32%" alt="Windows kurulumunu indir"></a>
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.1.4/PaperReader-2.1.4-Linux.deb"><img src="media/debian-tr.svg" width="32%" alt="Linux DEB paketini indir"></a>
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.1.4/PaperReader-2.1.4-Linux.tar.gz"><img src="media/archive-tr.svg" width="32%" alt="Linux arşivini indir"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.1.4/PaperReader-2.1.4-Windows-Setup.exe"><img src="media/windows.svg" width="32%" alt="Windows kurulumunu indir"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.1.4/PaperReader-2.1.4-Linux.deb"><img src="media/debian.svg" width="32%" alt="Linux DEB paketini indir"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.1.4/PaperReader-2.1.4-Linux.tar.gz"><img src="media/archive.svg" width="32%" alt="Linux arşivini indir"></a>
 </p>
 
 **2.1.4** · Windows 10 (1809+) ve 11 x64 · Linux x86-64 · [Sistem gereksinimleri ve SHA-256](GUIDE.md#paper-reader-214) · [Sürüm notları](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v2.1.4)
@@ -41,7 +41,7 @@ Görsellerde İngilizce arayüz ve örnek belgeler kullanıldı. Bir görseli b�
 
 Aynı 11 sayfalık makaleyi Windows 11’de **Paper Reader 2.1.4** ve **bir ücretli PDF editörü** ile üçer kez açtık. Paper Reader sistem tepsisinde hazırdı. Editör her açılışta yeni bir işlem başlattı.
 
-[![İlk 25 saniyede bellek kullanımı. Editörün güncelleyicisi kısa süreyle yaklaşık 2 GiB kullandı. 25. saniyede iki uygulama da yaklaşık 92 MiB kullandı.](media/installed-tr.svg)](benchmarks/README.tr.md)
+[![İlk 25 saniyede bellek kullanımı. Editörün güncelleyicisi kısa süreyle yaklaşık 2 GiB kullandı. 25. saniyede iki uygulama da yaklaşık 92 MiB kullandı.](media/installed.svg)](benchmarks/README.tr.md)
 
 İlk pencerenin görünme süresinin ortancası Paper Reader’da **0,77 saniye**, editörde **6,36 saniyeydi**. Editörün güncelleyicisi geçici olarak yaklaşık 2 GiB kullandı. **25. saniyede her iki uygulama da** yardımcılarıyla birlikte **yaklaşık 92 MiB** kullanıyordu.
 

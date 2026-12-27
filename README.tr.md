@@ -41,13 +41,17 @@ Görsellerde İngilizce arayüz ve örnek belgeler kullanıldı. Bir görseli b�
 
 ## Performans
 
-Aynı 11 sayfalık makaleyi Windows 11’de **Paper Reader 2.1.4** ve **bir ücretli PDF editörü** ile üçer kez açtık. Paper Reader sistem tepsisinde hazırdı. Editör her açılışta yeni bir işlem başlattı.
+**Paper Reader’ın yerel önizleme sürümünü** aynı Windows bilgisayarda bir ücretli PDF editörüyle karşılaştırdık. İki uygulamada da toplam 501 sayfalık aynı 10 PDF’yi kullandık. İndirilebilir Windows 2.2.0 sürümü bu değişikliklerden önce yayımlandı.
 
-[![İlk 25 saniyede bellek kullanımı. Editörün güncelleyicisi kısa süreyle yaklaşık 2 GiB kullandı. 25. saniyede iki uygulama da yaklaşık 92 MiB kullandı.](media/installed.svg)](benchmarks/README.tr.md)
+[![Açılış, sekme değiştirme ve pencereyi geri getirme süreleri](media/time-10-tabs.svg)](benchmarks/preview-windows.md)
 
-İlk pencerenin görünme süresinin ortancası Paper Reader’da **0,77 saniye**, editörde **6,36 saniyeydi**. Editörün güncelleyicisi geçici olarak yaklaşık 2 GiB kullandı. **25. saniyede her iki uygulama da** yardımcılarıyla birlikte **yaklaşık 92 MiB** kullanıyordu.
+On PDF’nin her birine birer görsel ekledik. Değişiklikleri kaydetmeden yaptığımız on sekme geçişinin ortanca süresi Paper Reader’da **100 ms**, diğer editörde **333 ms** oldu. Dosya açılışını ve pencereyi geri getirmeyi her senaryoda birer kez ölçtük.
 
-[Ölçüm yöntemi ve sonuçlar](benchmarks/README.tr.md) · [Altı açılışın verileri](benchmarks/installed-trials.csv) · [4 ve 80 sayfalık örneklerle ayrı test](benchmarks/synthetic.tr.md)
+[![Beş işlem sırasında yardımcı süreçler dahil özel RAM kullanımı](media/memory-10-tabs.svg)](benchmarks/preview-windows.md)
+
+Paper Reader ve yardımcıları tek PDF açılışında **72 MiB**, on PDF açılışında **112 MiB** özel RAM kullandı. Diğer editörde bu değerler sırasıyla **92 MiB** ve **106 MiB** oldu. Düzenlenmiş sekmeler arasında geçerken Paper Reader **75 MiB**, diğer editör **357 MiB** kullandı. Ayrı çalışan güncelleyiciyi grafiklere dahil etmedik. İki uygulamanın pencere boyutları ve yakınlaştırma oranları farklıydı.
+
+[Yöntem ve sonuçlar](benchmarks/preview-windows.md) · [Ölçümler (CSV)](benchmarks/windows-10-tabs.csv) · [Önceki 2.1.4 testi](benchmarks/README.tr.md)
 
 ## İlk belgeni aç
 

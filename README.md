@@ -41,13 +41,17 @@ Click any screenshot to enlarge it. The examples use fictional practice document
 
 ## Benchmark
 
-We opened the same 11-page article three times each in **Paper Reader 2.1.4** and **one paid PDF editor** on a Windows 11 PC. Paper Reader was already running in the system tray. The editor started a new process each time.
+We tested a **local Paper Reader preview** and one paid PDF editor on the same Windows PC with ten PDFs totaling 501 pages. The downloadable Windows 2.2.0 release predates this preview.
 
-[![RAM over the first 25 seconds. The editor’s updater briefly used about 2 GiB. Both apps used about 92 MiB at 25 seconds.](media/installed.svg)](benchmarks/README.md)
+[![Time to show the page in seconds for launch and milliseconds for tab switching and window restore](media/time-10-tabs.svg)](benchmarks/preview-windows.md)
 
-Median time to the first window was **0.77 seconds** for Paper Reader and **6.36 seconds** for the editor. The editor’s updater briefly used about 2 GiB. **At 25 seconds both apps used about 92 MiB** including their helpers.
+With all ten PDFs edited, the median tab switch took **100 ms** in Paper Reader and **333 ms** in the editor. We timed ten switches per reader. Opening the files and restoring the window were each measured once per workload.
 
-[Method and results](benchmarks/README.md) · [All six launches](benchmarks/installed-trials.csv) · [Separate test with 4- and 80-page samples](benchmarks/synthetic.md)
+[![Private RAM including child processes in MiB for five reading tasks](media/memory-10-tabs.svg)](benchmarks/preview-windows.md)
+
+Paper Reader and its helpers used **72 MiB** of private RAM with one PDF and **112 MiB** at the ten-file launch. The editor used **92 MiB** and **106 MiB**, respectively. While switching between edited tabs the readings were **75 MiB** and **357 MiB**. The charts exclude a separate updater. Window sizes and zoom levels differed.
+
+[Method and results](benchmarks/preview-windows.md) · [Measurements (CSV)](benchmarks/windows-10-tabs.csv) · [Earlier 2.1.4 test](benchmarks/README.md)
 
 ## Try it with a paper
 

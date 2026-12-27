@@ -1,0 +1,11 @@
+reader,action,time_ms,main_private_working_set_MiB,private_working_set_with_children_MiB,time_samples_ms
+Paper Reader,Open one PDF,704.71,62.81,71.87,704.71
+Paid PDF editor,Open one PDF,7357.55,91.78,91.78,7357.55
+Paper Reader,Open ten PDFs,911.93,102.71,111.76,911.93
+Paid PDF editor,Open ten PDFs,8645.04,106.07,106.07,8645.04
+Paper Reader,Switch tabs,100.45,72.5,81.6,109.03 88.24 101.5 100.34 93.34 90.62 100.56 104.48 101.06 94.24
+Paid PDF editor,Switch tabs,316.44,351.67,351.67,374.68 318.89 304.73 391.3 314.0 369.81 273.01 372.93 279.14 295.33
+Paper Reader,Switch after edits,99.66,65.68,74.65,98.68 87.32 95.28 107.1 104.41 88.29 107.9 100.64 81.06 101.09
+Paid PDF editor,Switch after edits,332.6,356.52,356.52,300.15 377.38 303.16 371.6 350.83 334.81 294.94 330.38 254.99 335.11
+Paper Reader,Restore window,167.0,57.02,63.87,167.0
+Paid PDF editor,Restore window,534.39,348.05,348.05,534.39

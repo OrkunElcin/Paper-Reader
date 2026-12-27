@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc" font-family="Segoe UI, Arial, sans-serif">
+<title id="title">Time to see the page</title>
+<desc id="desc">One Windows PC. Paper Reader preview in blue and a paid PDF editor in red. Lower values are better. Values and individual measurements are in the data table.</desc>
+<rect x="0" y="0" width="1200.0" height="720" rx="24" fill="#F7FAFD"/>
+<text x="38.0" y="42" font-size="16" font-weight="700" text-anchor="start" fill="#066C70">WINDOWS    /    10-TAB TEST     •     LOCAL PREVIEW</text>
+<text x="37.0" y="91" font-size="39" font-weight="700" text-anchor="start" fill="#102942">Time to see the page</text>
+<text x="38.0" y="123" font-size="20" font-weight="400" text-anchor="start" fill="#49637B">Launch and restore measured once. Switches show the median of 10.</text>
+<rect x="730" y="65" width="20.0" height="20" rx="5" fill="#1765D6"/>
+<text x="760.0" y="82" font-size="21" font-weight="600" text-anchor="start" fill="#102942">Paper Reader</text>
+<rect x="936" y="65" width="20.0" height="20" rx="5" fill="#CA3648"/>
+<text x="966.0" y="82" font-size="21" font-weight="600" text-anchor="start" fill="#102942">Paid PDF editor</text>
+<rect x="23" y="148" width="1154.0" height="471" rx="14" fill="#FFFFFF"/>
+<text x="42.0" y="178" font-size="15" font-weight="700" text-anchor="start" fill="#49637B">OPEN  /  SECONDS</text>
+<text x="324.0" y="178" font-size="16" font-weight="500" text-anchor="middle" fill="#49637B">0</text>
+<rect x="324.0" y="188" width="1.0" height="148" rx="0" fill="#94AABB"/>
+<text x="464.0" y="178" font-size="16" font-weight="500" text-anchor="middle" fill="#49637B">2</text>
+<rect x="464.0" y="188" width="1.0" height="148" rx="0" fill="#D8E4EF"/>
+<text x="604.0" y="178" font-size="16" font-weight="500" text-anchor="middle" fill="#49637B">4</text>
+<rect x="604.0" y="188" width="1.0" height="148" rx="0" fill="#D8E4EF"/>
+<text x="744.0" y="178" font-size="16" font-weight="500" text-anchor="middle" fill="#49637B">6</text>
+<rect x="744.0" y="188" width="1.0" height="148" rx="0" fill="#D8E4EF"/>
+<text x="884.0" y="178" font-size="16" font-weight="500" text-anchor="middle" fill="#49637B">8</text>
+<rect x="884.0" y="188" width="1.0" height="148" rx="0" fill="#D8E4EF"/>
+<text x="1024.0" y="178" font-size="16" font-weight="500" text-anchor="middle" fill="#49637B">10</text>
+<rect x="1024.0" y="188" width="1.0" height="148" rx="0" fill="#D8E4EF"/>
+<text x="42.0" y="221" font-size="22" font-weight="650" text-anchor="start" fill="#102942">Open one PDF</text>
+<text x="42.0" y="245" font-size="17" font-weight="400" text-anchor="start" fill="#49637B">11 pages</text>
+<rect x="324" y="200" width="49.3" height="20" rx="4" fill="#1765D6"/>
+<text x="384.3" y="217" font-size="18" font-weight="700" text-anchor="start" fill="#1765D6">0.70 s</text>
+<rect x="324" y="227" width="515.0" height="20" rx="4" fill="#CA3648"/>
+<text x="850.0" y="244" font-size="18" font-weight="700" text-anchor="start" fill="#CA3648">7.36 s</text>
+<text x="42.0" y="302" font-size="22" font-weight="650" text-anchor="start" fill="#102942">Open ten PDFs</text>
+<text x="42.0" y="326" font-size="17" font-weight="400" text-anchor="start" fill="#49637B">501 pages in total</text>
+<rect x="324" y="281" width="63.8" height="20" rx="4" fill="#1765D6"/>
+<text x="398.8" y="298" font-size="18" font-weight="700" text-anchor="start" fill="#1765D6">0.91 s</text>
+<rect x="324" y="308" width="605.2" height="20" rx="4" fill="#CA3648"/>
+<text x="940.2" y="325" font-size="18" font-weight="700" text-anchor="start" fill="#CA3648">8.65 s</text>
+<text x="42.0" y="364" font-size="15" font-weight="700" text-anchor="start" fill="#49637B">INTERACT  /  MILLISECONDS</text>
+<text x="324.0" y="364" font-size="16" font-weight="500" text-anchor="middle" fill="#49637B">0</text>
+<rect x="324.0" y="374" width="1.0" height="226" rx="0" fill="#94AABB"/>
+<text x="499.0" y="364" font-size="16" font-weight="500" text-anchor="middle" fill="#49637B">150</text>
+<rect x="499.0" y="374" width="1.0" height="226" rx="0" fill="#D8E4EF"/>
+<text x="674.0" y="364" font-size="16" font-weight="500" text-anchor="middle" fill="#49637B">300</text>
+<rect x="674.0" y="374" width="1.0" height="226" rx="0" fill="#D8E4EF"/>
+<text x="849.0" y="364" font-size="16" font-weight="500" text-anchor="middle" fill="#49637B">450</text>
+<rect x="849.0" y="374" width="1.0" height="226" rx="0" fill="#D8E4EF"/>
+<text x="1024.0" y="364" font-size="16" font-weight="500" text-anchor="middle" fill="#49637B">600</text>
+<rect x="1024.0" y="374" width="1.0" height="226" rx="0" fill="#D8E4EF"/>
+<text x="42.0" y="404" font-size="22" font-weight="650" text-anchor="start" fill="#102942">Switch tabs</text>
+<text x="42.0" y="428" font-size="17" font-weight="400" text-anchor="start" fill="#49637B">10 open PDFs</text>
+<rect x="324" y="383" width="117.2" height="20" rx="4" fill="#1765D6"/>
+<text x="452.2" y="400" font-size="18" font-weight="700" text-anchor="start" fill="#1765D6">100 ms</text>
+<rect x="324" y="410" width="369.2" height="20" rx="4" fill="#CA3648"/>
+<text x="704.2" y="427" font-size="18" font-weight="700" text-anchor="start" fill="#CA3648">316 ms</text>
+<text x="42.0" y="485" font-size="22" font-weight="650" text-anchor="start" fill="#102942">Switch after edits</text>
+<text x="42.0" y="509" font-size="17" font-weight="400" text-anchor="start" fill="#49637B">10 unsaved images</text>
+<rect x="324" y="464" width="116.3" height="20" rx="4" fill="#1765D6"/>
+<text x="451.3" y="481" font-size="18" font-weight="700" text-anchor="start" fill="#1765D6">100 ms</text>
+<rect x="324" y="491" width="388.0" height="20" rx="4" fill="#CA3648"/>
+<text x="723.0" y="508" font-size="18" font-weight="700" text-anchor="start" fill="#CA3648">333 ms</text>
+<text x="42.0" y="566" font-size="22" font-weight="650" text-anchor="start" fill="#102942">Restore window</text>
+<text x="42.0" y="590" font-size="17" font-weight="400" text-anchor="start" fill="#49637B">10 edited PDFs</text>
+<rect x="324" y="545" width="194.8" height="20" rx="4" fill="#1765D6"/>
+<text x="529.8" y="562" font-size="18" font-weight="700" text-anchor="start" fill="#1765D6">167 ms</text>
+<rect x="324" y="572" width="623.5" height="20" rx="4" fill="#CA3648"/>
+<text x="958.5" y="589" font-size="18" font-weight="700" text-anchor="start" fill="#CA3648">534 ms</text>
+<text x="40.0" y="662" font-size="16" font-weight="700" text-anchor="start" fill="#066C70">LOWER IS BETTER</text>
+<text x="40.0" y="690" font-size="18" font-weight="400" text-anchor="start" fill="#49637B">Times include input dispatch and screen sampling.</text>
+<text x="1160.0" y="662" font-size="19" font-weight="600" text-anchor="end" fill="#102942">Intel Core Ultra 7 155H  ·  16 GB RAM</text>
+<text x="1160.0" y="690" font-size="17" font-weight="400" text-anchor="end" fill="#49637B">Intel Arc Graphics  ·  Windows 11 Pro  ·  2880 × 1800</text>
+</svg>

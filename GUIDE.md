@@ -8,7 +8,7 @@
 
 | Download | Supported desktop | Size | Verify |
 | :--- | :--- | ---: | :--- |
-| [**Windows 2.2.2 setup**](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.2/PaperReader-2.2.2-Windows-Setup.exe) | Windows 10 (1809+) or 11 · x64 | 272 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.2/PaperReader-2.2.2-Windows-Setup.exe.sha256) |
+| [**Windows 2.2.3 setup**](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.3/PaperReader-2.2.3-Windows-Setup.exe) | Windows 10 (1809+) or 11 · x64 | 272 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.3/PaperReader-2.2.3-Windows-Setup.exe.sha256) |
 | [**Linux 2.2.1 package**](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Linux.deb) | Ubuntu 22.04 or newer and similar · x86-64 | 296 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Linux.deb.sha256) |
 | [**Linux 2.2.1 archive**](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Linux.tar.gz) | Linux x86-64 · glibc 2.35+, libgomp1, OpenSSL 3 | 318 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Linux.tar.gz.sha256) |
 
@@ -25,7 +25,11 @@ Use the application downloads above. GitHub's automatically generated source arc
 
 Windows can use CUDA on supported NVIDIA systems or Vulkan on compatible GPUs, including AMD and Intel Arc. Setup can download the matching CUDA components. CPU fallback is available. Install a Qwen model separately through setup or settings. To share the model, run both apps under the same Windows account and select the same GGUF file. Compatible requests with up to 8,192 tokens of context run one at a time. Loading the model after an idle period can add time. On Linux 2.2.1, the local Qwen3.5 4B engine runs on the CPU.
 
-Windows 2.2.2 and Linux 2.2.1 include the C++ engine and offline translation files. On Linux desktops that provide a system tray, quit from the Paper Reader menu to fully exit. Closing the last window on desktops without a tray exits the app. Mac instructions below are for people with an earlier copy.
+Windows 2.2.3 shares both Qwen timers with Review Research Studio 3.0.4. Open **Settings** to change them. By default, Qwen sleeps after 45 seconds of inactivity if memory is low and closes after 300 seconds of inactivity.
+
+Both timers start when the last request finishes. Set the sleep delay to zero to disable automatic sleep, or the keep-alive time to zero to unload after each request. The apps also work independently. If you edit both windows at once, the second window shows the latest values for review before saving. Critical memory pressure can release the idle model sooner.
+
+Windows 2.2.3 and Linux 2.2.1 include the C++ engine and offline translation files. On Linux desktops that provide a system tray, quit from the Paper Reader menu to fully exit. Closing the last window on desktops without a tray exits the app. Mac instructions below are for people with an earlier copy.
 
 - **Windows** · Run the setup file and choose **English** or **Türkçe**. Choose an empty folder or keep the existing installation location. The installer copies the application and opens the setup wizard. Close Paper Reader before installing. Updates keep your existing folder.
 - **Existing macOS installations** · Open the disk image and drag Paper Reader into Applications. Open the app to choose components. If you used a numbered app bundle, quit that copy first and update the Dock shortcut after installation.

@@ -7,14 +7,14 @@
 ## Download
 
 <p align="center">
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.2/PaperReader-2.2.2-Windows-Setup.exe"><img src="media/windows.svg" width="32%" alt="Download Windows setup"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.3/PaperReader-2.2.3-Windows-Setup.exe"><img src="media/windows.svg" width="32%" alt="Download Windows setup"></a>
 <a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Linux.deb"><img src="media/debian.svg" width="32%" alt="Download Linux DEB"></a>
 <a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Linux.tar.gz"><img src="media/archive.svg" width="32%" alt="Download Linux archive"></a>
 </p>
 
-**Windows 2.2.2** · Windows 10 (1809+) and 11 x64 · **Linux 2.2.1** · x86-64 · [Requirements and SHA-256](GUIDE.md#downloads) · [Release notes](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v2.2.2)
+**Windows 2.2.3** · Windows 10 (1809+) and 11 x64 · **Linux 2.2.1** · x86-64 · [Requirements and SHA-256](GUIDE.md#downloads) · [Release notes](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v2.2.3)
 
-**Windows update** · Windows 2.2.2 chooses a local Qwen backend based on your hardware and available memory. When Review Research Studio 3.0.3 uses the same compatible model, the two apps can share one loaded copy.
+**Windows update** · Windows 2.2.3 shares both Qwen timers with Review Research Studio 3.0.4. Open **Settings** to change them. By default, Qwen sleeps after 45 seconds of inactivity if memory is low and closes after 300 seconds of inactivity.
 
 The packages have no verified publisher signature. If you installed from the previous GitHub account, install this build once to switch update checks to this repository. No macOS package is available for this release. The planned Mac build requires macOS 15 or later with Apple Silicon (M1 or newer). Intel Macs are unsupported.
 

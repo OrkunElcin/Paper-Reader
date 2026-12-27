@@ -1,4 +1,4 @@
-[English](README.md) · **Türkçe** 　/　 [İndir](#kurulum-paketleri) · [Özellikler](#özellikler) · [Performans](#performans) · [Kurulum](GUIDE.md)
+[English](README.md) · **Türkçe** 　/　 [İndir](#kurulum-paketleri) · [Özellikler](#özellikler) · [Ekran görüntüleri](GALLERY.tr.md) · [Performans](#performans) · [Kurulum](GUIDE.md)
 
 ![Paper Reader — Windows ve Linux için PDF okuyucu](media/cover.svg)
 
@@ -7,51 +7,76 @@
 ## Kurulum paketleri
 
 <p align="center">
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.3/PaperReader-2.2.3-Windows-Setup.exe"><img src="media/windows.svg" width="32%" alt="Windows kurulumunu indir"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.4/PaperReader-2.2.4-Windows-Setup.exe"><img src="media/windows.svg" width="32%" alt="Windows kurulumunu indir"></a>
 <a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Linux.deb"><img src="media/debian.svg" width="32%" alt="Linux DEB paketini indir"></a>
 <a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Linux.tar.gz"><img src="media/archive.svg" width="32%" alt="Linux arşivini indir"></a>
 </p>
 
-**Windows 2.2.3** · Windows 10 (1809+) ve 11 x64 · **Linux 2.2.1** · x86-64 · [Sistem gereksinimleri ve SHA-256](GUIDE.md#downloads) · [Sürüm notları](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v2.2.3)
+**Windows 2.2.4** · Windows 10 (1809+) ve 11 x64 · **Linux 2.2.1** · x86-64 · [Sistem gereksinimleri ve SHA-256](GUIDE.md#downloads) · [Sürüm notları](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v2.2.4)
 
-**Windows güncellemesi** · Windows 2.2.3 sürümünde iki Qwen süresini de **Ayarlar** bölümünden değiştirebilirsiniz. Süreler Review Research Studio 3.0.4 ile ortaktır. Varsayılan ayarlarda Qwen, bellek azsa 45 saniye boşta kaldığında uyur ve 300 saniye kullanılmadığında kapanır.
+**Windows 2.2.4 ile yeni** · Grafiğe, tabloya veya numaralı denkleme doğrudan git. Sağ tıklayarak yüksek çözünürlükte kopyala veya PNG olarak kaydet. [Görsel rehberi aç](GALLERY.tr.md)
 
 Paketlerde doğrulanmış yayıncı imzası yok. Önceki GitHub hesabından yüklediysen güncellemeleri yeni adresten almak için bu paketi bir kez elle kur. Bu sürüm için macOS paketi yok. Mac sürümü için Apple Silicon (M1 veya sonrası) ve macOS 15 ya da üzeri gerekiyor. Intel işlemcili Mac’ler desteklenmiyor.
 
-[![Paper Reader ile PDF okuma, bölüm başlıkları ve sohbet paneli](media/reader.png)](media/reader.png)
+[![Başlıklar, makaledeki grafik ve yerel Qwen’in kaynaklı yanıtı](media/v224/interval.png)](media/v224/interval.png)
+
+[29 ekran görüntüsünün tamamı](GALLERY.tr.md) · [Örnek PDF’yi indir](cooling-study.pdf?raw=1)
 
 ## Özellikler
 
-| PDF’ye not ekle | Kaynağı kontrol et |
-| :--- | :--- |
-| [![Mavi çerçeveyle işaretlenmiş tablo ve not](media/annotation.png)](media/annotation.png) | [![Örnek sorunun ilk sayfadaki kaynak metni](media/source.png)](media/source.png) |
-| Bir cümleyi vurgula, tabloyu çerçeve içine al veya sayfanın üzerine not yaz. | Sorunu sorup sayfa bağlantısını aç. Burada **Yalnızca kaynak alıntıları** seçeneğiyle model kullanmadan ilgili paragraf bulundu. |
+### Doğru sayfaya git
 
-| Seçili metni çevir | Teknik terimleri karşılaştır |
-| :--- | :--- |
-| [![Çevrimdışı çeviride 80 °C ve 65 °C değerleri](media/translate.png)](media/translate.png) | [![Creep ve creep resistance için Türkçe karşılıklar](media/glossary.png)](media/glossary.png) |
-| Başka bir uygulamada metni seçip Windows veya Linux X11’de **Ctrl + sağ tık** kullan. Çevrimdışı İngilizce-Türkçe çeviri pakete dahildir. | İngilizce ve Türkçe karşılıkları yan yana gör. Yerleşik 5.033 terimde internetsiz arama yapabilirsin. [Sözlük kaynakları](GUIDE.md#technical-glossary) |
+Arama kutusunun yanındaki **Şekil, tablo ve denklem** düğmesine tıkla. Solda açılan listeyi filtrele ve istediğin öğeyi seçerek PDF’deki konumuna git.
 
-| Taranmış belgeyi gece modunda oku | Modelini seç |
-| :--- | :--- |
-| [![Gece modunda Türkçe ve İngilizce OCR ayarları](media/night.png)](media/night.png) | [![Yerel model ve bulut seçenekleri](media/models.png)](media/models.png) |
-| Optik karakter tanıma (OCR) ile taranmış sayfalarda arama yap. Belgenin tamamını veya bir sayfa aralığını seç. | llama.cpp ile yerel Qwen kullanabilir veya desteklenen bir bulut hesabı bağlayabilirsin. Model indirme boyutu ve kullanım sınırları seçimine bağlıdır. |
+[![Sol panelde Tablo 2 seçilince üçüncü sayfadaki başlık vurgulanıyor](media/v224/navigate.png)](media/v224/navigate.png)
 
-Görsellerde İngilizce arayüz ve örnek belgeler kullanıldı. Bir görseli büyütmek için üzerine tıkla. Wayland’da masaüstünün onayladığı klavye kısayolunu kullan.
+### Şekil, tablo veya denklem kopyala
+
+Algılanan öğeye sağ tıklayarak yüksek çözünürlükte kopyala veya **Farklı kaydet** ile PNG olarak kaydet. Tablo ve denklemler görsel olarak aktarılır. Taranmış sayfalarda veya tanınmayan bölgelerde kamera düğmesini kullan.
+
+| Grafiği kopyala | Tabloyu PNG olarak kaydet |
+| :--- | :--- |
+| [![Grafiği kopyala](media/v224/figure.png)](media/v224/figure.png) | [![Tabloyu PNG olarak kaydet](media/v224/table.png)](media/v224/table.png) |
+
+| Numaralı denklemi kopyala | İstediğin alanı seç |
+| :--- | :--- |
+| [![Numaralı denklemi kopyala](media/v224/equation.png)](media/v224/equation.png) | [![İstediğin alanı seç](media/v224/snapshot.png)](media/v224/snapshot.png) |
+
+### Soru sor ve kaynağı kontrol et
+
+Örnekte bilgisayarda çalışan **Qwen3.5 4B** kullanıldı. Sensörün hangi aralıklarla ölçüm yaptığını sor. Sayfa bağlantısına tıklayarak beş dakikalık aralığı kaynak paragrafta kontrol et.
+
+| Kaynak cümleye dön | Makalenin özetini çıkar |
+| :--- | :--- |
+| [![Kaynak cümleye dön](media/v224/evidence.png)](media/v224/evidence.png) | [![Makalenin özetini çıkar](media/v224/summary.png)](media/v224/summary.png) |
+
+| Şekil 1’i sohbette gör | Yerel veya bulut modeli seç |
+| :--- | :--- |
+| [![Şekil 1’i sohbette gör](media/v224/visual.png)](media/v224/visual.png) | [![Yerel veya bulut modeli seç](media/v224/models.png)](media/v224/models.png) |
+
+### Oku, düzenle ve çevir
+
+| Metni vurgula ve not ekle | Sayfaya görsel yapıştır |
+| :--- | :--- |
+| [![Metni vurgula ve not ekle](media/v224/annotate.png)](media/v224/annotate.png) | [![Sayfaya görsel yapıştır](media/v224/paste.png)](media/v224/paste.png) |
+
+| Seçimi çevrimdışı çevir | Özetlemeden önce metni kontrol et |
+| :--- | :--- |
+| [![Seçimi çevrimdışı çevir](media/v224/translate.png)](media/v224/translate.png) | [![Özetlemeden önce metni kontrol et](media/v224/preview.png)](media/v224/preview.png) |
+
+Windows’ta başka bir uygulamadan metin seçip **Ctrl + sağ tık** kullan. [Görsel rehberde](GALLERY.tr.md) ayrıca OCR, Word’e aktarma, iki sayfa görünümü, gece modu, teknik sözlük, sık kullanılanlar, Qwen ayarları ve uygulamalı tur var.
 
 ## Performans
 
-**Paper Reader’ın yerel önizleme sürümünü** aynı Windows bilgisayarda bir ücretli PDF editörüyle karşılaştırdık. İki uygulamada da toplam 501 sayfalık aynı 10 PDF’yi kullandık. Ölçümler önceki önizleme sürümüne aittir.
+Aynı Windows bilgisayarında 10 PDF ve toplam 501 sayfa ile yapılan testte yeni Paper Reader önizlemesinde sekme geçişi **43 ms**, her sekmeye kaydedilmemiş bir görsel eklenince **52 ms** sürdü. Bunlar on geçişin ortanca değerleri. Önceki Paper Reader ve ücretli PDF düzenleyicisinin sonuçları daha eski bir oturumdan alındı.
 
-[![Açılış, sekme değiştirme ve pencereyi geri getirme süreleri](media/time-10-tabs.svg)](benchmarks/preview-windows.md)
+[![Sayfanın görünme süreleri](media/v224/time.svg)](benchmarks/windows-224.md)
 
-On PDF’nin her birine birer görsel ekledik. Değişiklikleri kaydetmeden yaptığımız on sekme geçişinin ortanca süresi Paper Reader’da **100 ms**, diğer editörde **333 ms** oldu. Dosya açılışını ve pencereyi geri getirmeyi her senaryoda birer kez ölçtük.
+Yardımcı süreçler dahil özel RAM kullanımı tek PDF açılışında **72,5 MiB**, on PDF açılışında **110,9 MiB** ölçüldü. Düzenlenmiş sekmelerde önceki önizlemeye göre **6,9 MiB daha fazla** RAM kullanıldı. Açılış ve pencereyi geri getirme süreleri her senaryoda bir kez ölçüldü. Pencere boyutu, klavye otomasyonu ve önbellek sonucu etkileyebilir.
 
-[![Beş işlem sırasında yardımcı süreçler dahil özel RAM kullanımı](media/memory-10-tabs.svg)](benchmarks/preview-windows.md)
+[![Yardımcı süreçler dahil bellek kullanımı](media/v224/memory.svg)](benchmarks/windows-224.md)
 
-Paper Reader ve yardımcıları tek PDF açılışında **72 MiB**, on PDF açılışında **112 MiB** özel RAM kullandı. Diğer editörde bu değerler sırasıyla **92 MiB** ve **106 MiB** oldu. Düzenlenmiş sekmeler arasında geçerken Paper Reader **75 MiB**, diğer editör **357 MiB** kullandı. Ayrı çalışan güncelleyiciyi grafiklere dahil etmedik. İki uygulamanın pencere boyutları ve yakınlaştırma oranları farklıydı.
-
-[Yöntem ve sonuçlar](benchmarks/preview-windows.md) · [Ölçümler (CSV)](benchmarks/windows-10-tabs.csv) · [Önceki 2.1.4 testi](benchmarks/README.tr.md)
+[Test yöntemi](benchmarks/windows-224.md) · [Sonuçlar (CSV)](benchmarks/windows-224.csv) · [Önceki test](benchmarks/preview-windows.md)
 
 ## İlk belgeni aç
 

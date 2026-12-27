@@ -1,4 +1,4 @@
-**English** · [Türkçe](README.tr.md) 　/　 [Download](#download) · [Features](#features) · [Benchmark](#benchmark) · [Setup guide](GUIDE.md)
+**English** · [Türkçe](README.tr.md) 　/　 [Download](#download) · [Features](#features) · [Screenshots](GALLERY.md) · [Benchmark](#benchmark) · [Setup guide](GUIDE.md)
 
 ![Paper Reader — A PDF reader for Windows and Linux](media/cover.svg)
 
@@ -7,51 +7,76 @@
 ## Download
 
 <p align="center">
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.3/PaperReader-2.2.3-Windows-Setup.exe"><img src="media/windows.svg" width="32%" alt="Download Windows setup"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.4/PaperReader-2.2.4-Windows-Setup.exe"><img src="media/windows.svg" width="32%" alt="Download Windows setup"></a>
 <a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Linux.deb"><img src="media/debian.svg" width="32%" alt="Download Linux DEB"></a>
 <a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Linux.tar.gz"><img src="media/archive.svg" width="32%" alt="Download Linux archive"></a>
 </p>
 
-**Windows 2.2.3** · Windows 10 (1809+) and 11 x64 · **Linux 2.2.1** · x86-64 · [Requirements and SHA-256](GUIDE.md#downloads) · [Release notes](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v2.2.3)
+**Windows 2.2.4** · Windows 10 (1809+) and 11 x64 · **Linux 2.2.1** · x86-64 · [Requirements and SHA-256](GUIDE.md#downloads) · [Release notes](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v2.2.4)
 
-**Windows update** · Windows 2.2.3 shares both Qwen timers with Review Research Studio 3.0.4. Open **Settings** to change them. By default, Qwen sleeps after 45 seconds of inactivity if memory is low and closes after 300 seconds of inactivity.
+**New in Windows 2.2.4** · Jump straight to a chart, table or numbered equation. Right-click to copy it at high resolution or save a PNG. [Explore the screenshots](GALLERY.md)
 
 The packages have no verified publisher signature. If you installed from the previous GitHub account, install this build once to switch update checks to this repository. No macOS package is available for this release. The planned Mac build requires macOS 15 or later with Apple Silicon (M1 or newer). Intel Macs are unsupported.
 
-[![Paper Reader PDF viewer showing the outline, document and chat side by side](media/reader.png)](media/reader.png)
+[![Paper Reader showing the document outline, a chart and an answer from local Qwen](media/v224/interval.png)](media/v224/interval.png)
+
+[All 29 screenshots](GALLERY.md) · [Download the practice PDF](cooling-study.pdf?raw=1)
 
 ## Features
 
-| Annotate a PDF | Check the source |
-| :--- | :--- |
-| [![A table outlined in blue with a note beside it](media/annotation.png)](media/annotation.png) | [![The guided tour returns a passage from page one](media/source.png)](media/source.png) |
-| Highlight a sentence, mark a table or write a note directly on the page. | Ask a question, then follow the page link. This example uses **Source excerpts only**, without an AI model. |
+### Find the right page
 
-| Translate a selection | Look up technical terms |
-| :--- | :--- |
-| [![The offline translator preserves 80 °C and 65 °C](media/translate.png)](media/translate.png) | [![English and Turkish entries for creep and creep resistance](media/glossary.png)](media/glossary.png) |
-| Select text in another app and use **Ctrl + right-click** on Windows or Linux X11. The offline translator is included. | Compare technical meanings in English and Turkish. Search 5,033 built-in terms offline. [Dictionary sources](GUIDE.md#technical-glossary) |
+Open **Figures, tables and equations** beside the search box. Filter the list on the left, then select an entry to go to its location in the PDF.
 
-| Read a scan in night mode | Choose how to ask |
-| :--- | :--- |
-| [![OCR settings for Turkish and English in dark mode](media/night.png)](media/night.png) | [![Model picker with local and optional cloud providers](media/models.png)](media/models.png) |
-| Use optical character recognition (OCR) to make scanned pages searchable. Choose the whole file or a page range. | Use Qwen with llama.cpp, or connect a supported cloud account. Model downloads and account limits depend on your choice. |
+[![Selecting Table 2 highlights the caption on page 3](media/v224/navigate.png)](media/v224/navigate.png)
 
-Click any screenshot to enlarge it. The examples use fictional practice documents. On Wayland, use the shortcut approved by your desktop.
+### Copy a figure, table or equation
+
+Right-click a detected item and choose **Copy at high resolution** or **Save as…**. Tables and equations are exported as images. For a scan or a missed region, use the camera button.
+
+| Copy a chart | Save a table as PNG |
+| :--- | :--- |
+| [![Copy a chart](media/v224/figure.png)](media/v224/figure.png) | [![Save a table as PNG](media/v224/table.png)](media/v224/table.png) |
+
+| Copy a numbered equation | Capture a custom region |
+| :--- | :--- |
+| [![Copy a numbered equation](media/v224/equation.png)](media/v224/equation.png) | [![Capture a custom region](media/v224/snapshot.png)](media/v224/snapshot.png) |
+
+### Ask a question and check the paper
+
+The example below uses **Qwen3.5 4B** on the computer. Ask how often the sensor took a reading, then open the citation to check “five-minute intervals” in the original paragraph.
+
+| Follow the page reference | Summarize the paper |
+| :--- | :--- |
+| [![Follow the page reference](media/v224/evidence.png)](media/v224/evidence.png) | [![Summarize the paper](media/v224/summary.png)](media/v224/summary.png) |
+
+| Ask to see Figure 1 | Choose a local or cloud model |
+| :--- | :--- |
+| [![Ask to see Figure 1](media/v224/visual.png)](media/v224/visual.png) | [![Choose a local or cloud model](media/v224/models.png)](media/v224/models.png) |
+
+### Read, edit and translate
+
+| Highlight text and add notes | Paste an image onto a page |
+| :--- | :--- |
+| [![Highlight text and add notes](media/v224/annotate.png)](media/v224/annotate.png) | [![Paste an image onto a page](media/v224/paste.png)](media/v224/paste.png) |
+
+| Translate a selection offline | Check the text before summarizing |
+| :--- | :--- |
+| [![Translate a selection offline](media/v224/translate.png)](media/v224/translate.png) | [![Check the text before summarizing](media/v224/preview.png)](media/v224/preview.png) |
+
+On Windows, use **Ctrl + right-click** to work with text from another app. The [full gallery](GALLERY.md) also covers OCR, Word export, two-page view, night mode, the technical glossary, favorites, Qwen settings and the guided tour.
 
 ## Benchmark
 
-We tested a **local Paper Reader preview** and one paid PDF editor on the same Windows PC with ten PDFs totaling 501 pages. These measurements are from the earlier preview build.
+On one Windows PC with ten PDFs (501 pages), the new Paper Reader preview switched tabs in **43 ms** and in **52 ms** with an unsaved image on every tab. These are medians of ten switches. Earlier results for Paper Reader and one paid PDF editor come from a separate session.
 
-[![Time to show the page in seconds for launch and milliseconds for tab switching and window restore](media/time-10-tabs.svg)](benchmarks/preview-windows.md)
+[![Page display times](media/v224/time.svg)](benchmarks/windows-224.md)
 
-With all ten PDFs edited, the median tab switch took **100 ms** in Paper Reader and **333 ms** in the editor. We timed ten switches per reader. Opening the files and restoring the window were each measured once per workload.
+With helper processes included, private RAM measured **72.5 MiB** for one PDF and **110.9 MiB** at the ten-file launch. Edited switches used **6.9 MiB more** than the earlier preview. Launch and restore each have one observation per workload. Window sizes, keyboard automation and caching can affect the measurements.
 
-[![Private RAM including child processes in MiB for five reading tasks](media/memory-10-tabs.svg)](benchmarks/preview-windows.md)
+[![Private memory with helpers](media/v224/memory.svg)](benchmarks/windows-224.md)
 
-Paper Reader and its helpers used **72 MiB** of private RAM with one PDF and **112 MiB** at the ten-file launch. The editor used **92 MiB** and **106 MiB**, respectively. While switching between edited tabs the readings were **75 MiB** and **357 MiB**. The charts exclude a separate updater. Window sizes and zoom levels differed.
-
-[Method and results](benchmarks/preview-windows.md) · [Measurements (CSV)](benchmarks/windows-10-tabs.csv) · [Earlier 2.1.4 test](benchmarks/README.md)
+[Test method](benchmarks/windows-224.md) · [Results (CSV)](benchmarks/windows-224.csv) · [Previous benchmark](benchmarks/preview-windows.md)
 
 ## Try it with a paper
 

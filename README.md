@@ -8,15 +8,15 @@
 
 <p align="center">
 <a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Windows-Setup.exe"><img src="media/windows.svg" width="32%" alt="Download Windows setup"></a>
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.1.4/PaperReader-2.1.4-Linux.deb"><img src="media/debian.svg" width="32%" alt="Download Linux DEB"></a>
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.1.4/PaperReader-2.1.4-Linux.tar.gz"><img src="media/archive.svg" width="32%" alt="Download Linux archive"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Linux.deb"><img src="media/debian.svg" width="32%" alt="Download Linux DEB"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Linux.tar.gz"><img src="media/archive.svg" width="32%" alt="Download Linux archive"></a>
 </p>
 
-**Windows 2.2.1** · Windows 10 (1809+) and 11 x64 · **Linux 2.1.4** · x86-64 · [Requirements and SHA-256](GUIDE.md#downloads) · [Release notes](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v2.2.1)
+**Windows 2.2.1** · Windows 10 (1809+) and 11 x64 · **Linux 2.2.1** · x86-64 · [Requirements and SHA-256](GUIDE.md#downloads) · [Release notes](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v2.2.1)
 
-**New in Windows 2.2.1** · Use less memory in the notification area, bring selected text to the front with Ctrl + right-click and share a compatible local Qwen model with Studio 3.0.2.
+**New in 2.2.1** · Inactive PDF tabs sleep. On desktops with a system tray, the shortcut stays available after the last window closes. Compatible Qwen requests can share one model with Studio 3.0.2.
 
-The packages have no verified publisher signature. If you installed from the previous GitHub account, install this build once to switch update checks to this repository. No macOS package is available for this release.
+The packages have no verified publisher signature. If you installed from the previous GitHub account, install this build once to switch update checks to this repository. No macOS package is available for this release. The planned Mac build requires macOS 15 or later with Apple Silicon (M1 or newer). Intel Macs are unsupported.
 
 [![Paper Reader PDF viewer showing the outline, document and chat side by side](media/reader.png)](media/reader.png)
 

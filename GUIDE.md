@@ -8,7 +8,7 @@
 
 | Download | Supported desktop | Size | Verify |
 | :--- | :--- | ---: | :--- |
-| [**Windows 2.2.1 setup**](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Windows-Setup.exe) | Windows 10 (1809+) or 11 · x64 | 270 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Windows-Setup.exe.sha256) |
+| [**Windows 2.2.2 setup**](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.2/PaperReader-2.2.2-Windows-Setup.exe) | Windows 10 (1809+) or 11 · x64 | 272 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.2/PaperReader-2.2.2-Windows-Setup.exe.sha256) |
 | [**Linux 2.2.1 package**](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Linux.deb) | Ubuntu 22.04 or newer and similar · x86-64 | 296 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Linux.deb.sha256) |
 | [**Linux 2.2.1 archive**](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Linux.tar.gz) | Linux x86-64 · glibc 2.35+, libgomp1, OpenSSL 3 | 318 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Linux.tar.gz.sha256) |
 
@@ -23,9 +23,9 @@ Use the application downloads above. GitHub's automatically generated source arc
 
 ## Installation
 
-For local CPU inference, choose **Qwen3.5 4B · llama.cpp** when the model is available. Paper Reader can use an existing Qwen3.5 4B file from Ollama or the compatible GGUF file installed by Studio 3.0.2. Keep the model file on disk. Paper Reader can release the loaded model when idle or low on memory. A subsequent request may take longer to start.
+Windows can use CUDA on supported NVIDIA systems or Vulkan on compatible GPUs, including AMD and Intel Arc. Setup can download the matching CUDA components. CPU fallback is available. Install a Qwen model separately through setup or settings. To share the model, run both apps under the same Windows account and select the same GGUF file. Compatible requests with up to 8,192 tokens of context run one at a time. Loading the model after an idle period can add time. On Linux 2.2.1, the local Qwen3.5 4B engine runs on the CPU.
 
-Windows and Linux 2.2.1 include the C++ engine and offline translation files. On Linux desktops that provide a system tray, quit from the Paper Reader menu to fully exit. Closing the last window on desktops without a tray exits the app. Mac instructions below are for people with an earlier copy.
+Windows 2.2.2 and Linux 2.2.1 include the C++ engine and offline translation files. On Linux desktops that provide a system tray, quit from the Paper Reader menu to fully exit. Closing the last window on desktops without a tray exits the app. Mac instructions below are for people with an earlier copy.
 
 - **Windows** · Run the setup file and choose **English** or **Türkçe**. Choose an empty folder or keep the existing installation location. The installer copies the application and opens the setup wizard. Close Paper Reader before installing. Updates keep your existing folder.
 - **Existing macOS installations** · Open the disk image and drag Paper Reader into Applications. Open the app to choose components. If you used a numbered app bundle, quit that copy first and update the Dock shortcut after installation.
@@ -34,7 +34,7 @@ Windows and Linux 2.2.1 include the C++ engine and offline translation files. On
 ### Guided setup
 
 1. Open Paper Reader from the app icon. On a fresh Linux installation, choose **English** or **Türkçe** on first launch. On Windows, the wizard uses the language you selected at the start of installation. If you opened a PDF directly, select **Help → Setup wizard**. Choose **Full** for Qwen and automatic OCR, or **Custom** to choose them separately. Reading, annotation, OCR tools and offline English-to-Turkish translation come with every package.
-2. The wizard detects memory and recommends one Qwen model. Pick another size if needed. The wizard downloads only the selected model, plus Ollama if required. Skip Qwen to keep using your existing models.
+2. The wizard detects memory and recommends one Qwen model. Pick another size if needed. The wizard downloads the selected model and any required acceleration components. Skip Qwen to keep using your existing models.
 3. OpenAlex and cloud API keys are optional. The reader keeps them in memory for the current session. Google Translate is a separate option. When enabled, selected translation text and local answers requiring translation may be sent to Google.
 4. Review the choices before starting the model download. For setup later, select **Yardım → Kurulum sihirbazı**. Change the interface language in **Yardım → Ayarlar → Program dili**.
 5. Select **Start the guided tour** on the final screen. Replay it from **Help → Guided tour**.
@@ -58,7 +58,7 @@ Updates keep your language preference. In Paper Reader, choose **Yardım → Gü
 ## First paper
 
 1. Open a PDF from **Dosya** (File) or drag it into the window. Select a passage to translate it or use the chat panel to ask about the paper.
-2. For local summaries and answers, choose **Qwen kur…** (Install Qwen) in the settings. Paper Reader suggests a model for your hardware and checks for an existing installation. If needed it downloads Ollama and the selected model. Allow several GB of free space.
+2. For local summaries and answers, choose **Qwen kur…** (Install Qwen) in the settings. Paper Reader suggests a model for your hardware and checks for an existing installation. If needed it downloads the selected model. Allow several GB of free space.
 3. Ask **“bunu özetler misin?”** or **“Summarize this paper”**. Click the page links to compare statements with their sources. AI summaries and translations may contain mistakes.
 
 The offline English to Turkish translator is included. For **ChatGPT**, open the model menu at the bottom right of chat, choose **ChatGPT → ChatGPT account → Connect account**. Select a model and reasoning level, then click **Use**. No API key is required. Account limits apply. For Gemini with a Google account, install Antigravity. The OpenRouter option for Claude, Gemini or DeepSeek uses OpenRouter credits. A personal chat subscription does not cover those requests. Cloud connections are optional. When enabled and approved, questions and relevant excerpts may go to the chosen provider.
@@ -83,7 +83,7 @@ Protected fields and apps that restrict copying can prevent capture. Open **Sele
 
 ## Uninstall Paper Reader
 
-Save your work and quit Paper Reader first. Your papers, settings, shared technical glossary and Ollama models stay on your computer.
+Save your work and quit Paper Reader first. Your papers, settings, shared technical glossary and local models stay on your computer.
 
 - **Windows** · Right-click the open-book icon in the notification area and choose **Çıkış** (Exit). In **Settings → Apps → Installed apps**, find **Paper Reader** and choose **Uninstall**.
 - **Existing macOS installations** · Move Paper Reader from Applications to the Trash in Finder.

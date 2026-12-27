@@ -7,14 +7,14 @@
 ## Download
 
 <p align="center">
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Windows-Setup.exe"><img src="media/windows.svg" width="32%" alt="Download Windows setup"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.2/PaperReader-2.2.2-Windows-Setup.exe"><img src="media/windows.svg" width="32%" alt="Download Windows setup"></a>
 <a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Linux.deb"><img src="media/debian.svg" width="32%" alt="Download Linux DEB"></a>
 <a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Linux.tar.gz"><img src="media/archive.svg" width="32%" alt="Download Linux archive"></a>
 </p>
 
-**Windows 2.2.1** · Windows 10 (1809+) and 11 x64 · **Linux 2.2.1** · x86-64 · [Requirements and SHA-256](GUIDE.md#downloads) · [Release notes](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v2.2.1)
+**Windows 2.2.2** · Windows 10 (1809+) and 11 x64 · **Linux 2.2.1** · x86-64 · [Requirements and SHA-256](GUIDE.md#downloads) · [Release notes](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v2.2.2)
 
-**New in 2.2.1** · Inactive PDF tabs sleep. On desktops with a system tray, the shortcut stays available after the last window closes. Compatible Qwen requests can share one model with Studio 3.0.2.
+**Windows update** · Windows 2.2.2 chooses a local Qwen backend based on your hardware and available memory. When Review Research Studio 3.0.3 uses the same compatible model, the two apps can share one loaded copy.
 
 The packages have no verified publisher signature. If you installed from the previous GitHub account, install this build once to switch update checks to this repository. No macOS package is available for this release. The planned Mac build requires macOS 15 or later with Apple Silicon (M1 or newer). Intel Macs are unsupported.
 
@@ -35,7 +35,7 @@ The packages have no verified publisher signature. If you installed from the pre
 | Read a scan in night mode | Choose how to ask |
 | :--- | :--- |
 | [![OCR settings for Turkish and English in dark mode](media/night.png)](media/night.png) | [![Model picker with local and optional cloud providers](media/models.png)](media/models.png) |
-| Use optical character recognition (OCR) to make scanned pages searchable. Choose the whole file or a page range. | Use Qwen with llama.cpp or Ollama, or connect a supported cloud account. Model downloads and account limits depend on your choice. |
+| Use optical character recognition (OCR) to make scanned pages searchable. Choose the whole file or a page range. | Use Qwen with llama.cpp, or connect a supported cloud account. Model downloads and account limits depend on your choice. |
 
 Click any screenshot to enlarge it. The examples use fictional practice documents. On Wayland, use the shortcut approved by your desktop.
 

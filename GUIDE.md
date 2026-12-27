@@ -8,7 +8,7 @@
 
 | Download | Supported desktop | Size | Verify |
 | :--- | :--- | ---: | :--- |
-| [**Windows 2.2.0 setup**](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.0/PaperReader-2.2.0-Windows-Setup.exe) | Windows 10 (1809+) or 11 · x64 | 258 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.0/PaperReader-2.2.0-Windows-Setup.exe.sha256) |
+| [**Windows 2.2.1 setup**](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Windows-Setup.exe) | Windows 10 (1809+) or 11 · x64 | 270 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Windows-Setup.exe.sha256) |
 | [**Linux 2.1.4 package**](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.1.4/PaperReader-2.1.4-Linux.deb) | Ubuntu 22.04 or newer and similar · x86-64 | 355 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.1.4/PaperReader-2.1.4-Linux.deb.sha256) |
 | [**Linux 2.1.4 archive**](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.1.4/PaperReader-2.1.4-Linux.tar.gz) | Other Linux desktops · x86-64 · glibc 2.35+ | 396 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.1.4/PaperReader-2.1.4-Linux.tar.gz.sha256) |
 
@@ -23,7 +23,9 @@ Use the application downloads above. GitHub's automatically generated source arc
 
 ## Installation
 
-Windows 2.2.0 includes the C++ engine and offline translation files. You can install it over 2.1.4 in the same folder. Linux remains at 2.1.4. Mac instructions below are for people with an earlier copy.
+For Windows CPU inference, choose **Qwen3.5 4B · llama.cpp** when the model is available. Paper Reader can use an existing Qwen3.5 4B file from Ollama or the compatible GGUF file installed by Studio 3.0.2. Keep the model file on disk. Paper Reader can release the loaded model when idle or low on memory. A subsequent request may take longer to start.
+
+Windows 2.2.1 includes the C++ engine and offline translation files. You can install it over 2.1.4 in the same folder. Linux remains at 2.1.4. Mac instructions below are for people with an earlier copy.
 
 - **Windows** · Run the setup file and choose **English** or **Türkçe**. Choose an empty folder or keep the existing installation location. The installer copies the application and opens the setup wizard. Close Paper Reader before installing. Updates keep your existing folder.
 - **Existing macOS installations** · Open the disk image and drag Paper Reader into Applications. Open the app to choose components. If you used a numbered app bundle, quit that copy first and update the Dock shortcut after installation.

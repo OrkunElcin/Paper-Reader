@@ -7,14 +7,14 @@
 ## Kurulum paketleri
 
 <p align="center">
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.0/PaperReader-2.2.0-Windows-Setup.exe"><img src="media/windows.svg" width="32%" alt="Windows kurulumunu indir"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Windows-Setup.exe"><img src="media/windows.svg" width="32%" alt="Windows kurulumunu indir"></a>
 <a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.1.4/PaperReader-2.1.4-Linux.deb"><img src="media/debian.svg" width="32%" alt="Linux DEB paketini indir"></a>
 <a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.1.4/PaperReader-2.1.4-Linux.tar.gz"><img src="media/archive.svg" width="32%" alt="Linux arşivini indir"></a>
 </p>
 
-**Windows 2.2.0** · Windows 10 (1809+) ve 11 x64 · **Linux 2.1.4** · x86-64 · [Sistem gereksinimleri ve SHA-256](GUIDE.md#downloads) · [Sürüm notları](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v2.2.0)
+**Windows 2.2.1** · Windows 10 (1809+) ve 11 x64 · **Linux 2.1.4** · x86-64 · [Sistem gereksinimleri ve SHA-256](GUIDE.md#downloads) · [Sürüm notları](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v2.2.1)
 
-**Windows 2.2.0’daki yenilikler** · Büyük PDF’lerde metin arama hızlandı ve sayfalar arasında gezinirken bellek kullanımı azaldı. Sohbet, çeviri, OCR ve Word’e aktarma artık Python gerektirmiyor.
+**Windows 2.2.1’deki yenilikler** · Sağ altta beklerken daha az bellek kullanır. Ctrl + sağ tık seçim yardımcısını öne getirir. Uyumlu yerel Qwen modelini Studio 3.0.2 ile paylaşabilirsiniz.
 
 Paketlerde doğrulanmış yayıncı imzası yok. Önceki GitHub hesabından yüklediysen güncellemeleri yeni adresten almak için bu paketi bir kez elle kur. Bu sürüm için macOS paketi yok.
 
@@ -35,13 +35,13 @@ Paketlerde doğrulanmış yayıncı imzası yok. Önceki GitHub hesabından yük
 | Taranmış belgeyi gece modunda oku | Modelini seç |
 | :--- | :--- |
 | [![Gece modunda Türkçe ve İngilizce OCR ayarları](media/night.png)](media/night.png) | [![Yerel model ve bulut seçenekleri](media/models.png)](media/models.png) |
-| Optik karakter tanıma (OCR) ile taranmış sayfalarda arama yap. Belgenin tamamını veya bir sayfa aralığını seç. | Ollama üzerinden yerel Qwen kullanabilir veya desteklenen bir bulut hesabı bağlayabilirsin. Model indirme boyutu ve kullanım sınırları seçimine bağlıdır. |
+| Optik karakter tanıma (OCR) ile taranmış sayfalarda arama yap. Belgenin tamamını veya bir sayfa aralığını seç. | llama.cpp veya Ollama ile yerel Qwen kullanabilir veya desteklenen bir bulut hesabı bağlayabilirsin. Model indirme boyutu ve kullanım sınırları seçimine bağlıdır. |
 
 Görsellerde İngilizce arayüz ve örnek belgeler kullanıldı. Bir görseli büyütmek için üzerine tıkla. Wayland’da masaüstünün onayladığı klavye kısayolunu kullan.
 
 ## Performans
 
-**Paper Reader’ın yerel önizleme sürümünü** aynı Windows bilgisayarda bir ücretli PDF editörüyle karşılaştırdık. İki uygulamada da toplam 501 sayfalık aynı 10 PDF’yi kullandık. İndirilebilir Windows 2.2.0 sürümü bu değişikliklerden önce yayımlandı.
+**Paper Reader’ın yerel önizleme sürümünü** aynı Windows bilgisayarda bir ücretli PDF editörüyle karşılaştırdık. İki uygulamada da toplam 501 sayfalık aynı 10 PDF’yi kullandık. Ölçümler önceki önizleme sürümüne aittir.
 
 [![Açılış, sekme değiştirme ve pencereyi geri getirme süreleri](media/time-10-tabs.svg)](benchmarks/preview-windows.md)
 

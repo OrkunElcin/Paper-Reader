@@ -7,14 +7,14 @@
 ## Download
 
 <p align="center">
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.0/PaperReader-2.2.0-Windows-Setup.exe"><img src="media/windows.svg" width="32%" alt="Download Windows setup"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Windows-Setup.exe"><img src="media/windows.svg" width="32%" alt="Download Windows setup"></a>
 <a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.1.4/PaperReader-2.1.4-Linux.deb"><img src="media/debian.svg" width="32%" alt="Download Linux DEB"></a>
 <a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.1.4/PaperReader-2.1.4-Linux.tar.gz"><img src="media/archive.svg" width="32%" alt="Download Linux archive"></a>
 </p>
 
-**Windows 2.2.0** · Windows 10 (1809+) and 11 x64 · **Linux 2.1.4** · x86-64 · [Requirements and SHA-256](GUIDE.md#downloads) · [Release notes](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v2.2.0)
+**Windows 2.2.1** · Windows 10 (1809+) and 11 x64 · **Linux 2.1.4** · x86-64 · [Requirements and SHA-256](GUIDE.md#downloads) · [Release notes](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v2.2.1)
 
-**New in Windows 2.2.0** · Find text faster and use less memory while scrolling through large PDFs. Chat, translation, OCR and Word export now run without a bundled Python runtime.
+**New in Windows 2.2.1** · Use less memory in the notification area, bring selected text to the front with Ctrl + right-click and share a compatible local Qwen model with Studio 3.0.2.
 
 The packages have no verified publisher signature. If you installed from the previous GitHub account, install this build once to switch update checks to this repository. No macOS package is available for this release.
 
@@ -35,13 +35,13 @@ The packages have no verified publisher signature. If you installed from the pre
 | Read a scan in night mode | Choose how to ask |
 | :--- | :--- |
 | [![OCR settings for Turkish and English in dark mode](media/night.png)](media/night.png) | [![Model picker with local and optional cloud providers](media/models.png)](media/models.png) |
-| Use optical character recognition (OCR) to make scanned pages searchable. Choose the whole file or a page range. | Use Qwen through Ollama or connect a supported cloud account. Model downloads and account limits depend on your choice. |
+| Use optical character recognition (OCR) to make scanned pages searchable. Choose the whole file or a page range. | Use Qwen with llama.cpp or Ollama, or connect a supported cloud account. Model downloads and account limits depend on your choice. |
 
 Click any screenshot to enlarge it. The examples use fictional practice documents. On Wayland, use the shortcut approved by your desktop.
 
 ## Benchmark
 
-We tested a **local Paper Reader preview** and one paid PDF editor on the same Windows PC with ten PDFs totaling 501 pages. The downloadable Windows 2.2.0 release predates this preview.
+We tested a **local Paper Reader preview** and one paid PDF editor on the same Windows PC with ten PDFs totaling 501 pages. These measurements are from the earlier preview build.
 
 [![Time to show the page in seconds for launch and milliseconds for tab switching and window restore](media/time-10-tabs.svg)](benchmarks/preview-windows.md)
 

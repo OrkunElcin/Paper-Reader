@@ -4,13 +4,13 @@
 
 [Installation](#installation) · [Guided tour](#guided-tour) · [First paper](#first-paper) · [Technical glossary](#technical-glossary) · [Uninstall](#uninstall-paper-reader)
 
-## Paper Reader 2.1.4
+## Downloads
 
 | Download | Supported desktop | Size | Verify |
 | :--- | :--- | ---: | :--- |
-| [**Windows setup**](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.1.4/PaperReader-2.1.4-Windows-Setup.exe) | Windows 10 (1809+) or 11 · x64 | 308 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.1.4/PaperReader-2.1.4-Windows-Setup.exe.sha256) |
-| [**Linux package**](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.1.4/PaperReader-2.1.4-Linux.deb) | Ubuntu 22.04 or newer and similar · x86-64 | 355 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.1.4/PaperReader-2.1.4-Linux.deb.sha256) |
-| [**Linux archive**](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.1.4/PaperReader-2.1.4-Linux.tar.gz) | Other Linux desktops · x86-64 · glibc 2.35+ | 396 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.1.4/PaperReader-2.1.4-Linux.tar.gz.sha256) |
+| [**Windows 2.2.0 setup**](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.0/PaperReader-2.2.0-Windows-Setup.exe) | Windows 10 (1809+) or 11 · x64 | 258 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.0/PaperReader-2.2.0-Windows-Setup.exe.sha256) |
+| [**Linux 2.1.4 package**](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.1.4/PaperReader-2.1.4-Linux.deb) | Ubuntu 22.04 or newer and similar · x86-64 | 355 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.1.4/PaperReader-2.1.4-Linux.deb.sha256) |
+| [**Linux 2.1.4 archive**](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.1.4/PaperReader-2.1.4-Linux.tar.gz) | Other Linux desktops · x86-64 · glibc 2.35+ | 396 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.1.4/PaperReader-2.1.4-Linux.tar.gz.sha256) |
 
 
 No verified publisher signature is provided. Your operating system may warn before opening a package. Check that you trust the download source and compare its SHA-256 checksum before installation.
@@ -23,7 +23,7 @@ Use the application downloads above. GitHub's automatically generated source arc
 
 ## Installation
 
-Windows and Linux packages are available for 2.1.4. Mac instructions below are for people with an earlier copy.
+Windows 2.2.0 includes the C++ engine and offline translation files. You can install it over 2.1.4 in the same folder. Linux remains at 2.1.4. Mac instructions below are for people with an earlier copy.
 
 - **Windows** · Run the setup file and choose **English** or **Türkçe**. Choose an empty folder or keep the existing installation location. The installer copies the application and opens the setup wizard. Close Paper Reader before installing. Updates keep your existing folder.
 - **Existing macOS installations** · Open the disk image and drag Paper Reader into Applications. Open the app to choose components. If you used a numbered app bundle, quit that copy first and update the Dock shortcut after installation.
@@ -35,7 +35,7 @@ Windows and Linux packages are available for 2.1.4. Mac instructions below are f
 2. The wizard detects memory and recommends one Qwen model. Pick another size if needed. The wizard downloads only the selected model, plus Ollama if required. Skip Qwen to keep using your existing models.
 3. OpenAlex and cloud API keys are optional. The reader keeps them in memory for the current session. Google Translate is a separate option. When enabled, selected translation text and local answers requiring translation may be sent to Google.
 4. Review the choices before starting the model download. For setup later, select **Yardım → Kurulum sihirbazı**. Change the interface language in **Yardım → Ayarlar → Program dili**.
-5. In 2.1.4, select **Start the guided tour** on the final screen. Replay it from **Help → Guided tour**.
+5. Select **Start the guided tour** on the final screen. Replay it from **Help → Guided tour**.
 
 **Türkçe** · Windows kurulumunda önce dili, ardından klasörü seçin. Linux’ta ilk kurulum için uygulamayı simgesinden açarak dil seçin. macOS’ta uygulamayı Applications klasörüne kopyalayın. Linux’ta özel konum için arşivi istediğiniz klasöre çıkarın. **Yardım → Kurulum sihirbazı** bölümünden bileşenleri seçin. Qwen ve API anahtarları isteğe bağlıdır. Sohbetin sağ altındaki model menüsünden **ChatGPT → ChatGPT hesabı → Hesabı bağla** yolunu izleyin. Modeli ve akıl yürütme düzeyini seçip **Kullan** düğmesine basın. ChatGPT hesabıyla giriş için API anahtarı gerekmez. Metin gönderilmeden önce onayınız istenir.
 

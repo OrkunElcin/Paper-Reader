@@ -7,14 +7,16 @@
 ## Kurulum paketleri
 
 <p align="center">
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.1.4/PaperReader-2.1.4-Windows-Setup.exe"><img src="media/windows.svg" width="32%" alt="Windows kurulumunu indir"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.0/PaperReader-2.2.0-Windows-Setup.exe"><img src="media/windows.svg" width="32%" alt="Windows kurulumunu indir"></a>
 <a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.1.4/PaperReader-2.1.4-Linux.deb"><img src="media/debian.svg" width="32%" alt="Linux DEB paketini indir"></a>
 <a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.1.4/PaperReader-2.1.4-Linux.tar.gz"><img src="media/archive.svg" width="32%" alt="Linux arşivini indir"></a>
 </p>
 
-**2.1.4** · Windows 10 (1809+) ve 11 x64 · Linux x86-64 · [Sistem gereksinimleri ve SHA-256](GUIDE.md#paper-reader-214) · [Sürüm notları](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v2.1.4)
+**Windows 2.2.0** · Windows 10 (1809+) ve 11 x64 · **Linux 2.1.4** · x86-64 · [Sistem gereksinimleri ve SHA-256](GUIDE.md#downloads) · [Sürüm notları](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v2.2.0)
 
-Paketlerde doğrulanmış yayıncı imzası yok. Önceki GitHub hesabından yüklediysen güncellemeleri yeni adresten almak için bu paketi bir kez elle kur. Bu sürümün macOS paketi henüz hazır değil.
+**Windows 2.2.0’daki yenilikler** · Büyük PDF’lerde metin arama hızlandı ve sayfalar arasında gezinirken bellek kullanımı azaldı. Sohbet, çeviri, OCR ve Word’e aktarma artık Python gerektirmiyor.
+
+Paketlerde doğrulanmış yayıncı imzası yok. Önceki GitHub hesabından yüklediysen güncellemeleri yeni adresten almak için bu paketi bir kez elle kur. Bu sürüm için macOS paketi yok.
 
 [![Paper Reader ile PDF okuma, bölüm başlıkları ve sohbet paneli](media/reader.png)](media/reader.png)
 

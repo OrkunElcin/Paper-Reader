@@ -7,14 +7,16 @@
 ## Download
 
 <p align="center">
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.1.4/PaperReader-2.1.4-Windows-Setup.exe"><img src="media/windows.svg" width="32%" alt="Download Windows setup"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.0/PaperReader-2.2.0-Windows-Setup.exe"><img src="media/windows.svg" width="32%" alt="Download Windows setup"></a>
 <a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.1.4/PaperReader-2.1.4-Linux.deb"><img src="media/debian.svg" width="32%" alt="Download Linux DEB"></a>
 <a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.1.4/PaperReader-2.1.4-Linux.tar.gz"><img src="media/archive.svg" width="32%" alt="Download Linux archive"></a>
 </p>
 
-**2.1.4** · Windows 10 (1809+) and 11 x64 · Linux x86-64 · [Requirements and SHA-256](GUIDE.md#paper-reader-214) · [Release notes](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v2.1.4)
+**Windows 2.2.0** · Windows 10 (1809+) and 11 x64 · **Linux 2.1.4** · x86-64 · [Requirements and SHA-256](GUIDE.md#downloads) · [Release notes](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v2.2.0)
 
-These packages have no verified publisher signature. If you installed from the previous GitHub account, install this build once to switch update checks to this repository. A macOS package for this release is pending.
+**New in Windows 2.2.0** · Find text faster and use less memory while scrolling through large PDFs. Chat, translation, OCR and Word export now run without a bundled Python runtime.
+
+The packages have no verified publisher signature. If you installed from the previous GitHub account, install this build once to switch update checks to this repository. No macOS package is available for this release.
 
 [![Paper Reader PDF viewer showing the outline, document and chat side by side](media/reader.png)](media/reader.png)
 

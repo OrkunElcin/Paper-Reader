@@ -1,0 +1,36 @@
+name: Check downloads on Apple Silicon
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  check:
+    runs-on: macos-26
+    timeout-minutes: 2
+    steps:
+      - name: Verify Apple Silicon
+        shell: bash
+        run: |
+          set -euo pipefail
+          arch="$(uname -m)"
+          echo "Processor $arch"
+          sw_vers -productVersion
+          test "$arch" = arm64
+
+      - name: Check public release links without downloading packages
+        shell: bash
+        run: |
+          set -euo pipefail
+          for prefix in \
+            'https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Linux' \
+            'https://github.com/OrkunElcin/Review-Research-Studio/releases/download/v3.0.2/ReviewResearchStudio-Linux'
+          do
+            for ext in deb tar.gz; do
+              url="$prefix.$ext"
+              status="$(curl --proto '=https' --proto-redir '=https' -fsSIL --max-time 18 -o /dev/null -w '%{http_code}' "$url")"
+              echo "$status $url"
+              test "$status" = 200
+            done
+          done

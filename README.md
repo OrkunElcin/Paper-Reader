@@ -7,14 +7,16 @@
 ## Download
 
 <p align="center">
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.4/PaperReader-2.2.4-Windows-Setup.exe"><img src="media/windows.svg" width="32%" alt="Download Windows setup"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.5/PaperReader-2.2.5-Windows-Setup.exe"><img src="media/windows.svg" width="32%" alt="Download Windows setup"></a>
 <a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Linux.deb"><img src="media/debian.svg" width="32%" alt="Download Linux DEB"></a>
 <a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Linux.tar.gz"><img src="media/archive.svg" width="32%" alt="Download Linux archive"></a>
 </p>
 
-**Windows 2.2.4** · Windows 10 (1809+) and 11 x64 · **Linux 2.2.1** · x86-64 · [Requirements and SHA-256](GUIDE.md#downloads) · [Release notes](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v2.2.4)
+**Windows 2.2.5** · Windows 10 (1809+) and 11 x64 · **Linux 2.2.1** · x86-64 · [Requirements and SHA-256](GUIDE.md#downloads) · [Release notes](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v2.2.5)
 
-**New in Windows 2.2.4** · Jump straight to a chart, table or numbered equation. Right-click to copy it at high resolution or save a PNG. [Explore the screenshots](GALLERY.md)
+**New in Windows 2.2.5** · Open EPUB books and start reading while the remaining chapters load. For DjVu and DJV, choose the optional DjVuLibre tools under **Help → Setup wizard**. [Book formats and limitations](GUIDE.md#epub-and-djvu-on-windows)
+
+**Figures, tables and equations** · Jump straight to a chart, table or numbered equation. Right-click to copy it at high resolution or save a PNG. [Explore the screenshots](GALLERY.md)
 
 The packages have no verified publisher signature. If you installed from the previous GitHub account, install this build once to switch update checks to this repository. No macOS package is available for this release. The planned Mac build requires macOS 15 or later with Apple Silicon (M1 or newer). Intel Macs are unsupported.
 

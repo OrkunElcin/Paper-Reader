@@ -8,7 +8,7 @@
 
 | Download | Supported desktop | Size | Verify |
 | :--- | :--- | ---: | :--- |
-| [**Windows 2.2.5 setup**](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.5/PaperReader-2.2.5-Windows-Setup.exe) | Windows 10 (1809+) or 11 · x64 | 272 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.5/PaperReader-2.2.5-Windows-Setup.exe.sha256) |
+| [**Windows 2.2.6 setup**](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.6/PaperReader-2.2.6-Windows-Setup.exe) | Windows 10 (1809+) or 11 · x64 | 272 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.6/PaperReader-2.2.6-Windows-Setup.exe.sha256) |
 | [**Linux 2.2.1 package**](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Linux.deb) | Ubuntu 22.04 or newer and similar · x86-64 | 296 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Linux.deb.sha256) |
 | [**Linux 2.2.1 archive**](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Linux.tar.gz) | Linux x86-64 · glibc 2.35+, libgomp1, OpenSSL 3 | 318 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Linux.tar.gz.sha256) |
 
@@ -25,11 +25,11 @@ Use the application downloads above. GitHub's automatically generated source arc
 
 Windows can use CUDA on supported NVIDIA systems or Vulkan on compatible GPUs, including AMD and Intel Arc. Setup can download the matching CUDA components. CPU fallback is available. Install a Qwen model separately through setup or settings. To share the model, run both apps under the same Windows account and select the same GGUF file. Compatible requests with up to 8,192 tokens of context run one at a time. Loading the model after an idle period can add time. On Linux 2.2.1, the local Qwen3.5 4B engine runs on the CPU.
 
-Windows 2.2.5 shares both Qwen timers with Review Research Studio 3.0.4. Open **Settings** to change them. By default, Qwen sleeps after 45 seconds of inactivity if memory is low and closes after 300 seconds of inactivity.
+Windows 2.2.6 shares both Qwen timers with Review Research Studio 3.0.4. Open **Settings** to change them. By default, Qwen sleeps after 45 seconds of inactivity if memory is low and closes after 300 seconds of inactivity.
 
 Both timers start when the last request finishes. Set the sleep delay to zero to disable automatic sleep, or the keep-alive time to zero to unload after each request. The apps also work independently. If you edit both windows at once, the second window shows the latest values for review before saving. Critical memory pressure can release the idle model sooner.
 
-Windows 2.2.5 and Linux 2.2.1 include the C++ engine and offline translation files. On Linux desktops that provide a system tray, quit from the Paper Reader menu to fully exit. Closing the last window on desktops without a tray exits the app. Mac instructions below are for people with an earlier copy.
+Windows 2.2.6 and Linux 2.2.1 include the C++ engine and offline translation files. On Linux desktops that provide a system tray, quit from the Paper Reader menu to fully exit. Closing the last window on desktops without a tray exits the app. Mac instructions below are for people with an earlier copy.
 
 - **Windows** · Run the setup file and choose **English** or **Türkçe**. Choose an empty folder or keep the existing installation location. The installer copies the application and opens the setup wizard. Close Paper Reader before installing. Updates keep your existing folder.
 - **Existing macOS installations** · Open the disk image and drag Paper Reader into Applications. Open the app to choose components. If you used a numbered app bundle, quit that copy first and update the Dock shortcut after installation.
@@ -60,10 +60,10 @@ The tour includes a practice PDF and a local web page. You can skip steps and co
 Use **File → Open**, drag a book into the window, or choose **Open with → Paper Reader** in File Explorer. Setup preserves existing default apps. These formats open read-only.
 
 - **EPUB** works offline with no extra installation. For books with multiple chapters the first part opens while pagination continues. Wait for the page count before searching or asking about the whole book. Encrypted EPUBs are unsupported. Complex styling and formulas may differ from the publisher’s layout.
-- **DjVu and DJV** require an optional setup step. Choose **Help → Setup wizard**, select **DjVu / DJV**, and complete setup. The wizard needs an internet connection and Windows tar with Zstandard support. It downloads about 9 MB of pinned [MSYS2 packages](https://packages.msys2.org/packages/mingw-w64-ucrt-x86_64-djvulibre) and verifies their SHA-256 checksums. Reading then works offline. Use a single-page or bundled file. Indirect documents with separate page files are unsupported.
+- **DjVu and DJV** open offline with the included Rust decoder. Single-page and bundled documents are supported. Indirect documents that reference separate page files are unsupported. The first page fits the window. Other tabs load as you visit them.
 - **Figures, tables and equations** can be copied or saved as PNG when detected. Detection and search depend on text and layout. Use the camera shortcut to capture unrecognized regions in a scan.
 
-[DjVuLibre](https://djvu.sourceforge.net/) is an independent GPL-licensed program. Its tools are installed separately in %LOCALAPPDATA%\Programs\DjVuLibre-3.5.30-ucrt64 and remain there if you uninstall Paper Reader. PDF and EPUB work without these tools.
+Paper Reader uses a modified [djvu-rs](https://github.com/matyushkin/djvu-rs) decoder. The installer includes third-party notices under licenses/rust. Upgrading leaves any previously installed standalone tools untouched.
 
 ## Updating
 
@@ -73,7 +73,7 @@ Updates keep your language preference. In Paper Reader, choose **Yardım → Gü
 
 [Follow the English screenshot guide](GALLERY.md) · [Türkçe görsel rehber](GALLERY.tr.md) · [Practice PDF with simulated data](cooling-study.pdf?raw=1)
 
-Windows 2.2.5 can list figures, tables and numbered equations. Click **Figures, tables and equations** next to Find and select an entry on the left. Detection depends on captions, numbering, layout and the text available in the PDF. Right-click a detected item to copy it or save a PNG. For other areas, drag with **Take a snapshot**. A blue selection stays visible until you click elsewhere or press Esc. Use **View → Favorite** to change the camera shortcut.
+Windows 2.2.6 can list figures, tables and numbered equations. Click **Figures, tables and equations** next to Find and select an entry on the left. Detection depends on captions, numbering, layout and the text available in the PDF. Right-click a detected item to copy it or save a PNG. For other areas, drag with **Take a snapshot**. A blue selection stays visible until you click elsewhere or press Esc. Use **View → Favorite** to change the camera shortcut.
 
 
 1. Open a PDF from **Dosya** (File) or drag it into the window. Select a passage to translate it or use the chat panel to ask about the paper.

@@ -7,14 +7,14 @@
 ## Kurulum paketleri
 
 <p align="center">
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.5/PaperReader-2.2.5-Windows-Setup.exe"><img src="media/windows.svg" width="32%" alt="Windows kurulumunu indir"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.6/PaperReader-2.2.6-Windows-Setup.exe"><img src="media/windows.svg" width="32%" alt="Windows kurulumunu indir"></a>
 <a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Linux.deb"><img src="media/debian.svg" width="32%" alt="Linux DEB paketini indir"></a>
 <a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Linux.tar.gz"><img src="media/archive.svg" width="32%" alt="Linux arşivini indir"></a>
 </p>
 
-**Windows 2.2.5** · Windows 10 (1809+) ve 11 x64 · **Linux 2.2.1** · x86-64 · [Sistem gereksinimleri ve SHA-256](GUIDE.md#downloads) · [Sürüm notları](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v2.2.5)
+**Windows 2.2.6** · Windows 10 (1809+) ve 11 x64 · **Linux 2.2.1** · x86-64 · [Sistem gereksinimleri ve SHA-256](GUIDE.md#downloads) · [Sürüm notları](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v2.2.6)
 
-**Windows 2.2.5 ile yeni** · EPUB kitabının kalan bölümleri hazırlanırken okumaya başla. DjVu ve DJV için **Yardım → Kurulum sihirbazı** bölümünden isteğe bağlı DjVuLibre araçlarını seç. [Kitap biçimleri ve sınırlamalar](GUIDE.md#epub-and-djvu-on-windows)
+**Windows 2.2.6 ile yeni** · DjVu ve DJV dosyalarını çevrimdışı açabilirsin. Dahili Rust okuyucusu yalnızca bu dosyaları açtığında yüklenir. Metin ararken sıkıştırılmış sayfa görselleri belleğe kopyalanmaz. [Kitap biçimleri ve sınırlamalar](GUIDE.md#epub-and-djvu-on-windows)
 
 **Şekil, tablo ve denklemler** · Grafiğe, tabloya veya numaralı denkleme doğrudan git. Sağ tıklayarak yüksek çözünürlükte kopyala veya PNG olarak kaydet. [Görsel rehberi aç](GALLERY.tr.md)
 

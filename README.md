@@ -7,14 +7,14 @@
 ## Download
 
 <p align="center">
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.5/PaperReader-2.2.5-Windows-Setup.exe"><img src="media/windows.svg" width="32%" alt="Download Windows setup"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.6/PaperReader-2.2.6-Windows-Setup.exe"><img src="media/windows.svg" width="32%" alt="Download Windows setup"></a>
 <a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Linux.deb"><img src="media/debian.svg" width="32%" alt="Download Linux DEB"></a>
 <a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Linux.tar.gz"><img src="media/archive.svg" width="32%" alt="Download Linux archive"></a>
 </p>
 
-**Windows 2.2.5** · Windows 10 (1809+) and 11 x64 · **Linux 2.2.1** · x86-64 · [Requirements and SHA-256](GUIDE.md#downloads) · [Release notes](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v2.2.5)
+**Windows 2.2.6** · Windows 10 (1809+) and 11 x64 · **Linux 2.2.1** · x86-64 · [Requirements and SHA-256](GUIDE.md#downloads) · [Release notes](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v2.2.6)
 
-**New in Windows 2.2.5** · Open EPUB books and start reading while the remaining chapters load. For DjVu and DJV, choose the optional DjVuLibre tools under **Help → Setup wizard**. [Book formats and limitations](GUIDE.md#epub-and-djvu-on-windows)
+**New in Windows 2.2.6** · Open DjVu and DJV files offline with the built-in Rust reader. It loads when you open a DjVu book. Text search now skips the compressed images. [Book formats and limitations](GUIDE.md#epub-and-djvu-on-windows)
 
 **Figures, tables and equations** · Jump straight to a chart, table or numbered equation. Right-click to copy it at high resolution or save a PNG. [Explore the screenshots](GALLERY.md)
 

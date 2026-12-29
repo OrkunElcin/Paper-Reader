@@ -7,13 +7,13 @@
 ## Kurulum paketleri
 
 <p align="center">
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/rust-v0.6.7/PaperReader-Rust-0.6.7-Windows-x64-Setup.exe"><img src="media/rust-windows.svg" width="32%" alt="Windows x64 kurulumu"></a>
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/rust-v0.6.7/PaperReader-Rust-0.6.7-Linux-x64.tar.gz"><img src="media/rust-archive.svg" width="32%" alt="Linux x64 kurulumu"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.0/PaperReader-3.0.0-Windows-x64-Setup.exe"><img src="media/reader-windows.svg" width="32%" alt="Windows x64 kurulumu"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.0/PaperReader-3.0.0-Linux-x64.tar.gz"><img src="media/reader-archive.svg" width="32%" alt="Linux x64 kurulumu"></a>
 </p>
 
-**Paper Reader Rust 0.6.7** · [Kurulum ve doğrulama](GUIDE.md#downloads) · [Sürüm notları](https://github.com/OrkunElcin/Paper-Reader/releases/tag/rust-v0.6.7)
+**Paper Reader 3.0.0** · [Kurulum ve doğrulama](GUIDE.md#downloads) · [Sürüm notları](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v3.0.0)
 
-Windows kurulumu, yüklü uygulamalara **Paper Reader Rust** kaydını ekler. Güncellemeden önce açık Rust pencerelerini kapat. 2.2.6 yüklü kalabilir. Yerel Qwen model dosyası ayrıca indirilir.
+Windows kurulumu, yüklü uygulamalara **Paper Reader** kaydını ekler. Güncellemeden önce açık Paper Reader pencerelerini kapat. 2.2.6 yüklü kalabilir. Yerel Qwen model dosyası ayrıca indirilir.
 
 Paketlerde doğrulanmış yayıncı imzası yok. Kurulumdan önce SHA-256 değerini kontrol et. Aşağıdaki ekran görüntüleri önceki sürümlerden. Denetimler ve özellikler platforma göre değişebilir.
 
@@ -69,15 +69,15 @@ Windows’ta başka bir uygulamadan metin seçip **Ctrl + sağ tık** kullan. [G
 
 ## Performans
 
-**Windows 11** · Paper Reader Rust 0.6.7, SumatraPDF 3.6.1 ve ücretli bir PDF editörü aynı belgelerle denendi. On PDF testinde süre son sekmenin ilk sayfası göründüğünde durdu. Grafikte her satırın ölçeği ayrı.
+**Windows 11** · Paper Reader 3.0.0, SumatraPDF 3.6.1 ve ücretli bir PDF editörü aynı belgelerle denendi. On PDF testinde süre son sekmenin ilk sayfası göründüğünde durdu. Grafikte her satırın ölçeği ayrı.
 
-Rust bu dört testte en az özel fiziksel belleği kullandı. Tek PDF’te fark yalnızca 0,38 MiB oldu. SumatraPDF simge durumundaki pencereyi 4,36 ms daha erken açtı. Ücretli editör daha küçük bir pencerede açıldı. Sayfa görüntülemeyi ölçtük. Yapay zekâ çalıştırmadık. Küçük süre farkları ölçüm belirsizliği içinde kalabilir.
+Paper Reader 3.0.0 sürümünü aynı bilgisayarda yeniden ölçtük. Diğer iki uygulama için aynı dosyalarla yaptığımız önceki ölçümleri kullandık. Ücretli editör daha küçük bir pencerede açıldı. Yapay zekâ çalıştırmadık.
 
-![Sayfanın görünme süresi](media/rust-067/time.svg)
+![Sayfanın görünme süresi](media/reader-300/time.svg)
 
-![Uygulamaya özel fiziksel bellek](media/rust-067/memory.svg)
+![Uygulamaya özel fiziksel bellek](media/reader-300/memory.svg)
 
-[Yöntem ve sonuçlar](benchmarks/windows-rust-067.tr.md) · [Ortancalar](benchmarks/windows-rust-067.csv) · [Denemeler](benchmarks/windows-rust-067-runs.csv) · [Örnekler](benchmarks/windows-rust-067-samples.csv) · [Düzenlemeler](benchmarks/windows-rust-067-edited.csv)
+[Yöntem ve sonuçlar](benchmarks/windows-300.tr.md) · [Ortancalar](benchmarks/windows-300.csv) · [Denemeler](benchmarks/windows-300-runs.csv) · [Örnekler](benchmarks/windows-300-samples.csv)
 
 ## İlk belgeni aç
 

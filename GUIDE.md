@@ -1,4 +1,4 @@
-[← Paper Reader](README.md) · [Türkçe](README.tr.md) · [Benchmark](benchmarks/windows-rust-067.md)
+[← Paper Reader](README.md) · [Türkçe](README.tr.md) · [Benchmark](benchmarks/windows-300.md)
 
 # Download and setup guide
 
@@ -6,10 +6,10 @@
 
 ## Downloads
 
-| Rust 0.6.7 | Size | Verify |
+| Paper Reader 3.0.0 | Size | Verify |
 |:--|--:|:--|
-| [Windows x64](https://github.com/OrkunElcin/Paper-Reader/releases/download/rust-v0.6.7/PaperReader-Rust-0.6.7-Windows-x64-Setup.exe) | 78.1 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/rust-v0.6.7/PaperReader-Rust-0.6.7-Windows-x64-Setup.exe.sha256) |
-| [Linux x64](https://github.com/OrkunElcin/Paper-Reader/releases/download/rust-v0.6.7/PaperReader-Rust-0.6.7-Linux-x64.tar.gz) | 99.7 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/rust-v0.6.7/PaperReader-Rust-0.6.7-Linux-x64.tar.gz.sha256) |
+| [Windows x64](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.0/PaperReader-3.0.0-Windows-x64-Setup.exe) | 78.1 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.0/PaperReader-3.0.0-Windows-x64-Setup.exe.sha256) |
+| [Linux x64](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.0/PaperReader-3.0.0-Linux-x64.tar.gz) | 99.7 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.0/PaperReader-3.0.0-Linux-x64.tar.gz.sha256) |
 
 These packages are unsigned. Check the SHA-256 value against the matching file. GitHub’s automatic source archives contain the public website. The application source is private.
 
@@ -17,11 +17,11 @@ These packages are unsigned. Check the SHA-256 value against the matching file. 
 
 ### Windows x64
 
-Close any running Rust copy, save your edits and run the setup file. You can keep 2.2.6 installed. Select **Paper Reader Rust** in Windows Settings → Apps → Installed apps to remove the Rust reader. To update, run the newer installer in the same folder.
+Save your edits, close Paper Reader and run the setup file. You can keep 2.2.6 installed. Select **Paper Reader** in Windows Settings → Apps → Installed apps to remove the application. If two entries are present, check the version number before uninstalling. The default installation folder is %LOCALAPPDATA%\Programs\Paper Reader.
 
-**Türkçe** · Düzenlemelerini kaydet, açık Rust pencerelerini kapat ve kurulum dosyasını çalıştır. Güncellemek için aynı klasörü seç. Windows Ayarlar → Uygulamalar → Yüklü uygulamalar bölümünden **Paper Reader Rust** adıyla kaldırabilirsin.
+**Türkçe** · Düzenlemelerini kaydet, açık Paper Reader pencerelerini kapat ve kurulum dosyasını çalıştır. İki kayıt varsa kaldırmadan önce sürüm numarasına bak. Windows Ayarlar → Uygulamalar → Yüklü uygulamalar bölümünden **Paper Reader** adıyla kaldırabilirsin.
 
-The Windows PDF reader is written in Rust. Some dialogs and local AI use native C++ components. Qwen weights and OPUS-MT translation data are separate. See the installed Guide.txt for shortcuts, model setup and language options.
+Some dialogs and local AI use native C++ components. Qwen weights and OPUS-MT translation data are separate. See the installed Guide.txt for shortcuts, model setup and language options.
 
 ### Unix desktop packages
 
@@ -76,10 +76,10 @@ The tour includes a practice PDF and a local web page. You can skip steps and co
 Use **File → Open**, drag a book into the window, or choose **Open with → Paper Reader** in File Explorer. Setup preserves existing default apps. These formats open read-only.
 
 - **EPUB** works offline with no extra installation. For books with multiple chapters the first part opens while pagination continues. Wait for the page count before searching or asking about the whole book. Encrypted EPUBs are unsupported. Complex styling and formulas may differ from the publisher’s layout.
-- **DjVu and DJV** open offline with the included Rust decoder. Single-page and bundled documents are supported. Indirect documents that reference separate page files are unsupported. The first page fits the window. Other tabs load as you visit them.
+- **DjVu and DJV** open offline with the included decoder. Single-page and bundled documents are supported. Indirect documents that reference separate page files are unsupported. The first page fits the window. Other tabs load as you visit them.
 - **Figures, tables and equations** can be copied or saved as PNG when detected. Detection and search depend on text and layout. Use the camera shortcut to capture unrecognized regions in a scan.
 
-Paper Reader uses a modified [djvu-rs](https://github.com/matyushkin/djvu-rs) decoder. The installer includes third-party notices under licenses/rust. Upgrading leaves any previously installed standalone tools untouched.
+Paper Reader uses a modified [djvu-rs](https://github.com/matyushkin/djvu-rs) decoder. The installer includes third-party notices in the licenses folder. Upgrading leaves any previously installed standalone tools untouched.
 
 ## Updating
 

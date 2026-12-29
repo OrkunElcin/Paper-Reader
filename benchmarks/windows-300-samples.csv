@@ -1416,535 +1416,515 @@ SumatraPDF 3.6.1,Switch and restore,1,66214.99,mb,,96.4
 SumatraPDF 3.6.1,Switch and restore,1,66483.27,mb,,96.4
 SumatraPDF 3.6.1,Switch and restore,1,66750.64,mb,,96.4
 SumatraPDF 3.6.1,Switch and restore,1,67025.04,mb,,96.4
-Paper Reader Rust 0.6.7,Open one PDF,1,260.72,launch,,
-Paper Reader Rust 0.6.7,Open one PDF,1,271.73,mb,,0.79
-Paper Reader Rust 0.6.7,Open one PDF,1,378.55,page,1,
-Paper Reader Rust 0.6.7,Open one PDF,1,539.8,mb,,11.01
-Paper Reader Rust 0.6.7,Open one PDF,1,798.6,mb,,11.01
-Paper Reader Rust 0.6.7,Open one PDF,1,1076.99,mb,,11.01
-Paper Reader Rust 0.6.7,Open one PDF,1,1353.14,mb,,11.01
-Paper Reader Rust 0.6.7,Open one PDF,1,1620.71,mb,,11.01
-Paper Reader Rust 0.6.7,Open one PDF,1,1888.68,mb,,11.01
-Paper Reader Rust 0.6.7,Open one PDF,1,2155.93,mb,,11.01
-Paper Reader Rust 0.6.7,Open one PDF,1,2420.87,mb,,11.01
-Paper Reader Rust 0.6.7,Open one PDF,1,2689.27,mb,,11.01
-Paper Reader Rust 0.6.7,Open one PDF,1,2956.04,mb,,11.01
-Paper Reader Rust 0.6.7,Open one PDF,1,3219.89,mb,,11.01
-Paper Reader Rust 0.6.7,Open one PDF,1,3484.71,mb,,11.01
-Paper Reader Rust 0.6.7,Open one PDF,1,3750.32,mb,,11.01
-Paper Reader Rust 0.6.7,Open one PDF,1,4013.24,mb,,11.01
-Paper Reader Rust 0.6.7,Open one PDF,1,4278.78,mb,,11.01
-Paper Reader Rust 0.6.7,Open one PDF,1,4547.08,mb,,11.01
-Paper Reader Rust 0.6.7,Open one PDF,1,4814.07,mb,,11.01
-Paper Reader Rust 0.6.7,Open one PDF,1,5074.88,mb,,11.01
-Paper Reader Rust 0.6.7,Open one PDF,1,5335.88,mb,,11.01
-Paper Reader Rust 0.6.7,Open one PDF,1,5593.53,mb,,11.01
-Paper Reader Rust 0.6.7,Open one PDF,1,5862.81,mb,,11.01
-Paper Reader Rust 0.6.7,Open one PDF,2,4.0,launch,,
-Paper Reader Rust 0.6.7,Open one PDF,2,13.32,mb,,1.23
-Paper Reader Rust 0.6.7,Open one PDF,2,91.23,page,0,
-Paper Reader Rust 0.6.7,Open one PDF,2,142.61,page,1,
-Paper Reader Rust 0.6.7,Open one PDF,2,287.19,mb,,11.32
-Paper Reader Rust 0.6.7,Open one PDF,2,552.54,mb,,11.32
-Paper Reader Rust 0.6.7,Open one PDF,2,825.8,mb,,11.32
-Paper Reader Rust 0.6.7,Open one PDF,2,1100.0,mb,,11.32
-Paper Reader Rust 0.6.7,Open one PDF,2,1366.62,mb,,11.32
-Paper Reader Rust 0.6.7,Open one PDF,2,1632.79,mb,,11.32
-Paper Reader Rust 0.6.7,Open one PDF,2,1899.74,mb,,11.32
-Paper Reader Rust 0.6.7,Open one PDF,2,2162.0,mb,,11.32
-Paper Reader Rust 0.6.7,Open one PDF,2,2424.79,mb,,11.32
-Paper Reader Rust 0.6.7,Open one PDF,2,2687.45,mb,,11.32
-Paper Reader Rust 0.6.7,Open one PDF,2,2955.99,mb,,11.32
-Paper Reader Rust 0.6.7,Open one PDF,2,3224.21,mb,,11.32
-Paper Reader Rust 0.6.7,Open one PDF,2,3486.92,mb,,11.32
-Paper Reader Rust 0.6.7,Open one PDF,2,3750.26,mb,,11.32
-Paper Reader Rust 0.6.7,Open one PDF,2,4011.82,mb,,11.32
-Paper Reader Rust 0.6.7,Open one PDF,2,4276.69,mb,,11.32
-Paper Reader Rust 0.6.7,Open one PDF,2,4538.92,mb,,11.32
-Paper Reader Rust 0.6.7,Open one PDF,2,4813.56,mb,,11.32
-Paper Reader Rust 0.6.7,Open one PDF,2,5075.46,mb,,11.32
-Paper Reader Rust 0.6.7,Open one PDF,2,5347.5,mb,,11.32
-Paper Reader Rust 0.6.7,Open one PDF,2,5626.16,mb,,11.32
-Paper Reader Rust 0.6.7,Open one PDF,3,4.0,launch,,
-Paper Reader Rust 0.6.7,Open one PDF,3,14.36,mb,,1.28
-Paper Reader Rust 0.6.7,Open one PDF,3,94.71,page,0,
-Paper Reader Rust 0.6.7,Open one PDF,3,143.54,page,1,
-Paper Reader Rust 0.6.7,Open one PDF,3,275.73,mb,,10.91
-Paper Reader Rust 0.6.7,Open one PDF,3,551.5,mb,,10.91
-Paper Reader Rust 0.6.7,Open one PDF,3,823.93,mb,,10.91
-Paper Reader Rust 0.6.7,Open one PDF,3,1087.27,mb,,10.91
-Paper Reader Rust 0.6.7,Open one PDF,3,1355.2,mb,,10.91
-Paper Reader Rust 0.6.7,Open one PDF,3,1624.9,mb,,10.91
-Paper Reader Rust 0.6.7,Open one PDF,3,1889.34,mb,,10.91
-Paper Reader Rust 0.6.7,Open one PDF,3,2157.04,mb,,10.91
-Paper Reader Rust 0.6.7,Open one PDF,3,2418.53,mb,,10.91
-Paper Reader Rust 0.6.7,Open one PDF,3,2684.36,mb,,10.91
-Paper Reader Rust 0.6.7,Open one PDF,3,2952.13,mb,,10.91
-Paper Reader Rust 0.6.7,Open one PDF,3,3214.41,mb,,10.91
-Paper Reader Rust 0.6.7,Open one PDF,3,3478.8,mb,,10.91
-Paper Reader Rust 0.6.7,Open one PDF,3,3744.28,mb,,10.91
-Paper Reader Rust 0.6.7,Open one PDF,3,4010.83,mb,,10.91
-Paper Reader Rust 0.6.7,Open one PDF,3,4272.2,mb,,10.91
-Paper Reader Rust 0.6.7,Open one PDF,3,4543.18,mb,,10.91
-Paper Reader Rust 0.6.7,Open one PDF,3,4806.39,mb,,10.91
-Paper Reader Rust 0.6.7,Open one PDF,3,5067.06,mb,,10.91
-Paper Reader Rust 0.6.7,Open one PDF,3,5329.58,mb,,10.91
-Paper Reader Rust 0.6.7,Open one PDF,3,5594.49,mb,,10.91
-Paper Reader Rust 0.6.7,Open one PDF,4,4.0,launch,,
-Paper Reader Rust 0.6.7,Open one PDF,4,14.0,mb,,1.28
-Paper Reader Rust 0.6.7,Open one PDF,4,92.35,page,0,
-Paper Reader Rust 0.6.7,Open one PDF,4,137.98,page,1,
-Paper Reader Rust 0.6.7,Open one PDF,4,282.79,mb,,10.78
-Paper Reader Rust 0.6.7,Open one PDF,4,551.33,mb,,10.78
-Paper Reader Rust 0.6.7,Open one PDF,4,818.63,mb,,10.78
-Paper Reader Rust 0.6.7,Open one PDF,4,1094.94,mb,,10.78
-Paper Reader Rust 0.6.7,Open one PDF,4,1362.45,mb,,10.78
-Paper Reader Rust 0.6.7,Open one PDF,4,1628.34,mb,,10.78
-Paper Reader Rust 0.6.7,Open one PDF,4,1897.92,mb,,10.78
-Paper Reader Rust 0.6.7,Open one PDF,4,2160.46,mb,,10.78
-Paper Reader Rust 0.6.7,Open one PDF,4,2423.45,mb,,10.78
-Paper Reader Rust 0.6.7,Open one PDF,4,2697.09,mb,,10.78
-Paper Reader Rust 0.6.7,Open one PDF,4,2973.87,mb,,10.78
-Paper Reader Rust 0.6.7,Open one PDF,4,3235.69,mb,,10.78
-Paper Reader Rust 0.6.7,Open one PDF,4,3498.99,mb,,10.78
-Paper Reader Rust 0.6.7,Open one PDF,4,3763.84,mb,,10.78
-Paper Reader Rust 0.6.7,Open one PDF,4,4034.36,mb,,10.78
-Paper Reader Rust 0.6.7,Open one PDF,4,4298.32,mb,,10.78
-Paper Reader Rust 0.6.7,Open one PDF,4,4561.87,mb,,10.78
-Paper Reader Rust 0.6.7,Open one PDF,4,4827.39,mb,,10.78
-Paper Reader Rust 0.6.7,Open one PDF,4,5096.24,mb,,10.78
-Paper Reader Rust 0.6.7,Open one PDF,4,5364.12,mb,,10.78
-Paper Reader Rust 0.6.7,Open one PDF,4,5625.53,mb,,10.78
-Paper Reader Rust 0.6.7,Open one PDF,5,4.01,launch,,
-Paper Reader Rust 0.6.7,Open one PDF,5,16.0,mb,,1.25
-Paper Reader Rust 0.6.7,Open one PDF,5,98.86,page,0,
-Paper Reader Rust 0.6.7,Open one PDF,5,119.37,page,1,
-Paper Reader Rust 0.6.7,Open one PDF,5,286.37,mb,,11.3
-Paper Reader Rust 0.6.7,Open one PDF,5,557.11,mb,,11.3
-Paper Reader Rust 0.6.7,Open one PDF,5,833.89,mb,,11.3
-Paper Reader Rust 0.6.7,Open one PDF,5,1104.44,mb,,11.3
-Paper Reader Rust 0.6.7,Open one PDF,5,1368.37,mb,,11.3
-Paper Reader Rust 0.6.7,Open one PDF,5,1644.24,mb,,11.3
-Paper Reader Rust 0.6.7,Open one PDF,5,1908.55,mb,,11.3
-Paper Reader Rust 0.6.7,Open one PDF,5,2173.56,mb,,11.3
-Paper Reader Rust 0.6.7,Open one PDF,5,2436.41,mb,,11.3
-Paper Reader Rust 0.6.7,Open one PDF,5,2699.39,mb,,11.3
-Paper Reader Rust 0.6.7,Open one PDF,5,2964.34,mb,,11.3
-Paper Reader Rust 0.6.7,Open one PDF,5,3228.4,mb,,11.3
-Paper Reader Rust 0.6.7,Open one PDF,5,3500.51,mb,,11.3
-Paper Reader Rust 0.6.7,Open one PDF,5,3762.97,mb,,11.3
-Paper Reader Rust 0.6.7,Open one PDF,5,4029.63,mb,,11.3
-Paper Reader Rust 0.6.7,Open one PDF,5,4293.74,mb,,11.3
-Paper Reader Rust 0.6.7,Open one PDF,5,4558.69,mb,,11.3
-Paper Reader Rust 0.6.7,Open one PDF,5,4829.7,mb,,11.3
-Paper Reader Rust 0.6.7,Open one PDF,5,5093.77,mb,,11.3
-Paper Reader Rust 0.6.7,Open one PDF,5,5358.63,mb,,11.3
-Paper Reader Rust 0.6.7,Open one PDF,5,5623.2,mb,,11.3
-Paper Reader Rust 0.6.7,Open ten PDFs,1,3.99,launch,,
-Paper Reader Rust 0.6.7,Open ten PDFs,1,12.98,mb,,1.21
-Paper Reader Rust 0.6.7,Open ten PDFs,1,99.09,page,0,
-Paper Reader Rust 0.6.7,Open ten PDFs,1,121.61,page,10,
-Paper Reader Rust 0.6.7,Open ten PDFs,1,293.32,mb,,22.18
-Paper Reader Rust 0.6.7,Open ten PDFs,1,563.72,mb,,13.78
-Paper Reader Rust 0.6.7,Open ten PDFs,1,829.98,mb,,13.78
-Paper Reader Rust 0.6.7,Open ten PDFs,1,1098.71,mb,,13.78
-Paper Reader Rust 0.6.7,Open ten PDFs,1,1361.36,mb,,13.78
-Paper Reader Rust 0.6.7,Open ten PDFs,1,1627.66,mb,,13.78
-Paper Reader Rust 0.6.7,Open ten PDFs,1,1893.31,mb,,13.78
-Paper Reader Rust 0.6.7,Open ten PDFs,1,2155.71,mb,,13.78
-Paper Reader Rust 0.6.7,Open ten PDFs,1,2418.87,mb,,13.78
-Paper Reader Rust 0.6.7,Open ten PDFs,1,2684.04,mb,,13.78
-Paper Reader Rust 0.6.7,Open ten PDFs,1,2947.87,mb,,13.78
-Paper Reader Rust 0.6.7,Open ten PDFs,1,3211.81,mb,,13.78
-Paper Reader Rust 0.6.7,Open ten PDFs,1,3481.72,mb,,13.78
-Paper Reader Rust 0.6.7,Open ten PDFs,1,3749.01,mb,,13.78
-Paper Reader Rust 0.6.7,Open ten PDFs,1,4014.94,mb,,13.78
-Paper Reader Rust 0.6.7,Open ten PDFs,1,4283.34,mb,,13.78
-Paper Reader Rust 0.6.7,Open ten PDFs,1,4547.18,mb,,13.78
-Paper Reader Rust 0.6.7,Open ten PDFs,1,4816.91,mb,,13.78
-Paper Reader Rust 0.6.7,Open ten PDFs,1,5080.97,mb,,13.78
-Paper Reader Rust 0.6.7,Open ten PDFs,1,5344.49,mb,,13.78
-Paper Reader Rust 0.6.7,Open ten PDFs,1,5609.47,mb,,13.78
-Paper Reader Rust 0.6.7,Open ten PDFs,2,4.44,launch,,
-Paper Reader Rust 0.6.7,Open ten PDFs,2,15.7,mb,,1.3
-Paper Reader Rust 0.6.7,Open ten PDFs,2,88.29,page,0,
-Paper Reader Rust 0.6.7,Open ten PDFs,2,137.32,page,10,
-Paper Reader Rust 0.6.7,Open ten PDFs,2,288.16,mb,,21.73
-Paper Reader Rust 0.6.7,Open ten PDFs,2,559.76,mb,,14.14
-Paper Reader Rust 0.6.7,Open ten PDFs,2,830.45,mb,,14.14
-Paper Reader Rust 0.6.7,Open ten PDFs,2,1096.83,mb,,14.14
-Paper Reader Rust 0.6.7,Open ten PDFs,2,1363.76,mb,,14.14
-Paper Reader Rust 0.6.7,Open ten PDFs,2,1626.44,mb,,14.14
-Paper Reader Rust 0.6.7,Open ten PDFs,2,1900.57,mb,,14.14
-Paper Reader Rust 0.6.7,Open ten PDFs,2,2170.48,mb,,14.14
-Paper Reader Rust 0.6.7,Open ten PDFs,2,2439.32,mb,,14.14
-Paper Reader Rust 0.6.7,Open ten PDFs,2,2705.94,mb,,14.14
-Paper Reader Rust 0.6.7,Open ten PDFs,2,2977.39,mb,,14.14
-Paper Reader Rust 0.6.7,Open ten PDFs,2,3244.89,mb,,14.14
-Paper Reader Rust 0.6.7,Open ten PDFs,2,3509.65,mb,,14.14
-Paper Reader Rust 0.6.7,Open ten PDFs,2,3772.34,mb,,14.14
-Paper Reader Rust 0.6.7,Open ten PDFs,2,4037.66,mb,,14.14
-Paper Reader Rust 0.6.7,Open ten PDFs,2,4302.01,mb,,14.14
-Paper Reader Rust 0.6.7,Open ten PDFs,2,4566.26,mb,,14.14
-Paper Reader Rust 0.6.7,Open ten PDFs,2,4831.77,mb,,14.14
-Paper Reader Rust 0.6.7,Open ten PDFs,2,5097.11,mb,,14.14
-Paper Reader Rust 0.6.7,Open ten PDFs,2,5359.7,mb,,14.14
-Paper Reader Rust 0.6.7,Open ten PDFs,2,5619.9,mb,,14.14
-Paper Reader Rust 0.6.7,Open ten PDFs,3,4.0,launch,,
-Paper Reader Rust 0.6.7,Open ten PDFs,3,15.0,mb,,1.27
-Paper Reader Rust 0.6.7,Open ten PDFs,3,97.62,page,0,
-Paper Reader Rust 0.6.7,Open ten PDFs,3,141.27,page,10,
-Paper Reader Rust 0.6.7,Open ten PDFs,3,287.09,mb,,18.36
-Paper Reader Rust 0.6.7,Open ten PDFs,3,557.15,mb,,25.11
-Paper Reader Rust 0.6.7,Open ten PDFs,3,841.18,mb,,14.42
-Paper Reader Rust 0.6.7,Open ten PDFs,3,1119.58,mb,,14.42
-Paper Reader Rust 0.6.7,Open ten PDFs,3,1385.59,mb,,14.42
-Paper Reader Rust 0.6.7,Open ten PDFs,3,1652.26,mb,,14.42
-Paper Reader Rust 0.6.7,Open ten PDFs,3,1916.06,mb,,14.42
-Paper Reader Rust 0.6.7,Open ten PDFs,3,2185.7,mb,,14.42
-Paper Reader Rust 0.6.7,Open ten PDFs,3,2448.71,mb,,14.42
-Paper Reader Rust 0.6.7,Open ten PDFs,3,2714.59,mb,,14.42
-Paper Reader Rust 0.6.7,Open ten PDFs,3,2982.76,mb,,14.42
-Paper Reader Rust 0.6.7,Open ten PDFs,3,3247.14,mb,,14.42
-Paper Reader Rust 0.6.7,Open ten PDFs,3,3510.88,mb,,14.42
-Paper Reader Rust 0.6.7,Open ten PDFs,3,3779.22,mb,,14.42
-Paper Reader Rust 0.6.7,Open ten PDFs,3,4050.06,mb,,14.42
-Paper Reader Rust 0.6.7,Open ten PDFs,3,4313.26,mb,,14.42
-Paper Reader Rust 0.6.7,Open ten PDFs,3,4577.66,mb,,14.42
-Paper Reader Rust 0.6.7,Open ten PDFs,3,4843.6,mb,,14.42
-Paper Reader Rust 0.6.7,Open ten PDFs,3,5109.98,mb,,14.42
-Paper Reader Rust 0.6.7,Open ten PDFs,3,5376.89,mb,,14.42
-Paper Reader Rust 0.6.7,Open ten PDFs,3,5644.97,mb,,14.42
-Paper Reader Rust 0.6.7,Open ten PDFs,4,4.0,launch,,
-Paper Reader Rust 0.6.7,Open ten PDFs,4,13.25,mb,,1.17
-Paper Reader Rust 0.6.7,Open ten PDFs,4,90.83,page,0,
-Paper Reader Rust 0.6.7,Open ten PDFs,4,137.32,page,10,
-Paper Reader Rust 0.6.7,Open ten PDFs,4,291.65,mb,,18.23
-Paper Reader Rust 0.6.7,Open ten PDFs,4,560.18,mb,,26.71
-Paper Reader Rust 0.6.7,Open ten PDFs,4,825.72,mb,,13.91
-Paper Reader Rust 0.6.7,Open ten PDFs,4,1097.7,mb,,13.91
-Paper Reader Rust 0.6.7,Open ten PDFs,4,1360.52,mb,,13.91
-Paper Reader Rust 0.6.7,Open ten PDFs,4,1629.23,mb,,13.91
-Paper Reader Rust 0.6.7,Open ten PDFs,4,1894.98,mb,,13.91
-Paper Reader Rust 0.6.7,Open ten PDFs,4,2163.84,mb,,13.91
-Paper Reader Rust 0.6.7,Open ten PDFs,4,2425.11,mb,,13.91
-Paper Reader Rust 0.6.7,Open ten PDFs,4,2690.53,mb,,13.91
-Paper Reader Rust 0.6.7,Open ten PDFs,4,2951.96,mb,,13.91
-Paper Reader Rust 0.6.7,Open ten PDFs,4,3216.48,mb,,13.91
-Paper Reader Rust 0.6.7,Open ten PDFs,4,3480.16,mb,,13.91
-Paper Reader Rust 0.6.7,Open ten PDFs,4,3745.89,mb,,13.91
-Paper Reader Rust 0.6.7,Open ten PDFs,4,4009.35,mb,,13.91
-Paper Reader Rust 0.6.7,Open ten PDFs,4,4273.94,mb,,13.91
-Paper Reader Rust 0.6.7,Open ten PDFs,4,4540.47,mb,,13.91
-Paper Reader Rust 0.6.7,Open ten PDFs,4,4803.1,mb,,13.91
-Paper Reader Rust 0.6.7,Open ten PDFs,4,5065.88,mb,,13.91
-Paper Reader Rust 0.6.7,Open ten PDFs,4,5327.79,mb,,13.91
-Paper Reader Rust 0.6.7,Open ten PDFs,4,5594.22,mb,,13.91
-Paper Reader Rust 0.6.7,Open ten PDFs,5,4.52,launch,,
-Paper Reader Rust 0.6.7,Open ten PDFs,5,15.21,mb,,1.27
-Paper Reader Rust 0.6.7,Open ten PDFs,5,91.37,page,0,
-Paper Reader Rust 0.6.7,Open ten PDFs,5,133.02,page,10,
-Paper Reader Rust 0.6.7,Open ten PDFs,5,276.54,mb,,18.1
-Paper Reader Rust 0.6.7,Open ten PDFs,5,541.4,mb,,26.89
-Paper Reader Rust 0.6.7,Open ten PDFs,5,812.57,mb,,13.8
-Paper Reader Rust 0.6.7,Open ten PDFs,5,1089.22,mb,,13.8
-Paper Reader Rust 0.6.7,Open ten PDFs,5,1358.7,mb,,13.8
-Paper Reader Rust 0.6.7,Open ten PDFs,5,1629.7,mb,,13.8
-Paper Reader Rust 0.6.7,Open ten PDFs,5,1906.14,mb,,13.8
-Paper Reader Rust 0.6.7,Open ten PDFs,5,2173.54,mb,,13.8
-Paper Reader Rust 0.6.7,Open ten PDFs,5,2448.25,mb,,13.8
-Paper Reader Rust 0.6.7,Open ten PDFs,5,2714.97,mb,,13.8
-Paper Reader Rust 0.6.7,Open ten PDFs,5,2977.13,mb,,13.8
-Paper Reader Rust 0.6.7,Open ten PDFs,5,3243.53,mb,,13.8
-Paper Reader Rust 0.6.7,Open ten PDFs,5,3512.37,mb,,13.8
-Paper Reader Rust 0.6.7,Open ten PDFs,5,3774.18,mb,,13.8
-Paper Reader Rust 0.6.7,Open ten PDFs,5,4036.98,mb,,13.8
-Paper Reader Rust 0.6.7,Open ten PDFs,5,4311.7,mb,,13.8
-Paper Reader Rust 0.6.7,Open ten PDFs,5,4584.14,mb,,13.8
-Paper Reader Rust 0.6.7,Open ten PDFs,5,4852.05,mb,,13.8
-Paper Reader Rust 0.6.7,Open ten PDFs,5,5114.88,mb,,13.8
-Paper Reader Rust 0.6.7,Open ten PDFs,5,5393.95,mb,,13.8
-Paper Reader Rust 0.6.7,Open ten PDFs,5,5664.97,mb,,13.8
-Paper Reader Rust 0.6.7,Switch and restore,1,4.15,launch,,
-Paper Reader Rust 0.6.7,Switch and restore,1,14.99,mb,,1.28
-Paper Reader Rust 0.6.7,Switch and restore,1,100.38,page,0,
-Paper Reader Rust 0.6.7,Switch and restore,1,145.52,page,10,
-Paper Reader Rust 0.6.7,Switch and restore,1,275.94,mb,,17.76
-Paper Reader Rust 0.6.7,Switch and restore,1,542.88,mb,,26.39
-Paper Reader Rust 0.6.7,Switch and restore,1,816.63,mb,,13.82
-Paper Reader Rust 0.6.7,Switch and restore,1,1081.85,mb,,13.82
-Paper Reader Rust 0.6.7,Switch and restore,1,1348.42,mb,,13.82
-Paper Reader Rust 0.6.7,Switch and restore,1,1617.4,mb,,13.82
-Paper Reader Rust 0.6.7,Switch and restore,1,1891.0,mb,,13.82
-Paper Reader Rust 0.6.7,Switch and restore,1,2158.12,mb,,13.82
-Paper Reader Rust 0.6.7,Switch and restore,1,2421.87,mb,,13.82
-Paper Reader Rust 0.6.7,Switch and restore,1,2690.31,mb,,13.82
-Paper Reader Rust 0.6.7,Switch and restore,1,2952.59,mb,,13.82
-Paper Reader Rust 0.6.7,Switch and restore,1,3216.94,mb,,13.82
-Paper Reader Rust 0.6.7,Switch and restore,1,3482.74,mb,,13.82
-Paper Reader Rust 0.6.7,Switch and restore,1,3747.92,mb,,13.82
-Paper Reader Rust 0.6.7,Switch and restore,1,4010.8,mb,,13.82
-Paper Reader Rust 0.6.7,Switch and restore,1,4276.18,mb,,13.82
-Paper Reader Rust 0.6.7,Switch and restore,1,4539.78,mb,,13.82
-Paper Reader Rust 0.6.7,Switch and restore,1,4800.66,mb,,13.82
-Paper Reader Rust 0.6.7,Switch and restore,1,5067.86,mb,,13.82
-Paper Reader Rust 0.6.7,Switch and restore,1,5330.55,mb,,13.82
-Paper Reader Rust 0.6.7,Switch and restore,1,5595.01,mb,,13.82
-Paper Reader Rust 0.6.7,Switch and restore,1,5870.75,mb,,13.29
-Paper Reader Rust 0.6.7,Switch and restore,1,5882.76,page,1,
-Paper Reader Rust 0.6.7,Switch and restore,1,6144.2,mb,,13.48
-Paper Reader Rust 0.6.7,Switch and restore,1,6405.99,mb,,13.48
-Paper Reader Rust 0.6.7,Switch and restore,1,6678.62,mb,,13.48
-Paper Reader Rust 0.6.7,Switch and restore,1,6911.01,page,2,
-Paper Reader Rust 0.6.7,Switch and restore,1,6947.03,mb,,18.81
-Paper Reader Rust 0.6.7,Switch and restore,1,7215.3,mb,,15.07
-Paper Reader Rust 0.6.7,Switch and restore,1,7478.3,mb,,15.07
-Paper Reader Rust 0.6.7,Switch and restore,1,7739.9,mb,,15.07
-Paper Reader Rust 0.6.7,Switch and restore,1,7978.11,page,3,
-Paper Reader Rust 0.6.7,Switch and restore,1,8015.78,mb,,13.8
-Paper Reader Rust 0.6.7,Switch and restore,1,8296.34,mb,,13.84
-Paper Reader Rust 0.6.7,Switch and restore,1,8558.31,mb,,13.84
-Paper Reader Rust 0.6.7,Switch and restore,1,8835.36,mb,,13.84
-Paper Reader Rust 0.6.7,Switch and restore,1,9038.49,page,4,
-Paper Reader Rust 0.6.7,Switch and restore,1,9095.86,mb,,19.71
-Paper Reader Rust 0.6.7,Switch and restore,1,9364.74,mb,,16.4
-Paper Reader Rust 0.6.7,Switch and restore,1,9630.36,mb,,16.4
-Paper Reader Rust 0.6.7,Switch and restore,1,9904.86,mb,,16.4
-Paper Reader Rust 0.6.7,Switch and restore,1,10097.61,page,5,
-Paper Reader Rust 0.6.7,Switch and restore,1,10175.98,mb,,15.87
-Paper Reader Rust 0.6.7,Switch and restore,1,10447.83,mb,,16.09
-Paper Reader Rust 0.6.7,Switch and restore,1,10711.68,mb,,16.09
-Paper Reader Rust 0.6.7,Switch and restore,1,10980.64,mb,,16.09
-Paper Reader Rust 0.6.7,Switch and restore,1,11154.1,page,6,
-Paper Reader Rust 0.6.7,Switch and restore,1,11252.24,mb,,16.09
-Paper Reader Rust 0.6.7,Switch and restore,1,11517.34,mb,,16.09
-Paper Reader Rust 0.6.7,Switch and restore,1,11781.71,mb,,16.09
-Paper Reader Rust 0.6.7,Switch and restore,1,12051.68,mb,,16.09
-Paper Reader Rust 0.6.7,Switch and restore,1,12208.64,page,7,
-Paper Reader Rust 0.6.7,Switch and restore,1,12310.17,mb,,15.34
-Paper Reader Rust 0.6.7,Switch and restore,1,12576.54,mb,,15.71
-Paper Reader Rust 0.6.7,Switch and restore,1,12842.54,mb,,15.71
-Paper Reader Rust 0.6.7,Switch and restore,1,13108.74,mb,,15.71
-Paper Reader Rust 0.6.7,Switch and restore,1,13289.63,page,8,
-Paper Reader Rust 0.6.7,Switch and restore,1,13386.73,mb,,17.86
-Paper Reader Rust 0.6.7,Switch and restore,1,13655.23,mb,,20.88
-Paper Reader Rust 0.6.7,Switch and restore,1,13922.86,mb,,20.88
-Paper Reader Rust 0.6.7,Switch and restore,1,14191.47,mb,,20.88
-Paper Reader Rust 0.6.7,Switch and restore,1,14338.03,page,9,
-Paper Reader Rust 0.6.7,Switch and restore,1,14465.84,mb,,15.91
-Paper Reader Rust 0.6.7,Switch and restore,1,14730.06,mb,,16.08
-Paper Reader Rust 0.6.7,Switch and restore,1,14999.25,mb,,16.08
-Paper Reader Rust 0.6.7,Switch and restore,1,15267.29,mb,,16.08
-Paper Reader Rust 0.6.7,Switch and restore,1,15382.02,page,10,
-Paper Reader Rust 0.6.7,Switch and restore,1,15538.0,mb,,15.46
-Paper Reader Rust 0.6.7,Switch and restore,1,15804.38,mb,,15.46
-Paper Reader Rust 0.6.7,Switch and restore,1,16071.22,mb,,15.46
-Paper Reader Rust 0.6.7,Switch and restore,1,16342.8,mb,,15.46
-Paper Reader Rust 0.6.7,Switch and restore,1,16434.72,page,1,
-Paper Reader Rust 0.6.7,Switch and restore,1,16610.17,mb,,16.32
-Paper Reader Rust 0.6.7,Switch and restore,1,16871.62,mb,,16.32
-Paper Reader Rust 0.6.7,Switch and restore,1,17134.58,mb,,16.32
-Paper Reader Rust 0.6.7,Switch and restore,1,17395.07,mb,,16.32
-Paper Reader Rust 0.6.7,Switch and restore,1,17494.26,page,2,
-Paper Reader Rust 0.6.7,Switch and restore,1,17672.2,mb,,28.81
-Paper Reader Rust 0.6.7,Switch and restore,1,17941.41,mb,,28.81
-Paper Reader Rust 0.6.7,Switch and restore,1,18207.39,mb,,28.81
-Paper Reader Rust 0.6.7,Switch and restore,1,18467.62,mb,,28.81
-Paper Reader Rust 0.6.7,Switch and restore,1,18559.76,page,3,
-Paper Reader Rust 0.6.7,Switch and restore,1,18741.89,mb,,16.01
-Paper Reader Rust 0.6.7,Switch and restore,1,19006.02,mb,,16.01
-Paper Reader Rust 0.6.7,Switch and restore,1,19270.35,mb,,16.01
-Paper Reader Rust 0.6.7,Switch and restore,1,19532.91,mb,,16.01
-Paper Reader Rust 0.6.7,Switch and restore,1,19628.48,page,4,
-Paper Reader Rust 0.6.7,Switch and restore,1,19811.3,mb,,15.49
-Paper Reader Rust 0.6.7,Switch and restore,1,20075.77,mb,,15.49
-Paper Reader Rust 0.6.7,Switch and restore,1,20341.9,mb,,15.49
-Paper Reader Rust 0.6.7,Switch and restore,1,20603.36,mb,,15.49
-Paper Reader Rust 0.6.7,Switch and restore,1,20676.77,page,5,
-Paper Reader Rust 0.6.7,Switch and restore,1,20868.87,mb,,22.31
-Paper Reader Rust 0.6.7,Switch and restore,1,21132.49,mb,,22.31
-Paper Reader Rust 0.6.7,Switch and restore,1,21394.95,mb,,22.31
-Paper Reader Rust 0.6.7,Switch and restore,1,21658.48,mb,,22.31
-Paper Reader Rust 0.6.7,Switch and restore,1,21732.92,page,6,
-Paper Reader Rust 0.6.7,Switch and restore,1,21931.86,mb,,22.66
-Paper Reader Rust 0.6.7,Switch and restore,1,22203.77,mb,,22.66
-Paper Reader Rust 0.6.7,Switch and restore,1,22468.12,mb,,22.66
-Paper Reader Rust 0.6.7,Switch and restore,1,22733.4,mb,,22.66
-Paper Reader Rust 0.6.7,Switch and restore,1,22804.09,page,7,
-Paper Reader Rust 0.6.7,Switch and restore,1,23004.12,mb,,15.86
-Paper Reader Rust 0.6.7,Switch and restore,1,23269.89,mb,,15.86
-Paper Reader Rust 0.6.7,Switch and restore,1,23532.23,mb,,15.86
-Paper Reader Rust 0.6.7,Switch and restore,1,23795.96,mb,,15.86
-Paper Reader Rust 0.6.7,Switch and restore,1,23848.61,page,8,
-Paper Reader Rust 0.6.7,Switch and restore,1,24067.11,mb,,20.22
-Paper Reader Rust 0.6.7,Switch and restore,1,24332.07,mb,,20.22
-Paper Reader Rust 0.6.7,Switch and restore,1,24596.35,mb,,20.22
-Paper Reader Rust 0.6.7,Switch and restore,1,24860.19,mb,,20.22
-Paper Reader Rust 0.6.7,Switch and restore,1,24933.94,page,9,
-Paper Reader Rust 0.6.7,Switch and restore,1,25131.52,mb,,21.44
-Paper Reader Rust 0.6.7,Switch and restore,1,25394.03,mb,,21.44
-Paper Reader Rust 0.6.7,Switch and restore,1,25660.08,mb,,21.44
-Paper Reader Rust 0.6.7,Switch and restore,1,25922.16,mb,,21.44
-Paper Reader Rust 0.6.7,Switch and restore,1,25980.55,page,10,
-Paper Reader Rust 0.6.7,Switch and restore,1,26195.4,mb,,18.77
-Paper Reader Rust 0.6.7,Switch and restore,1,26459.15,mb,,18.77
-Paper Reader Rust 0.6.7,Switch and restore,1,26724.31,mb,,18.77
-Paper Reader Rust 0.6.7,Switch and restore,1,26984.8,mb,,18.77
-Paper Reader Rust 0.6.7,Switch and restore,1,27026.77,page,-1,
-Paper Reader Rust 0.6.7,Switch and restore,1,27248.01,mb,,16.52
-Paper Reader Rust 0.6.7,Switch and restore,1,27512.36,mb,,16.52
-Paper Reader Rust 0.6.7,Switch and restore,1,27773.6,mb,,16.52
-Paper Reader Rust 0.6.7,Switch and restore,1,28034.97,mb,,16.52
-Paper Reader Rust 0.6.7,Switch and restore,1,28297.12,mb,,16.52
-Paper Reader Rust 0.6.7,Switch and restore,1,28559.47,mb,,16.52
-Paper Reader Rust 0.6.7,Switch and restore,1,28821.1,mb,,16.52
-Paper Reader Rust 0.6.7,Switch and restore,1,29081.54,mb,,16.52
-Paper Reader Rust 0.6.7,Switch and restore,1,29341.82,mb,,16.52
-Paper Reader Rust 0.6.7,Switch and restore,1,29604.43,mb,,16.52
-Paper Reader Rust 0.6.7,Switch and restore,1,29866.65,mb,,16.52
-Paper Reader Rust 0.6.7,Switch and restore,1,30093.79,page,0,
-Paper Reader Rust 0.6.7,Switch and restore,1,30116.92,page,10,
-Paper Reader Rust 0.6.7,Switch and restore,1,30134.44,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,30400.13,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,30664.42,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,30923.1,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,31189.46,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,31455.94,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,31725.1,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,31984.76,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,32248.59,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,32513.49,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,32780.6,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,33040.23,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,33308.62,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,33569.9,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,33840.33,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,34098.87,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,34367.57,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,34586.56,page,-1,
-Paper Reader Rust 0.6.7,Switch and restore,1,34632.15,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,34895.12,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,35157.05,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,35416.54,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,35678.18,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,35937.04,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,36198.1,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,36458.75,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,36719.58,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,36980.88,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,37241.56,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,37502.53,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,37671.28,page,0,
-Paper Reader Rust 0.6.7,Switch and restore,1,37693.22,page,10,
-Paper Reader Rust 0.6.7,Switch and restore,1,37771.53,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,38041.91,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,38309.5,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,38569.05,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,38831.35,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,39093.78,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,39356.83,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,39622.13,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,39890.69,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,40150.48,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,40410.59,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,40671.07,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,40941.14,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,41215.92,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,41487.18,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,41752.21,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,42024.62,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,42166.67,page,-1,
-Paper Reader Rust 0.6.7,Switch and restore,1,42285.01,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,42546.6,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,42808.3,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,43070.05,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,43332.59,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,43593.25,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,43854.93,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,44114.72,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,44374.8,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,44635.89,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,44898.3,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,45159.11,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,45234.35,page,0,
-Paper Reader Rust 0.6.7,Switch and restore,1,45288.31,page,10,
-Paper Reader Rust 0.6.7,Switch and restore,1,45427.5,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,45694.09,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,45965.74,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,46235.15,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,46503.72,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,46764.72,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,47028.25,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,47293.06,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,47555.33,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,47821.27,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,48084.91,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,48356.43,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,48616.91,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,48884.41,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,49146.32,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,49404.95,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,49670.34,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,49754.3,page,-1,
-Paper Reader Rust 0.6.7,Switch and restore,1,49931.22,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,50191.26,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,50452.92,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,50714.74,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,50975.61,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,51236.21,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,51497.48,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,51760.51,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,52019.76,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,52281.6,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,52541.97,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,52806.55,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,52806.55,page,0,
-Paper Reader Rust 0.6.7,Switch and restore,1,52857.07,page,10,
-Paper Reader Rust 0.6.7,Switch and restore,1,53071.81,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,53332.63,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,53595.37,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,53856.03,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,54133.46,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,54397.31,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,54658.23,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,54922.31,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,55184.73,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,55457.7,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,55729.44,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,55996.96,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,56268.12,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,56536.91,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,56801.12,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,57074.54,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,57348.21,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,57348.21,page,-1,
-Paper Reader Rust 0.6.7,Switch and restore,1,57612.0,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,57873.84,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,58132.94,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,58393.31,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,58654.59,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,58914.57,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,59173.37,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,59432.44,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,59695.92,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,59957.44,mb,,16.53
-Paper Reader Rust 0.6.7,Switch and restore,1,60218.13,mb,,16.52
-Paper Reader Rust 0.6.7,Switch and restore,1,60394.54,page,0,
-Paper Reader Rust 0.6.7,Switch and restore,1,60446.87,page,10,
-Paper Reader Rust 0.6.7,Switch and restore,1,60482.01,mb,,16.52
-Paper Reader Rust 0.6.7,Switch and restore,1,60754.09,mb,,16.52
-Paper Reader Rust 0.6.7,Switch and restore,1,61023.05,mb,,16.52
-Paper Reader Rust 0.6.7,Switch and restore,1,61288.74,mb,,16.52
-Paper Reader Rust 0.6.7,Switch and restore,1,61549.48,mb,,16.52
-Paper Reader Rust 0.6.7,Switch and restore,1,61823.17,mb,,16.52
-Paper Reader Rust 0.6.7,Switch and restore,1,62086.57,mb,,16.52
-Paper Reader Rust 0.6.7,Switch and restore,1,62350.35,mb,,16.52
-Paper Reader Rust 0.6.7,Switch and restore,1,62614.02,mb,,16.52
-Paper Reader Rust 0.6.7,Switch and restore,1,62872.21,mb,,16.52
-Paper Reader Rust 0.6.7,Switch and restore,1,63132.27,mb,,16.52
-Paper Reader Rust 0.6.7,Switch and restore,1,63391.38,mb,,16.52
-Paper Reader Rust 0.6.7,Switch and restore,1,63669.08,mb,,16.52
-Paper Reader Rust 0.6.7,Switch and restore,1,63940.64,mb,,16.52
-Paper Reader Rust 0.6.7,Switch and restore,1,64205.21,mb,,16.52
-Paper Reader Rust 0.6.7,Switch and restore,1,64477.13,mb,,16.52
-Paper Reader Rust 0.6.7,Switch and restore,1,64741.67,mb,,16.52
+Paper Reader 3.0.0,Open one PDF,1,252.53,launch,,
+Paper Reader 3.0.0,Open one PDF,1,267.57,mb,,0.89
+Paper Reader 3.0.0,Open one PDF,1,363.4,page,0,
+Paper Reader 3.0.0,Open one PDF,1,385.92,page,1,
+Paper Reader 3.0.0,Open one PDF,1,553.47,mb,,10.73
+Paper Reader 3.0.0,Open one PDF,1,818.92,mb,,10.73
+Paper Reader 3.0.0,Open one PDF,1,1095.18,mb,,10.73
+Paper Reader 3.0.0,Open one PDF,1,1360.42,mb,,10.73
+Paper Reader 3.0.0,Open one PDF,1,1637.24,mb,,10.73
+Paper Reader 3.0.0,Open one PDF,1,1913.97,mb,,10.73
+Paper Reader 3.0.0,Open one PDF,1,2193.01,mb,,10.73
+Paper Reader 3.0.0,Open one PDF,1,2459.99,mb,,10.73
+Paper Reader 3.0.0,Open one PDF,1,2738.1,mb,,10.73
+Paper Reader 3.0.0,Open one PDF,1,3006.94,mb,,10.73
+Paper Reader 3.0.0,Open one PDF,1,3280.54,mb,,10.73
+Paper Reader 3.0.0,Open one PDF,1,3562.98,mb,,10.73
+Paper Reader 3.0.0,Open one PDF,1,3844.78,mb,,10.73
+Paper Reader 3.0.0,Open one PDF,1,4123.56,mb,,10.73
+Paper Reader 3.0.0,Open one PDF,1,4392.9,mb,,10.73
+Paper Reader 3.0.0,Open one PDF,1,4682.48,mb,,10.73
+Paper Reader 3.0.0,Open one PDF,1,4961.17,mb,,10.73
+Paper Reader 3.0.0,Open one PDF,1,5245.26,mb,,10.73
+Paper Reader 3.0.0,Open one PDF,1,5526.91,mb,,10.73
+Paper Reader 3.0.0,Open one PDF,1,5809.42,mb,,10.73
+Paper Reader 3.0.0,Open one PDF,2,4.0,launch,,
+Paper Reader 3.0.0,Open one PDF,2,14.27,mb,,1.25
+Paper Reader 3.0.0,Open one PDF,2,102.41,page,1,
+Paper Reader 3.0.0,Open one PDF,2,285.38,mb,,10.53
+Paper Reader 3.0.0,Open one PDF,2,565.51,mb,,10.53
+Paper Reader 3.0.0,Open one PDF,2,839.31,mb,,10.53
+Paper Reader 3.0.0,Open one PDF,2,1122.12,mb,,10.53
+Paper Reader 3.0.0,Open one PDF,2,1402.85,mb,,10.53
+Paper Reader 3.0.0,Open one PDF,2,1665.62,mb,,10.53
+Paper Reader 3.0.0,Open one PDF,2,1945.45,mb,,10.53
+Paper Reader 3.0.0,Open one PDF,2,2228.75,mb,,10.53
+Paper Reader 3.0.0,Open one PDF,2,2514.2,mb,,10.53
+Paper Reader 3.0.0,Open one PDF,2,2781.27,mb,,10.53
+Paper Reader 3.0.0,Open one PDF,2,3057.56,mb,,10.53
+Paper Reader 3.0.0,Open one PDF,2,3333.19,mb,,10.53
+Paper Reader 3.0.0,Open one PDF,2,3604.41,mb,,10.53
+Paper Reader 3.0.0,Open one PDF,2,3868.21,mb,,10.53
+Paper Reader 3.0.0,Open one PDF,2,4145.96,mb,,10.53
+Paper Reader 3.0.0,Open one PDF,2,4424.24,mb,,10.53
+Paper Reader 3.0.0,Open one PDF,2,4687.72,mb,,10.53
+Paper Reader 3.0.0,Open one PDF,2,4955.85,mb,,10.53
+Paper Reader 3.0.0,Open one PDF,2,5237.41,mb,,10.53
+Paper Reader 3.0.0,Open one PDF,2,5519.07,mb,,10.53
+Paper Reader 3.0.0,Open one PDF,3,5.0,launch,,
+Paper Reader 3.0.0,Open one PDF,3,16.87,mb,,1.27
+Paper Reader 3.0.0,Open one PDF,3,105.08,page,1,
+Paper Reader 3.0.0,Open one PDF,3,287.28,mb,,10.6
+Paper Reader 3.0.0,Open one PDF,3,564.97,mb,,10.6
+Paper Reader 3.0.0,Open one PDF,3,843.12,mb,,10.6
+Paper Reader 3.0.0,Open one PDF,3,1115.38,mb,,10.6
+Paper Reader 3.0.0,Open one PDF,3,1378.11,mb,,10.6
+Paper Reader 3.0.0,Open one PDF,3,1643.02,mb,,10.6
+Paper Reader 3.0.0,Open one PDF,3,1913.17,mb,,10.6
+Paper Reader 3.0.0,Open one PDF,3,2189.41,mb,,10.6
+Paper Reader 3.0.0,Open one PDF,3,2460.71,mb,,10.6
+Paper Reader 3.0.0,Open one PDF,3,2739.66,mb,,10.6
+Paper Reader 3.0.0,Open one PDF,3,3010.3,mb,,10.6
+Paper Reader 3.0.0,Open one PDF,3,3281.06,mb,,10.6
+Paper Reader 3.0.0,Open one PDF,3,3545.04,mb,,10.6
+Paper Reader 3.0.0,Open one PDF,3,3825.26,mb,,10.6
+Paper Reader 3.0.0,Open one PDF,3,4110.84,mb,,10.6
+Paper Reader 3.0.0,Open one PDF,3,4394.76,mb,,10.6
+Paper Reader 3.0.0,Open one PDF,3,4665.04,mb,,10.6
+Paper Reader 3.0.0,Open one PDF,3,4932.64,mb,,10.6
+Paper Reader 3.0.0,Open one PDF,3,5192.84,mb,,10.6
+Paper Reader 3.0.0,Open one PDF,3,5456.32,mb,,10.6
+Paper Reader 3.0.0,Open one PDF,3,5736.08,mb,,10.6
+Paper Reader 3.0.0,Open one PDF,4,4.0,launch,,
+Paper Reader 3.0.0,Open one PDF,4,14.64,mb,,1.24
+Paper Reader 3.0.0,Open one PDF,4,97.99,page,1,
+Paper Reader 3.0.0,Open one PDF,4,278.17,mb,,10.83
+Paper Reader 3.0.0,Open one PDF,4,543.13,mb,,10.83
+Paper Reader 3.0.0,Open one PDF,4,810.42,mb,,10.83
+Paper Reader 3.0.0,Open one PDF,4,1084.44,mb,,10.83
+Paper Reader 3.0.0,Open one PDF,4,1361.75,mb,,10.83
+Paper Reader 3.0.0,Open one PDF,4,1626.41,mb,,10.83
+Paper Reader 3.0.0,Open one PDF,4,1903.23,mb,,10.83
+Paper Reader 3.0.0,Open one PDF,4,2178.24,mb,,10.83
+Paper Reader 3.0.0,Open one PDF,4,2447.24,mb,,10.83
+Paper Reader 3.0.0,Open one PDF,4,2728.25,mb,,10.83
+Paper Reader 3.0.0,Open one PDF,4,2996.45,mb,,10.83
+Paper Reader 3.0.0,Open one PDF,4,3268.58,mb,,10.83
+Paper Reader 3.0.0,Open one PDF,4,3536.55,mb,,10.83
+Paper Reader 3.0.0,Open one PDF,4,3824.04,mb,,10.83
+Paper Reader 3.0.0,Open one PDF,4,4098.24,mb,,10.83
+Paper Reader 3.0.0,Open one PDF,4,4365.87,mb,,10.83
+Paper Reader 3.0.0,Open one PDF,4,4637.8,mb,,10.83
+Paper Reader 3.0.0,Open one PDF,4,4920.56,mb,,10.83
+Paper Reader 3.0.0,Open one PDF,4,5197.79,mb,,10.83
+Paper Reader 3.0.0,Open one PDF,4,5478.3,mb,,10.83
+Paper Reader 3.0.0,Open one PDF,4,5742.13,mb,,10.83
+Paper Reader 3.0.0,Open one PDF,5,3.0,launch,,
+Paper Reader 3.0.0,Open one PDF,5,13.69,mb,,1.17
+Paper Reader 3.0.0,Open one PDF,5,101.39,page,1,
+Paper Reader 3.0.0,Open one PDF,5,280.07,mb,,10.66
+Paper Reader 3.0.0,Open one PDF,5,552.32,mb,,10.66
+Paper Reader 3.0.0,Open one PDF,5,829.14,mb,,10.66
+Paper Reader 3.0.0,Open one PDF,5,1106.5,mb,,10.66
+Paper Reader 3.0.0,Open one PDF,5,1390.79,mb,,10.66
+Paper Reader 3.0.0,Open one PDF,5,1664.79,mb,,10.66
+Paper Reader 3.0.0,Open one PDF,5,1943.76,mb,,10.66
+Paper Reader 3.0.0,Open one PDF,5,2212.56,mb,,10.66
+Paper Reader 3.0.0,Open one PDF,5,2484.56,mb,,10.66
+Paper Reader 3.0.0,Open one PDF,5,2761.86,mb,,10.66
+Paper Reader 3.0.0,Open one PDF,5,3033.87,mb,,10.66
+Paper Reader 3.0.0,Open one PDF,5,3314.31,mb,,10.66
+Paper Reader 3.0.0,Open one PDF,5,3583.57,mb,,10.66
+Paper Reader 3.0.0,Open one PDF,5,3860.6,mb,,10.66
+Paper Reader 3.0.0,Open one PDF,5,4141.93,mb,,10.66
+Paper Reader 3.0.0,Open one PDF,5,4411.15,mb,,10.66
+Paper Reader 3.0.0,Open one PDF,5,4698.09,mb,,10.66
+Paper Reader 3.0.0,Open one PDF,5,4981.68,mb,,10.66
+Paper Reader 3.0.0,Open one PDF,5,5265.44,mb,,10.66
+Paper Reader 3.0.0,Open one PDF,5,5544.69,mb,,10.66
+Paper Reader 3.0.0,Open ten PDFs,1,4.0,launch,,
+Paper Reader 3.0.0,Open ten PDFs,1,16.0,mb,,1.3
+Paper Reader 3.0.0,Open ten PDFs,1,90.81,page,0,
+Paper Reader 3.0.0,Open ten PDFs,1,209.66,page,10,
+Paper Reader 3.0.0,Open ten PDFs,1,296.36,mb,,16.61
+Paper Reader 3.0.0,Open ten PDFs,1,576.37,mb,,25.32
+Paper Reader 3.0.0,Open ten PDFs,1,840.67,mb,,13.8
+Paper Reader 3.0.0,Open ten PDFs,1,1118.92,mb,,13.8
+Paper Reader 3.0.0,Open ten PDFs,1,1383.52,mb,,13.8
+Paper Reader 3.0.0,Open ten PDFs,1,1652.91,mb,,13.8
+Paper Reader 3.0.0,Open ten PDFs,1,1916.49,mb,,13.8
+Paper Reader 3.0.0,Open ten PDFs,1,2188.78,mb,,13.8
+Paper Reader 3.0.0,Open ten PDFs,1,2449.21,mb,,13.8
+Paper Reader 3.0.0,Open ten PDFs,1,2731.87,mb,,13.8
+Paper Reader 3.0.0,Open ten PDFs,1,3008.13,mb,,13.8
+Paper Reader 3.0.0,Open ten PDFs,1,3281.36,mb,,13.8
+Paper Reader 3.0.0,Open ten PDFs,1,3545.39,mb,,13.8
+Paper Reader 3.0.0,Open ten PDFs,1,3826.96,mb,,13.8
+Paper Reader 3.0.0,Open ten PDFs,1,4097.08,mb,,13.8
+Paper Reader 3.0.0,Open ten PDFs,1,4359.72,mb,,13.8
+Paper Reader 3.0.0,Open ten PDFs,1,4625.93,mb,,13.8
+Paper Reader 3.0.0,Open ten PDFs,1,4894.28,mb,,13.8
+Paper Reader 3.0.0,Open ten PDFs,1,5179.9,mb,,13.8
+Paper Reader 3.0.0,Open ten PDFs,1,5462.23,mb,,13.8
+Paper Reader 3.0.0,Open ten PDFs,1,5729.42,mb,,13.8
+Paper Reader 3.0.0,Open ten PDFs,2,5.0,launch,,
+Paper Reader 3.0.0,Open ten PDFs,2,14.99,mb,,1.2
+Paper Reader 3.0.0,Open ten PDFs,2,100.05,page,10,
+Paper Reader 3.0.0,Open ten PDFs,2,281.89,mb,,21.69
+Paper Reader 3.0.0,Open ten PDFs,2,567.35,mb,,13.76
+Paper Reader 3.0.0,Open ten PDFs,2,842.95,mb,,13.76
+Paper Reader 3.0.0,Open ten PDFs,2,1117.74,mb,,13.76
+Paper Reader 3.0.0,Open ten PDFs,2,1399.93,mb,,13.76
+Paper Reader 3.0.0,Open ten PDFs,2,1675.78,mb,,13.76
+Paper Reader 3.0.0,Open ten PDFs,2,1945.17,mb,,13.76
+Paper Reader 3.0.0,Open ten PDFs,2,2226.64,mb,,13.76
+Paper Reader 3.0.0,Open ten PDFs,2,2509.12,mb,,13.76
+Paper Reader 3.0.0,Open ten PDFs,2,2791.11,mb,,13.76
+Paper Reader 3.0.0,Open ten PDFs,2,3075.63,mb,,13.76
+Paper Reader 3.0.0,Open ten PDFs,2,3344.65,mb,,13.76
+Paper Reader 3.0.0,Open ten PDFs,2,3625.16,mb,,13.76
+Paper Reader 3.0.0,Open ten PDFs,2,3897.04,mb,,13.76
+Paper Reader 3.0.0,Open ten PDFs,2,4171.92,mb,,13.76
+Paper Reader 3.0.0,Open ten PDFs,2,4455.06,mb,,13.76
+Paper Reader 3.0.0,Open ten PDFs,2,4725.08,mb,,13.76
+Paper Reader 3.0.0,Open ten PDFs,2,4993.07,mb,,13.76
+Paper Reader 3.0.0,Open ten PDFs,2,5274.18,mb,,13.76
+Paper Reader 3.0.0,Open ten PDFs,2,5550.36,mb,,13.76
+Paper Reader 3.0.0,Open ten PDFs,3,4.1,launch,,
+Paper Reader 3.0.0,Open ten PDFs,3,14.88,mb,,1.3
+Paper Reader 3.0.0,Open ten PDFs,3,98.42,page,10,
+Paper Reader 3.0.0,Open ten PDFs,3,278.1,mb,,22.33
+Paper Reader 3.0.0,Open ten PDFs,3,554.9,mb,,13.77
+Paper Reader 3.0.0,Open ten PDFs,3,828.66,mb,,13.77
+Paper Reader 3.0.0,Open ten PDFs,3,1092.66,mb,,13.77
+Paper Reader 3.0.0,Open ten PDFs,3,1365.58,mb,,13.77
+Paper Reader 3.0.0,Open ten PDFs,3,1633.03,mb,,13.77
+Paper Reader 3.0.0,Open ten PDFs,3,1901.61,mb,,13.77
+Paper Reader 3.0.0,Open ten PDFs,3,2178.85,mb,,13.77
+Paper Reader 3.0.0,Open ten PDFs,3,2447.64,mb,,13.77
+Paper Reader 3.0.0,Open ten PDFs,3,2723.69,mb,,13.77
+Paper Reader 3.0.0,Open ten PDFs,3,2993.08,mb,,13.77
+Paper Reader 3.0.0,Open ten PDFs,3,3271.1,mb,,13.77
+Paper Reader 3.0.0,Open ten PDFs,3,3537.0,mb,,13.77
+Paper Reader 3.0.0,Open ten PDFs,3,3812.72,mb,,13.77
+Paper Reader 3.0.0,Open ten PDFs,3,4087.17,mb,,13.77
+Paper Reader 3.0.0,Open ten PDFs,3,4362.92,mb,,13.77
+Paper Reader 3.0.0,Open ten PDFs,3,4634.64,mb,,13.77
+Paper Reader 3.0.0,Open ten PDFs,3,4898.53,mb,,13.77
+Paper Reader 3.0.0,Open ten PDFs,3,5167.63,mb,,13.77
+Paper Reader 3.0.0,Open ten PDFs,3,5449.82,mb,,13.77
+Paper Reader 3.0.0,Open ten PDFs,3,5725.0,mb,,13.77
+Paper Reader 3.0.0,Open ten PDFs,4,3.32,launch,,
+Paper Reader 3.0.0,Open ten PDFs,4,16.67,mb,,1.23
+Paper Reader 3.0.0,Open ten PDFs,4,106.06,page,10,
+Paper Reader 3.0.0,Open ten PDFs,4,294.82,mb,,21.72
+Paper Reader 3.0.0,Open ten PDFs,4,561.65,mb,,13.22
+Paper Reader 3.0.0,Open ten PDFs,4,842.66,mb,,13.22
+Paper Reader 3.0.0,Open ten PDFs,4,1114.02,mb,,13.22
+Paper Reader 3.0.0,Open ten PDFs,4,1383.58,mb,,13.22
+Paper Reader 3.0.0,Open ten PDFs,4,1661.62,mb,,13.22
+Paper Reader 3.0.0,Open ten PDFs,4,1948.51,mb,,13.22
+Paper Reader 3.0.0,Open ten PDFs,4,2230.18,mb,,13.22
+Paper Reader 3.0.0,Open ten PDFs,4,2510.9,mb,,13.22
+Paper Reader 3.0.0,Open ten PDFs,4,2786.88,mb,,13.22
+Paper Reader 3.0.0,Open ten PDFs,4,3071.41,mb,,13.22
+Paper Reader 3.0.0,Open ten PDFs,4,3339.64,mb,,13.22
+Paper Reader 3.0.0,Open ten PDFs,4,3619.54,mb,,13.22
+Paper Reader 3.0.0,Open ten PDFs,4,3889.6,mb,,13.22
+Paper Reader 3.0.0,Open ten PDFs,4,4160.15,mb,,13.22
+Paper Reader 3.0.0,Open ten PDFs,4,4443.85,mb,,13.22
+Paper Reader 3.0.0,Open ten PDFs,4,4716.8,mb,,13.22
+Paper Reader 3.0.0,Open ten PDFs,4,5000.01,mb,,13.22
+Paper Reader 3.0.0,Open ten PDFs,4,5280.28,mb,,13.22
+Paper Reader 3.0.0,Open ten PDFs,4,5565.27,mb,,13.22
+Paper Reader 3.0.0,Open ten PDFs,5,4.0,launch,,
+Paper Reader 3.0.0,Open ten PDFs,5,15.82,mb,,1.3
+Paper Reader 3.0.0,Open ten PDFs,5,100.26,page,10,
+Paper Reader 3.0.0,Open ten PDFs,5,284.81,mb,,21.72
+Paper Reader 3.0.0,Open ten PDFs,5,547.25,mb,,13.9
+Paper Reader 3.0.0,Open ten PDFs,5,825.1,mb,,13.9
+Paper Reader 3.0.0,Open ten PDFs,5,1096.43,mb,,13.9
+Paper Reader 3.0.0,Open ten PDFs,5,1369.22,mb,,13.9
+Paper Reader 3.0.0,Open ten PDFs,5,1635.95,mb,,13.9
+Paper Reader 3.0.0,Open ten PDFs,5,1909.91,mb,,13.9
+Paper Reader 3.0.0,Open ten PDFs,5,2182.11,mb,,13.9
+Paper Reader 3.0.0,Open ten PDFs,5,2458.21,mb,,13.9
+Paper Reader 3.0.0,Open ten PDFs,5,2732.82,mb,,13.9
+Paper Reader 3.0.0,Open ten PDFs,5,3013.02,mb,,13.9
+Paper Reader 3.0.0,Open ten PDFs,5,3288.07,mb,,13.9
+Paper Reader 3.0.0,Open ten PDFs,5,3572.72,mb,,13.9
+Paper Reader 3.0.0,Open ten PDFs,5,3850.8,mb,,13.9
+Paper Reader 3.0.0,Open ten PDFs,5,4135.1,mb,,13.9
+Paper Reader 3.0.0,Open ten PDFs,5,4401.33,mb,,13.9
+Paper Reader 3.0.0,Open ten PDFs,5,4679.41,mb,,13.9
+Paper Reader 3.0.0,Open ten PDFs,5,4940.6,mb,,13.9
+Paper Reader 3.0.0,Open ten PDFs,5,5223.47,mb,,13.9
+Paper Reader 3.0.0,Open ten PDFs,5,5492.64,mb,,13.9
+Paper Reader 3.0.0,Switch and restore,1,5.0,launch,,
+Paper Reader 3.0.0,Switch and restore,1,16.0,mb,,1.28
+Paper Reader 3.0.0,Switch and restore,1,103.64,page,10,
+Paper Reader 3.0.0,Switch and restore,1,283.19,mb,,22.05
+Paper Reader 3.0.0,Switch and restore,1,546.5,mb,,13.93
+Paper Reader 3.0.0,Switch and restore,1,814.61,mb,,13.93
+Paper Reader 3.0.0,Switch and restore,1,1084.74,mb,,13.93
+Paper Reader 3.0.0,Switch and restore,1,1353.27,mb,,13.93
+Paper Reader 3.0.0,Switch and restore,1,1636.71,mb,,13.93
+Paper Reader 3.0.0,Switch and restore,1,1908.85,mb,,13.93
+Paper Reader 3.0.0,Switch and restore,1,2183.45,mb,,13.93
+Paper Reader 3.0.0,Switch and restore,1,2465.36,mb,,13.93
+Paper Reader 3.0.0,Switch and restore,1,2747.06,mb,,13.93
+Paper Reader 3.0.0,Switch and restore,1,3025.35,mb,,13.93
+Paper Reader 3.0.0,Switch and restore,1,3300.06,mb,,13.93
+Paper Reader 3.0.0,Switch and restore,1,3586.55,mb,,13.93
+Paper Reader 3.0.0,Switch and restore,1,3867.19,mb,,13.93
+Paper Reader 3.0.0,Switch and restore,1,4133.51,mb,,13.93
+Paper Reader 3.0.0,Switch and restore,1,4394.22,mb,,13.93
+Paper Reader 3.0.0,Switch and restore,1,4673.63,mb,,13.93
+Paper Reader 3.0.0,Switch and restore,1,4941.62,mb,,13.93
+Paper Reader 3.0.0,Switch and restore,1,5210.73,mb,,13.93
+Paper Reader 3.0.0,Switch and restore,1,5486.03,mb,,13.93
+Paper Reader 3.0.0,Switch and restore,1,5757.63,mb,,13.93
+Paper Reader 3.0.0,Switch and restore,1,5824.08,page,1,
+Paper Reader 3.0.0,Switch and restore,1,6026.18,mb,,14.03
+Paper Reader 3.0.0,Switch and restore,1,6286.36,mb,,14.03
+Paper Reader 3.0.0,Switch and restore,1,6562.93,mb,,14.03
+Paper Reader 3.0.0,Switch and restore,1,6825.19,mb,,14.03
+Paper Reader 3.0.0,Switch and restore,1,6922.61,page,2,
+Paper Reader 3.0.0,Switch and restore,1,7088.46,mb,,15.27
+Paper Reader 3.0.0,Switch and restore,1,7353.1,mb,,15.27
+Paper Reader 3.0.0,Switch and restore,1,7621.37,mb,,15.27
+Paper Reader 3.0.0,Switch and restore,1,7892.0,mb,,15.27
+Paper Reader 3.0.0,Switch and restore,1,7973.31,page,3,
+Paper Reader 3.0.0,Switch and restore,1,8154.13,mb,,13.98
+Paper Reader 3.0.0,Switch and restore,1,8419.24,mb,,13.98
+Paper Reader 3.0.0,Switch and restore,1,8697.63,mb,,13.98
+Paper Reader 3.0.0,Switch and restore,1,8974.45,mb,,13.98
+Paper Reader 3.0.0,Switch and restore,1,9055.09,page,4,
+Paper Reader 3.0.0,Switch and restore,1,9248.01,mb,,16.67
+Paper Reader 3.0.0,Switch and restore,1,9519.92,mb,,16.67
+Paper Reader 3.0.0,Switch and restore,1,9789.14,mb,,16.67
+Paper Reader 3.0.0,Switch and restore,1,10051.09,mb,,8.66
+Paper Reader 3.0.0,Switch and restore,1,10113.42,page,5,
+Paper Reader 3.0.0,Switch and restore,1,10318.37,mb,,15.89
+Paper Reader 3.0.0,Switch and restore,1,10601.05,mb,,15.89
+Paper Reader 3.0.0,Switch and restore,1,10868.12,mb,,15.89
+Paper Reader 3.0.0,Switch and restore,1,11141.86,mb,,16.19
+Paper Reader 3.0.0,Switch and restore,1,11154.86,page,6,
+Paper Reader 3.0.0,Switch and restore,1,11420.79,mb,,15.72
+Paper Reader 3.0.0,Switch and restore,1,11687.53,mb,,15.72
+Paper Reader 3.0.0,Switch and restore,1,11970.97,mb,,15.72
+Paper Reader 3.0.0,Switch and restore,1,12221.18,page,7,
+Paper Reader 3.0.0,Switch and restore,1,12240.69,mb,,21.93
+Paper Reader 3.0.0,Switch and restore,1,12511.81,mb,,15.38
+Paper Reader 3.0.0,Switch and restore,1,12778.1,mb,,15.38
+Paper Reader 3.0.0,Switch and restore,1,13046.84,mb,,15.38
+Paper Reader 3.0.0,Switch and restore,1,13285.61,page,8,
+Paper Reader 3.0.0,Switch and restore,1,13333.8,mb,,17.73
+Paper Reader 3.0.0,Switch and restore,1,13619.32,mb,,17.88
+Paper Reader 3.0.0,Switch and restore,1,13885.71,mb,,17.88
+Paper Reader 3.0.0,Switch and restore,1,14162.83,mb,,17.88
+Paper Reader 3.0.0,Switch and restore,1,14356.24,page,9,
+Paper Reader 3.0.0,Switch and restore,1,14448.11,mb,,15.37
+Paper Reader 3.0.0,Switch and restore,1,14733.57,mb,,17.51
+Paper Reader 3.0.0,Switch and restore,1,14997.76,mb,,17.51
+Paper Reader 3.0.0,Switch and restore,1,15266.28,mb,,17.51
+Paper Reader 3.0.0,Switch and restore,1,15384.86,page,10,
+Paper Reader 3.0.0,Switch and restore,1,15537.44,mb,,17.37
+Paper Reader 3.0.0,Switch and restore,1,15809.03,mb,,17.37
+Paper Reader 3.0.0,Switch and restore,1,16075.14,mb,,17.37
+Paper Reader 3.0.0,Switch and restore,1,16347.3,mb,,17.37
+Paper Reader 3.0.0,Switch and restore,1,16451.06,page,1,
+Paper Reader 3.0.0,Switch and restore,1,16631.62,mb,,15.64
+Paper Reader 3.0.0,Switch and restore,1,16909.7,mb,,15.64
+Paper Reader 3.0.0,Switch and restore,1,17177.82,mb,,15.64
+Paper Reader 3.0.0,Switch and restore,1,17460.61,mb,,15.64
+Paper Reader 3.0.0,Switch and restore,1,17522.83,page,2,
+Paper Reader 3.0.0,Switch and restore,1,17740.58,mb,,15.78
+Paper Reader 3.0.0,Switch and restore,1,18009.14,mb,,15.78
+Paper Reader 3.0.0,Switch and restore,1,18286.54,mb,,15.78
+Paper Reader 3.0.0,Switch and restore,1,18561.55,mb,,15.72
+Paper Reader 3.0.0,Switch and restore,1,18576.51,page,3,
+Paper Reader 3.0.0,Switch and restore,1,18827.03,mb,,18.22
+Paper Reader 3.0.0,Switch and restore,1,19107.66,mb,,18.22
+Paper Reader 3.0.0,Switch and restore,1,19370.3,mb,,18.22
+Paper Reader 3.0.0,Switch and restore,1,19628.96,page,4,
+Paper Reader 3.0.0,Switch and restore,1,19646.3,mb,,18.28
+Paper Reader 3.0.0,Switch and restore,1,19927.52,mb,,16.33
+Paper Reader 3.0.0,Switch and restore,1,20204.21,mb,,16.33
+Paper Reader 3.0.0,Switch and restore,1,20465.24,mb,,16.33
+Paper Reader 3.0.0,Switch and restore,1,20686.53,page,5,
+Paper Reader 3.0.0,Switch and restore,1,20750.49,mb,,16.45
+Paper Reader 3.0.0,Switch and restore,1,21028.55,mb,,16.39
+Paper Reader 3.0.0,Switch and restore,1,21307.76,mb,,16.39
+Paper Reader 3.0.0,Switch and restore,1,21592.56,mb,,16.39
+Paper Reader 3.0.0,Switch and restore,1,21747.23,page,6,
+Paper Reader 3.0.0,Switch and restore,1,21860.87,mb,,16.27
+Paper Reader 3.0.0,Switch and restore,1,22140.52,mb,,18.98
+Paper Reader 3.0.0,Switch and restore,1,22405.63,mb,,18.98
+Paper Reader 3.0.0,Switch and restore,1,22686.31,mb,,18.98
+Paper Reader 3.0.0,Switch and restore,1,22796.2,page,7,
+Paper Reader 3.0.0,Switch and restore,1,22951.29,mb,,16.31
+Paper Reader 3.0.0,Switch and restore,1,23234.9,mb,,15.29
+Paper Reader 3.0.0,Switch and restore,1,23498.93,mb,,15.29
+Paper Reader 3.0.0,Switch and restore,1,23775.96,mb,,15.29
+Paper Reader 3.0.0,Switch and restore,1,23862.15,page,8,
+Paper Reader 3.0.0,Switch and restore,1,24041.62,mb,,19.45
+Paper Reader 3.0.0,Switch and restore,1,24316.87,mb,,19.45
+Paper Reader 3.0.0,Switch and restore,1,24598.66,mb,,19.45
+Paper Reader 3.0.0,Switch and restore,1,24862.91,mb,,19.45
+Paper Reader 3.0.0,Switch and restore,1,24931.22,page,9,
+Paper Reader 3.0.0,Switch and restore,1,25139.45,mb,,20.6
+Paper Reader 3.0.0,Switch and restore,1,25412.85,mb,,20.6
+Paper Reader 3.0.0,Switch and restore,1,25696.26,mb,,20.6
+Paper Reader 3.0.0,Switch and restore,1,25967.13,mb,,20.34
+Paper Reader 3.0.0,Switch and restore,1,25979.13,page,10,
+Paper Reader 3.0.0,Switch and restore,1,26241.28,mb,,21.79
+Paper Reader 3.0.0,Switch and restore,1,26512.46,mb,,21.79
+Paper Reader 3.0.0,Switch and restore,1,26786.93,mb,,21.79
+Paper Reader 3.0.0,Switch and restore,1,27012.72,page,-1,
+Paper Reader 3.0.0,Switch and restore,1,27052.98,mb,,19.55
+Paper Reader 3.0.0,Switch and restore,1,27319.93,mb,,19.55
+Paper Reader 3.0.0,Switch and restore,1,27585.59,mb,,19.55
+Paper Reader 3.0.0,Switch and restore,1,27854.79,mb,,19.55
+Paper Reader 3.0.0,Switch and restore,1,28118.6,mb,,19.55
+Paper Reader 3.0.0,Switch and restore,1,28385.7,mb,,19.55
+Paper Reader 3.0.0,Switch and restore,1,28655.39,mb,,19.55
+Paper Reader 3.0.0,Switch and restore,1,28923.27,mb,,19.55
+Paper Reader 3.0.0,Switch and restore,1,29184.01,mb,,19.55
+Paper Reader 3.0.0,Switch and restore,1,29448.33,mb,,19.55
+Paper Reader 3.0.0,Switch and restore,1,29710.64,mb,,19.55
+Paper Reader 3.0.0,Switch and restore,1,29977.33,mb,,19.55
+Paper Reader 3.0.0,Switch and restore,1,30096.26,page,0,
+Paper Reader 3.0.0,Switch and restore,1,30125.77,page,10,
+Paper Reader 3.0.0,Switch and restore,1,30249.34,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,30525.99,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,30786.43,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,31053.09,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,31322.55,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,31598.78,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,31872.45,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,32152.32,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,32425.4,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,32707.49,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,32990.4,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,33259.75,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,33529.48,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,33794.64,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,34063.67,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,34334.96,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,34575.25,page,-1,
+Paper Reader 3.0.0,Switch and restore,1,34602.45,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,34873.11,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,35139.08,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,35402.04,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,35668.92,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,35937.81,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,36205.93,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,36474.06,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,36740.46,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,37007.41,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,37271.94,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,37540.62,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,37624.68,page,0,
+Paper Reader 3.0.0,Switch and restore,1,37671.7,page,10,
+Paper Reader 3.0.0,Switch and restore,1,37812.46,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,38091.99,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,38362.58,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,38638.24,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,38907.74,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,39176.87,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,39449.63,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,39715.16,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,39986.15,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,40261.48,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,40547.15,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,40818.12,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,41093.24,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,41357.27,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,41620.46,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,41890.33,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,42173.85,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,42173.85,page,-1,
+Paper Reader 3.0.0,Switch and restore,1,42443.0,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,42710.09,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,42978.48,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,43239.65,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,43504.12,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,43771.36,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,44039.06,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,44304.83,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,44573.37,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,44841.62,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,45108.64,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,45228.06,page,0,
+Paper Reader 3.0.0,Switch and restore,1,45253.42,page,10,
+Paper Reader 3.0.0,Switch and restore,1,45392.67,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,45672.33,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,45940.71,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,46220.29,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,46494.56,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,46770.04,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,47035.55,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,47306.55,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,47571.13,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,47837.1,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,48106.68,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,48390.93,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,48668.3,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,48930.7,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,49210.19,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,49494.05,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,49713.3,page,-1,
+Paper Reader 3.0.0,Switch and restore,1,49762.43,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,50028.51,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,50293.74,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,50558.78,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,50827.31,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,51094.09,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,51359.4,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,51628.39,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,51894.32,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,52162.96,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,52429.07,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,52698.57,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,52765.76,page,0,
+Paper Reader 3.0.0,Switch and restore,1,52812.62,page,10,
+Paper Reader 3.0.0,Switch and restore,1,52968.3,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,53249.13,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,53523.83,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,53805.32,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,54070.9,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,54338.74,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,54615.6,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,54893.96,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,55159.7,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,55427.84,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,55709.33,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,55982.34,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,56249.17,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,56525.62,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,56793.13,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,57060.16,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,57279.2,page,-1,
+Paper Reader 3.0.0,Switch and restore,1,57322.21,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,57587.27,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,57851.34,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,58118.68,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,58383.57,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,58645.9,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,58911.92,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,59177.68,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,59444.77,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,59709.09,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,59976.43,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,60243.43,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,60354.82,page,0,
+Paper Reader 3.0.0,Switch and restore,1,60377.31,page,10,
+Paper Reader 3.0.0,Switch and restore,1,60504.47,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,60767.24,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,61048.73,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,61314.19,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,61597.16,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,61860.11,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,62124.91,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,62393.72,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,62676.79,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,62951.88,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,63223.7,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,63498.38,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,63762.85,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,64037.7,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,64307.39,mb,,19.69
+Paper Reader 3.0.0,Switch and restore,1,64593.87,mb,,19.69

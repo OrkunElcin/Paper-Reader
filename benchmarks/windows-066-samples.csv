@@ -1,4 +1,4 @@
-Rust build,Session,Run,Since launch (ms),Event,"Page marker (0 pending, -1 minimized, -2 inactive)",Private MiB with helpers
+Paper Reader build,Session,Run,Since launch (ms),Event,"Page marker (0 pending, -1 minimized, -2 inactive)",Private MiB with helpers
 0.6.5,Navigation,1,3.52,launch,,
 0.6.5,Navigation,1,14.53,mb,,1.15
 0.6.5,Navigation,1,107.73,page,10,

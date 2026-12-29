@@ -1,0 +1,16 @@
+﻿Task,Reader,Session,Time (ms),Main private working set (MiB),With helpers (MiB),Timed actions
+Open one PDF,Paper Reader · 2.2.4 preview,Historical,509.23,62.87,72.53,1
+Open one PDF,Paid PDF editor,Historical,7357.55,91.78,91.78,1
+Open one PDF,Paper Reader 0.6.5,Current,119.79,10.84,10.84,1
+Open ten PDFs,Paper Reader · 2.2.4 preview,Historical,806.93,103.21,110.91,1
+Open ten PDFs,Paid PDF editor,Historical,8645.04,106.07,106.07,1
+Open ten PDFs,Paper Reader 0.6.5,Current,137.11,14.34,14.34,1
+Switch tabs,Paper Reader · 2.2.4 preview,Historical,43.14,72.2,79.93,10
+Switch tabs,Paid PDF editor,Historical,316.44,351.67,351.67,10
+Switch tabs,Paper Reader 0.6.5,Current,35.02,16.78,16.78,10
+Switch after edits,Paper Reader · 2.2.4 preview,Historical,52.38,73.83,81.57,10
+Switch after edits,Paid PDF editor,Historical,332.6,356.52,356.52,10
+Switch after edits,Paper Reader 0.6.5,Current,46.48,24.05,24.05,10
+Restore window,Paper Reader · 2.2.4 preview,Historical,65.48,68.72,75.95,1
+Restore window,Paid PDF editor,Historical,534.39,348.05,348.05,1
+Restore window,Paper Reader 0.6.5,Current,91.23,22.05,22.05,1

@@ -1,4 +1,4 @@
-Task,Rust build,Run,Time (ms),Main private working set (MiB),With helpers (MiB)
+Task,Paper Reader build,Run,Time (ms),Main private working set (MiB),With helpers (MiB)
 One PDF,0.6.5,1,112.25,11.1,11.1
 One PDF,0.6.5,2,92.68,11.01,11.01
 One PDF,0.6.5,3,92.63,10.95,10.95

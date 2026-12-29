@@ -7,13 +7,13 @@
 ## Download
 
 <p align="center">
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/rust-v0.6.7/PaperReader-Rust-0.6.7-Windows-x64-Setup.exe"><img src="media/rust-windows.svg" width="32%" alt="Windows x64 setup"></a>
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/rust-v0.6.7/PaperReader-Rust-0.6.7-Linux-x64.tar.gz"><img src="media/rust-archive.svg" width="32%" alt="Linux x64 installer"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.0/PaperReader-3.0.0-Windows-x64-Setup.exe"><img src="media/reader-windows.svg" width="32%" alt="Windows x64 setup"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.0/PaperReader-3.0.0-Linux-x64.tar.gz"><img src="media/reader-archive.svg" width="32%" alt="Linux x64 installer"></a>
 </p>
 
-**Paper Reader Rust 0.6.7** · [Install and verify](GUIDE.md#downloads) · [Release notes](https://github.com/OrkunElcin/Paper-Reader/releases/tag/rust-v0.6.7)
+**Paper Reader 3.0.0** · [Install and verify](GUIDE.md#downloads) · [Release notes](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v3.0.0)
 
-The Windows installer adds **Paper Reader Rust** to Installed apps. Close the Rust app before updating. You can keep 2.2.6 installed. Local Qwen weights are a separate download.
+The Windows installer adds **Paper Reader** to Installed apps. Close Paper Reader before updating. You can keep 2.2.6 installed. Local Qwen weights are a separate download.
 
 These packages are unsigned. Check the SHA-256 value before installation. The screenshots below show earlier versions. Controls and available features vary by platform.
 
@@ -69,15 +69,15 @@ On Windows, use **Ctrl + right-click** to work with text from another app. The [
 
 ## Benchmark
 
-**Windows 11** · Paper Reader Rust 0.6.7, SumatraPDF 3.6.1 and a paid PDF editor opened the same documents. The ten-PDF test stops at the first page of the last tab. Each chart row has its own scale.
+**Windows 11** · Paper Reader 3.0.0, SumatraPDF 3.6.1 and a paid PDF editor opened the same documents. The ten-PDF test stops at the first page of the last tab. Each chart row has its own scale.
 
-Rust used the least private memory in these four tests. The gap on one PDF was just 0.38 MiB. SumatraPDF restored the minimized window 4.36 ms sooner. The paid editor opened in a smaller window. These measurements cover page display and exclude AI inference. Small timing differences can fall within measurement noise.
+We retested Paper Reader 3.0.0 on the same PC. The figures for the other two applications come from the earlier session with the same files. The paid editor opened in a smaller window. No AI inference ran.
 
-![Time to visible page](media/rust-067/time.svg)
+![Time to visible page](media/reader-300/time.svg)
 
-![Private working set](media/rust-067/memory.svg)
+![Private working set](media/reader-300/memory.svg)
 
-[Method and results](benchmarks/windows-rust-067.md) · [Medians](benchmarks/windows-rust-067.csv) · [Runs](benchmarks/windows-rust-067-runs.csv) · [Samples](benchmarks/windows-rust-067-samples.csv) · [Edits](benchmarks/windows-rust-067-edited.csv)
+[Method and results](benchmarks/windows-300.md) · [Medians](benchmarks/windows-300.csv) · [Runs](benchmarks/windows-300-runs.csv) · [Samples](benchmarks/windows-300-samples.csv)
 
 ## Try it with a paper
 

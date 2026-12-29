@@ -9,7 +9,7 @@
 | Paper Reader | Size | Verify |
 |:--|--:|:--|
 | [Windows x64 · 3.0.10](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.10/PaperReader-3.0.10-Windows-x64-Setup.exe) | 77.5 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.10/PaperReader-3.0.10-Windows-x64-Setup.exe.sha256) |
-| [Linux x64 · 3.0.7](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.7/PaperReader-3.0.7-Linux-x64.tar.gz) | 98.7 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.7/PaperReader-3.0.7-Linux-x64.tar.gz.sha256) |
+| [Linux x64 · 3.0.10](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.10/PaperReader-3.0.10-Linux-x64.tar.gz) | 100.0 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.10/PaperReader-3.0.10-Linux-x64.tar.gz.sha256) |
 
 These packages are unsigned. Check the SHA-256 value against the matching file. GitHub’s automatic source archives contain the public website. The application source is private.
 
@@ -31,13 +31,21 @@ Open **AI → Qwen GPU** to compare the adapters Windows sees with the devices a
 
 Some dialogs and local AI use native C++ components. Qwen weights and OPUS-MT translation data are separate. See the installed Guide.txt for shortcuts, model setup and language options.
 
-### Unix desktop packages
+### Linux x64
+
+**Updating from 3.0.7** · Open **Help → Update** and choose **Download and install**. Paper Reader checks the package size and SHA-256 against GitHub before installing it for your account. Keep the app open until you see the installation result. Save your work, close Paper Reader and reopen it. You can also check for updates in **Help → About** starting with 3.0.10.
+
+**3.0.7’den güncelleme** · **Yardım → Güncelle → İndir ve kur** yolunu izleyin. Paper Reader paketin boyutunu ve SHA-256 değerini GitHub ile karşılaştırıp kullanıcı hesabınıza kurar. Sonuç görününce çalışmalarınızı kaydedin ve uygulamayı kapatıp yeniden açın. 3.0.10’dan itibaren **Yardım → Hakkında** üzerinden de güncellemeleri denetleyebilirsiniz.
+
+In-app updates require internet access, `curl`, `tar` and Bash. If GitHub cannot be reached from the app, use the manual installation instructions below.
+
+### First installation or manual upgrade
 
 Extract the archive for your processor, open a terminal inside its folder and run `bash install.sh`. To download local Qwen weights as well, run `bash install.sh --model`. The model download may be several gigabytes. The installer runs under your account.
 
 **Türkçe** · İşlemcine uygun arşivi aç. Çıkan klasörde terminalden `bash install.sh` çalıştır. Yerel Qwen modelini de indirmek için `bash install.sh --model` kullan. Model indirmesi birkaç GB olabilir.
 
-Linux x64 was built on Ubuntu 24.04. X11 desktops need libxkbcommon-x11-0. The launcher is `~/.local/bin/paper-reader`. The keyboard shortcut helper is `~/.local/bin/paper-reader-selection`.
+Linux x64 was built and tested on Ubuntu 24.04. The main executable requires glibc 2.35 or later. X11 desktops need libxkbcommon-x11-0. The launcher is `~/.local/bin/paper-reader`. The keyboard shortcut helper is `~/.local/bin/paper-reader-selection`.
 
 ## Previous releases
 
@@ -91,7 +99,7 @@ Paper Reader uses a modified [djvu-rs](https://github.com/matyushkin/djvu-rs) de
 
 ## Updating
 
-Updates keep your language preference. In Paper Reader, choose **Yardım → Güncelleme** (Help → Update). The app checks for a release when you ask. If you use the in-app updater, open **Yardım → Kurulum sihirbazı** after the update to review your settings.
+Updates keep your language preference. In Paper Reader, choose **Yardım → Güncelle** (Help → Update). The app checks for a release when you ask. If you use the in-app updater, open **Yardım → Kurulum sihirbazı** after the update to review your settings.
 
 ## First paper
 

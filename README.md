@@ -8,12 +8,14 @@
 
 <p align="center">
 <a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.10/PaperReader-3.0.10-Windows-x64-Setup.exe"><img src="media/reader-windows.svg" width="32%" alt="Windows x64 setup"></a>
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.7/PaperReader-3.0.7-Linux-x64.tar.gz"><img src="media/reader-archive.svg" width="32%" alt="Linux x64 installer"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.10/PaperReader-3.0.10-Linux-x64.tar.gz"><img src="media/reader-archive.svg" width="32%" alt="Linux x64 installer"></a>
 </p>
 
-**Paper Reader · Windows 3.0.10 / Linux 3.0.7** · [Install and verify](GUIDE.md#downloads) · [Release notes](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v3.0.10)
+**Paper Reader · 3.0.10 · Windows & Linux** · [Install and verify](GUIDE.md#downloads) · [Release notes](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v3.0.10)
 
-On Windows, files opened from Explorer share one tabbed window. Scanned PDFs use less memory on opening. Choose **OCR → Recognize text** for faster recognition, or leave automatic recognition on to use less memory in the background. Linux x64 requires glibc 2.35 or later.
+On Windows and Linux, documents opened from your file manager share one tabbed window. On Windows, scanned PDFs use less memory on opening. Choose **OCR → Recognize text** for faster recognition, or leave automatic recognition on to use less memory in the background.
+
+On Linux x64, use **Help → Update → Download and install** in version 3.0.7, then close and reopen Paper Reader. For a first installation, extract the Linux archive and run `bash install.sh` in the package folder.
 
 The Windows installer adds **Paper Reader** to Installed apps. Close Paper Reader before updating. You can keep 2.2.6 installed. Local Qwen weights are a separate download.
 

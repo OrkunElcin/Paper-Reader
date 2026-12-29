@@ -70,15 +70,15 @@ Windows’ta başka bir uygulamadan metin seçip **Ctrl + sağ tık** kullan. [G
 
 ## Performans
 
-Aynı Windows bilgisayarında 10 PDF ve toplam 501 sayfa ile yapılan testte yeni Paper Reader önizlemesinde sekme geçişi **43 ms**, her sekmeye kaydedilmemiş bir görsel eklenince **52 ms** sürdü. Bunlar on geçişin ortanca değerleri. Önceki Paper Reader ve ücretli PDF düzenleyicisinin sonuçları daha eski bir oturumdan alındı.
+Windows üzerinde **Paper Reader Rust 0.6.5** ile 11 sayfalık tek PDF **0,120 sn** içinde göründü. On PDF ile başlatıldığında son sekme **0,137 sn** içinde görüntülendi. Sekme geçişlerinin ortancası **35,0 ms**, her sekmede kaydedilmemiş bir görsel varken **46,5 ms** oldu. Küçültülen pencereyi geri getirme süresi eski ölçümde 65,5 ms, Rust’ta **91,2 ms** idi.
 
-[![Sayfanın görünme süreleri](media/v224/time.svg)](benchmarks/windows-224.md)
+Yalnızca Rust yeniden ölçüldü. 2.2.4 önizlemesi ve ücretli düzenleyicinin sonuçları geçmiş oturumlara ait. Önbellek, odak ve tuş gönderme yöntemi sonuçları etkileyebilir.
 
-Yardımcı süreçler dahil özel RAM kullanımı tek PDF açılışında **72,5 MiB**, on PDF açılışında **110,9 MiB** ölçüldü. Düzenlenmiş sekmelerde önceki önizlemeye göre **6,9 MiB daha fazla** RAM kullanıldı. Açılış ve pencereyi geri getirme süreleri her senaryoda bir kez ölçüldü. Pencere boyutu, klavye otomasyonu ve önbellek sonucu etkileyebilir.
+![Sayfa gösterim süresi](media/rust-065/time.svg)
 
-[![Yardımcı süreçler dahil bellek kullanımı](media/v224/memory.svg)](benchmarks/windows-224.md)
+![Özel bellek](media/rust-065/memory.svg)
 
-[Test yöntemi](benchmarks/windows-224.md) · [Sonuçlar (CSV)](benchmarks/windows-224.csv) · [Önceki test](benchmarks/preview-windows.md)
+[Yöntem ve veriler](benchmarks/windows-rust-065.tr.md) · [Ölçümler](benchmarks/windows-rust-065.csv) · [Sekme süreleri](benchmarks/windows-rust-065-switches.csv) · [Ham örnekler](benchmarks/windows-rust-065-samples.csv) · [Önceki test](benchmarks/windows-224.md)
 
 ## İlk belgeni aç
 

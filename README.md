@@ -70,15 +70,15 @@ On Windows, use **Ctrl + right-click** to work with text from another app. The [
 
 ## Benchmark
 
-On one Windows PC with ten PDFs (501 pages), the new Paper Reader preview switched tabs in **43 ms** and in **52 ms** with an unsaved image on every tab. These are medians of ten switches. Earlier results for Paper Reader and one paid PDF editor come from a separate session.
+On Windows, **Paper Reader Rust 0.6.5** displayed one 11-page PDF in **0.120 s**. When launched with ten PDFs, it showed the last tab in **0.137 s**. Median tab switches took **35.0 ms** before edits and **46.5 ms** with an unsaved image on every tab. Restoring the minimized window took **91.2 ms**, up from 65.5 ms in the earlier test.
 
-[![Page display times](media/v224/time.svg)](benchmarks/windows-224.md)
+Only Rust was measured again. The 2.2.4 preview and paid editor results are historical. Caching, focus and input delivery can affect the comparison.
 
-With helper processes included, private RAM measured **72.5 MiB** for one PDF and **110.9 MiB** at the ten-file launch. Edited switches used **6.9 MiB more** than the earlier preview. Launch and restore each have one observation per workload. Window sizes, keyboard automation and caching can affect the measurements.
+![Time to page display](media/rust-065/time.svg)
 
-[![Private memory with helpers](media/v224/memory.svg)](benchmarks/windows-224.md)
+![Private working set](media/rust-065/memory.svg)
 
-[Test method](benchmarks/windows-224.md) · [Results (CSV)](benchmarks/windows-224.csv) · [Previous benchmark](benchmarks/preview-windows.md)
+[Method and data](benchmarks/windows-rust-065.md) · [Measurements](benchmarks/windows-rust-065.csv) · [Individual switches](benchmarks/windows-rust-065-switches.csv) · [Samples and events](benchmarks/windows-rust-065-samples.csv) · [Previous benchmark](benchmarks/windows-224.md)
 
 ## Try it with a paper
 

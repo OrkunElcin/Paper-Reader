@@ -1,0 +1,61 @@
+﻿Task,Reader,Switch number,Time (ms)
+Switch tabs,Paper Reader · 2.2.4 preview,1,40.32
+Switch tabs,Paper Reader · 2.2.4 preview,2,43.07
+Switch tabs,Paper Reader · 2.2.4 preview,3,42.42
+Switch tabs,Paper Reader · 2.2.4 preview,4,43.2
+Switch tabs,Paper Reader · 2.2.4 preview,5,52.71
+Switch tabs,Paper Reader · 2.2.4 preview,6,40.43
+Switch tabs,Paper Reader · 2.2.4 preview,7,30.48
+Switch tabs,Paper Reader · 2.2.4 preview,8,47.42
+Switch tabs,Paper Reader · 2.2.4 preview,9,50.67
+Switch tabs,Paper Reader · 2.2.4 preview,10,54.78
+Switch tabs,Paid PDF editor,1,374.68
+Switch tabs,Paid PDF editor,2,318.89
+Switch tabs,Paid PDF editor,3,304.73
+Switch tabs,Paid PDF editor,4,391.3
+Switch tabs,Paid PDF editor,5,314.0
+Switch tabs,Paid PDF editor,6,369.81
+Switch tabs,Paid PDF editor,7,273.01
+Switch tabs,Paid PDF editor,8,372.93
+Switch tabs,Paid PDF editor,9,279.14
+Switch tabs,Paid PDF editor,10,295.33
+Switch tabs,Paper Reader · Rust 0.6.5,1,45.17
+Switch tabs,Paper Reader · Rust 0.6.5,2,31.69
+Switch tabs,Paper Reader · Rust 0.6.5,3,47.02
+Switch tabs,Paper Reader · Rust 0.6.5,4,33.8
+Switch tabs,Paper Reader · Rust 0.6.5,5,29.74
+Switch tabs,Paper Reader · Rust 0.6.5,6,53.32
+Switch tabs,Paper Reader · Rust 0.6.5,7,35.45
+Switch tabs,Paper Reader · Rust 0.6.5,8,39.68
+Switch tabs,Paper Reader · Rust 0.6.5,9,26.33
+Switch tabs,Paper Reader · Rust 0.6.5,10,34.59
+Switch after edits,Paper Reader · 2.2.4 preview,1,71.44
+Switch after edits,Paper Reader · 2.2.4 preview,2,51.11
+Switch after edits,Paper Reader · 2.2.4 preview,3,52.14
+Switch after edits,Paper Reader · 2.2.4 preview,4,52.84
+Switch after edits,Paper Reader · 2.2.4 preview,5,52.61
+Switch after edits,Paper Reader · 2.2.4 preview,6,54.02
+Switch after edits,Paper Reader · 2.2.4 preview,7,31.68
+Switch after edits,Paper Reader · 2.2.4 preview,8,55.74
+Switch after edits,Paper Reader · 2.2.4 preview,9,31.68
+Switch after edits,Paper Reader · 2.2.4 preview,10,32.92
+Switch after edits,Paid PDF editor,1,300.15
+Switch after edits,Paid PDF editor,2,377.38
+Switch after edits,Paid PDF editor,3,303.16
+Switch after edits,Paid PDF editor,4,371.6
+Switch after edits,Paid PDF editor,5,350.83
+Switch after edits,Paid PDF editor,6,334.81
+Switch after edits,Paid PDF editor,7,294.94
+Switch after edits,Paid PDF editor,8,330.38
+Switch after edits,Paid PDF editor,9,254.99
+Switch after edits,Paid PDF editor,10,335.11
+Switch after edits,Paper Reader · Rust 0.6.5,1,47.55
+Switch after edits,Paper Reader · Rust 0.6.5,2,46.12
+Switch after edits,Paper Reader · Rust 0.6.5,3,44.15
+Switch after edits,Paper Reader · Rust 0.6.5,4,46.85
+Switch after edits,Paper Reader · Rust 0.6.5,5,51.89
+Switch after edits,Paper Reader · Rust 0.6.5,6,36.3
+Switch after edits,Paper Reader · Rust 0.6.5,7,54.19
+Switch after edits,Paper Reader · Rust 0.6.5,8,40.08
+Switch after edits,Paper Reader · Rust 0.6.5,9,37.28
+Switch after edits,Paper Reader · Rust 0.6.5,10,51.78

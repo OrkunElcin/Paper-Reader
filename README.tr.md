@@ -7,15 +7,17 @@
 ## Kurulum paketleri
 
 <p align="center">
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.10/PaperReader-3.0.10-Windows-x64-Setup.exe"><img src="media/reader-windows.svg" width="32%" alt="Windows x64 kurulumu"></a>
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.10/PaperReader-3.0.10-Linux-x64.tar.gz"><img src="media/reader-archive.svg" width="32%" alt="Linux x64 kurulumu"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.11/PaperReader-3.0.11-Windows-x64-Setup.exe"><img src="media/reader-windows.svg" width="32%" alt="Windows x64 kurulumu"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.11/PaperReader-3.0.11-Linux-x64.tar.gz"><img src="media/reader-archive.svg" width="32%" alt="Linux x64 kurulumu"></a>
 </p>
 
-**Paper Reader · 3.0.10 · Windows & Linux** · [Kurulum ve doğrulama](GUIDE.md#downloads) · [Sürüm notları](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v3.0.10)
+**Paper Reader · 3.0.11 · Windows & Linux** · [Kurulum ve doğrulama](GUIDE.md#downloads) · [Sürüm notları](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v3.0.11)
+
+**Ctrl+S** değişiklikleri açık PDF’ye kaydeder. Sekmeyi veya pencereyi kapatırken **Kaydet** de aynı dosyayı günceller. İlk dosyayı korumak için ilk kayıttan önce **Farklı Kaydet** (**Ctrl+Shift+S**) seçeneğini kullanın. Linux’ta Qwen’in bellekte kalma ve uyku sürelerini artık Ayarlar’dan değiştirebilirsiniz.
 
 Windows ve Linux’ta dosya yöneticisinden açtığınız belgeler aynı pencerede sekmelere eklenir. Windows’ta taranmış PDF’ler açılırken daha az bellek kullanılır. **OCR → Metni tanı** işlemi hızlandırır. Otomatik tanıma arka planda daha az bellek kullanır.
 
-Linux x64’te 3.0.7’den güncellemek için **Yardım → Güncelle → İndir ve kur** yolunu izleyin. Kurulum bitince Paper Reader’ı kapatıp yeniden açın. İlk kurulumda Linux arşivini çıkarın ve paket klasöründe `bash install.sh` çalıştırın.
+Linux x64’te 3.0.7 veya 3.0.10’dan güncellemek için **Yardım → Güncelle → İndir ve kur** yolunu izleyin. Kurulum bitince Paper Reader’ı kapatıp yeniden açın. İlk kurulumda Linux arşivini çıkarın ve paket klasöründe `bash install.sh` çalıştırın.
 
 Windows kurulumu, yüklü uygulamalara **Paper Reader** kaydını ekler. Güncellemeden önce açık Paper Reader pencerelerini kapat. 2.2.6 yüklü kalabilir. Yerel Qwen model dosyası ayrıca indirilir.
 

@@ -8,10 +8,16 @@
 
 | Paper Reader | Size | Verify |
 |:--|--:|:--|
-| [Windows x64 · 3.0.10](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.10/PaperReader-3.0.10-Windows-x64-Setup.exe) | 77.5 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.10/PaperReader-3.0.10-Windows-x64-Setup.exe.sha256) |
-| [Linux x64 · 3.0.10](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.10/PaperReader-3.0.10-Linux-x64.tar.gz) | 100.0 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.10/PaperReader-3.0.10-Linux-x64.tar.gz.sha256) |
+| [Windows x64 · 3.0.11](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.11/PaperReader-3.0.11-Windows-x64-Setup.exe) | 77.5 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.11/PaperReader-3.0.11-Windows-x64-Setup.exe.sha256) |
+| [Linux x64 · 3.0.11](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.11/PaperReader-3.0.11-Linux-x64.tar.gz) | 100.1 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.11/PaperReader-3.0.11-Linux-x64.tar.gz.sha256) |
 
 These packages are unsigned. Check the SHA-256 value against the matching file. GitHub’s automatic source archives contain the public website. The application source is private.
+
+## Saving PDF edits
+
+**Ctrl+S** updates the open PDF. The **Save** button in the tab and window close dialogs does the same. **Ctrl+Shift+S** opens **Save As**. After you choose a file, further edits go to that file. To keep the original unchanged, use Save As before your first save.
+
+**Ctrl+S** açık PDF’yi günceller. Sekmeyi veya pencereyi kapatırken **Kaydet** de aynı dosyaya yazar. **Ctrl+Shift+S** ile **Farklı Kaydet** penceresini açabilirsiniz. Sonraki kayıtlar seçtiğiniz dosyaya yapılır. İlk dosyayı korumak için ilk kayıttan önce Farklı Kaydet’i kullanın.
 
 ## Installation
 
@@ -21,11 +27,11 @@ Save your edits, close Paper Reader and run the setup file. You can keep 2.2.6 i
 
 **Türkçe** · Düzenlemelerini kaydet, açık Paper Reader pencerelerini kapat ve kurulum dosyasını çalıştır. İki kayıt varsa kaldırmadan önce sürüm numarasına bak. Windows Ayarlar → Uygulamalar → Yüklü uygulamalar bölümünden **Paper Reader** adıyla kaldırabilirsin.
 
-**Windows 3.0.10** · Close Paper Reader and select a new folder, an existing empty folder or your current Paper Reader installation. For example, use `D:\PROGRAMLAR\Paper Reader`. ReaderData holds new models, settings and caches. With Local Qwen enabled, setup checks supported models in the current and previous installations, Review Research Studio, RRS_GGUF_DIR and the legacy user profile. It verifies the files and saves their paths. If none are usable, setup downloads one model (up to 2.75 GB). Keep shared files in place. If a model moves, run setup again. Compatible CUDA packs are probed before downloading. Matching engine files can share disk space using hard links on the same volume. Uninstall keeps ReaderData. Windows maintains shortcuts, credentials and installer records.
+**Windows 3.0.11** · Close Paper Reader and select a new folder, an existing empty folder or your current Paper Reader installation. For example, use `D:\PROGRAMLAR\Paper Reader`. ReaderData holds new models, settings and caches. With Local Qwen enabled, setup checks supported models in the current and previous installations, Review Research Studio, RRS_GGUF_DIR and the legacy user profile. It verifies the files and saves their paths. If none are usable, setup downloads one model (up to 2.75 GB). Keep shared files in place. If a model moves, run setup again. Compatible CUDA packs are probed before downloading. Matching engine files can share disk space using hard links on the same volume. Uninstall keeps ReaderData. Windows maintains shortcuts, credentials and installer records.
 
 Open **AI → Qwen GPU** to compare the adapters Windows sees with the devices available to llama.cpp. On a laptop, a discrete card may be available even when Intel drives the screen. CUDA requires a supported NVIDIA card and driver. AMD uses Vulkan. If a GPU is missing, check the power mode and graphics drivers, then rerun setup with GPU support enabled.
 
-**Windows 3.0.10 Türkçe** · Paper Reader’ı kapatın. Yeni bir yol, önceden oluşturduğunuz boş klasör veya mevcut Paper Reader kurulumunu seçin. Örneğin `D:\PROGRAMLAR\Paper Reader` kullanılabilir. Yeni modeller, ayarlar ve önbellek ReaderData altında tutulur. Yerel Qwen seçiliyse kurucu mevcut ve önceki Reader kurulumlarını, Review Research Studio’yu, RRS_GGUF_DIR yolunu ve eski kullanıcı klasörünü kontrol eder. Doğrulanmış modellerin yollarını kaydeder. Uyumlu model bulunamazsa tek model indirir (en fazla 2,75 GB). Ortak dosyaları koruyun. Modeli taşırsanız kurulumu yeniden çalıştırın. Kurucu indirmeden önce uyumlu CUDA paketlerini sınar. Aynı birimdeki eşleşen motor dosyaları sabit bağlantıyla tek kopya olarak kullanılabilir. Kaldırma işlemi ReaderData’yı korur. Windows kısayolları, kimlik bilgileri ve kurulum kayıtları kullanıcı hesabında kalır.
+**Windows 3.0.11 Türkçe** · Paper Reader’ı kapatın. Yeni bir yol, önceden oluşturduğunuz boş klasör veya mevcut Paper Reader kurulumunu seçin. Örneğin `D:\PROGRAMLAR\Paper Reader` kullanılabilir. Yeni modeller, ayarlar ve önbellek ReaderData altında tutulur. Yerel Qwen seçiliyse kurucu mevcut ve önceki Reader kurulumlarını, Review Research Studio’yu, RRS_GGUF_DIR yolunu ve eski kullanıcı klasörünü kontrol eder. Doğrulanmış modellerin yollarını kaydeder. Uyumlu model bulunamazsa tek model indirir (en fazla 2,75 GB). Ortak dosyaları koruyun. Modeli taşırsanız kurulumu yeniden çalıştırın. Kurucu indirmeden önce uyumlu CUDA paketlerini sınar. Aynı birimdeki eşleşen motor dosyaları sabit bağlantıyla tek kopya olarak kullanılabilir. Kaldırma işlemi ReaderData’yı korur. Windows kısayolları, kimlik bilgileri ve kurulum kayıtları kullanıcı hesabında kalır.
 
 **Yapay Zekâ → Qwen GPU** bölümünde Windows’un gördüğü kartlar ile llama.cpp’nin kullanabildiği aygıtlar ayrı listelenir. Uyumlu NVIDIA kartlar CUDA, AMD kartlar Vulkan kullanabilir. Eksik kart varsa güç modunu ve ekran kartı sürücülerini kontrol edin, kurulumu GPU desteğiyle yeniden çalıştırın.
 
@@ -33,9 +39,13 @@ Some dialogs and local AI use native C++ components. Qwen weights and OPUS-MT tr
 
 ### Linux x64
 
-**Updating from 3.0.7** · Open **Help → Update** and choose **Download and install**. Paper Reader checks the package size and SHA-256 against GitHub before installing it for your account. Keep the app open until you see the installation result. Save your work, close Paper Reader and reopen it. You can also check for updates in **Help → About** starting with 3.0.10.
+In **Settings**, the Qwen controls let you set **Keep model loaded** (300 seconds by default) and **Automatic sleep delay** (45 seconds by default). Set the first to 0 to release the model after each answer. The second controls early sleep on supported engines when memory is low.
 
-**3.0.7’den güncelleme** · **Yardım → Güncelle → İndir ve kur** yolunu izleyin. Paper Reader paketin boyutunu ve SHA-256 değerini GitHub ile karşılaştırıp kullanıcı hesabınıza kurar. Sonuç görününce çalışmalarınızı kaydedin ve uygulamayı kapatıp yeniden açın. 3.0.10’dan itibaren **Yardım → Hakkında** üzerinden de güncellemeleri denetleyebilirsiniz.
+**Ayarlar** bölümünde Qwen için **Modeli bellekte tut** (varsayılan 300 saniye) ve **Otomatik uyku süresi** (varsayılan 45 saniye) seçenekleri bulunur. İlk süreyi 0 yaparsanız model her yanıttan sonra bellekten çıkar. İkinci süre, destekleyen motorlarda bellek azaldığında erken uykuya geçişi yönetir.
+
+**Updating from 3.0.7 or 3.0.10** · Open **Help → Update** and choose **Download and install**. Paper Reader checks the package size and SHA-256 against GitHub before installing it for your account. Keep the app open until you see the installation result. Save your work, close Paper Reader and reopen it. You can also check for updates in **Help → About** starting with 3.0.10.
+
+**3.0.7 veya 3.0.10’dan güncelleme** · **Yardım → Güncelle → İndir ve kur** yolunu izleyin. Paper Reader paketin boyutunu ve SHA-256 değerini GitHub ile karşılaştırıp kullanıcı hesabınıza kurar. Sonuç görününce çalışmalarınızı kaydedin ve uygulamayı kapatıp yeniden açın. 3.0.10’dan itibaren **Yardım → Hakkında** üzerinden de güncellemeleri denetleyebilirsiniz.
 
 In-app updates require internet access, `curl`, `tar` and Bash. If GitHub cannot be reached from the app, use the manual installation instructions below.
 

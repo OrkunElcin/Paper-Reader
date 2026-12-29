@@ -8,7 +8,7 @@
 
 | Paper Reader | Size | Verify |
 |:--|--:|:--|
-| [Windows x64 · 3.0.7](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.7/PaperReader-3.0.7-Windows-x64-Setup.exe) | 77.5 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.7/PaperReader-3.0.7-Windows-x64-Setup.exe.sha256) |
+| [Windows x64 · 3.0.7](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.7/PaperReader-3.0.7-Windows-x64-Setup.exe) | 77.4 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.7/PaperReader-3.0.7-Windows-x64-Setup.exe.sha256) |
 | [Linux x64 · 3.0.7](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.7/PaperReader-3.0.7-Linux-x64.tar.gz) | 98.7 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.7/PaperReader-3.0.7-Linux-x64.tar.gz.sha256) |
 
 These packages are unsigned. Check the SHA-256 value against the matching file. GitHub’s automatic source archives contain the public website. The application source is private.

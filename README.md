@@ -7,19 +7,23 @@
 ## Download
 
 <p align="center">
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.13/PaperReader-3.0.13-Windows-x64-Setup.exe"><img src="media/reader-windows.svg" width="32%" alt="Windows x64 setup"></a>
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.13/PaperReader-3.0.13-Linux-x64.tar.gz"><img src="media/reader-archive.svg" width="32%" alt="Linux x64 installer"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.16/PaperReader-3.0.16-Windows-x64-Setup.exe"><img src="media/reader-windows.svg" width="32%" alt="Windows x64 setup"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.16/PaperReader-3.0.16-Linux-x64.tar.gz"><img src="media/reader-archive.svg" width="32%" alt="Linux x64 installer"></a>
 </p>
 
-**Paper Reader · 3.0.13 · Windows & Linux** · [Install and verify](GUIDE.md#downloads) · [Release notes](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v3.0.13)
+**Paper Reader · 3.0.16 · Windows & Linux** · [Install and verify](GUIDE.md#downloads) · [Release notes](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v3.0.16)
+
+**File → Info** shows the current page size, page count and available document properties. **Open file location** opens the folder containing a saved PDF.
+
+**Open by ID** opens accessible PDFs in a temporary tab. **Ctrl+S** saves the first copy to Downloads. Use **Ctrl+Shift+S** to choose another folder. [University sign-in on Windows and Linux](GUIDE.md#opening-a-paper-by-id)
 
 Drag a blue handle to extend a highlight, underline or strikethrough across a page break. Use **Ctrl+Z** to undo the whole gesture. Text selection now follows the columns of a research paper more closely.
 
-**Ctrl+S** saves to the open PDF. To keep the original, use **Save As** (**Ctrl+Shift+S**) before your first save or choose **Save to new PDF** when closing.
+For local files, **Ctrl+S** saves to the open PDF. To keep the original, use **Save As** (**Ctrl+Shift+S**) before your first save or choose **Save to new PDF** when closing.
 
 On Windows and Linux, documents opened from your file manager share one tabbed window. On Windows, scanned PDFs use less memory on opening. Choose **OCR → Recognize text** for faster recognition, or leave automatic recognition on to use less memory in the background.
 
-On Linux x64, use **Help → Update → Download and install** in versions 3.0.7, 3.0.10 and 3.0.11, then close and reopen Paper Reader. For a first installation, extract the Linux archive and run `bash install.sh` in the package folder.
+On Linux x64, use **Help → Update → Download and install** in versions 3.0.7, 3.0.10, 3.0.11 and 3.0.13, then close and reopen Paper Reader. For a first installation, extract the Linux archive and run `bash install.sh` in the package folder.
 
 The Windows installer adds **Paper Reader** to Installed apps. Close Paper Reader before updating. You can keep 2.2.6 installed. Local Qwen weights are a separate download.
 

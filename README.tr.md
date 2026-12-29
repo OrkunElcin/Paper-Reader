@@ -7,19 +7,23 @@
 ## Kurulum paketleri
 
 <p align="center">
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.13/PaperReader-3.0.13-Windows-x64-Setup.exe"><img src="media/reader-windows.svg" width="32%" alt="Windows x64 kurulumu"></a>
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.13/PaperReader-3.0.13-Linux-x64.tar.gz"><img src="media/reader-archive.svg" width="32%" alt="Linux x64 kurulumu"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.16/PaperReader-3.0.16-Windows-x64-Setup.exe"><img src="media/reader-windows.svg" width="32%" alt="Windows x64 kurulumu"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.16/PaperReader-3.0.16-Linux-x64.tar.gz"><img src="media/reader-archive.svg" width="32%" alt="Linux x64 kurulumu"></a>
 </p>
 
-**Paper Reader · 3.0.13 · Windows & Linux** · [Kurulum ve doğrulama](GUIDE.md#downloads) · [Sürüm notları](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v3.0.13)
+**Paper Reader · 3.0.16 · Windows & Linux** · [Kurulum ve doğrulama](GUIDE.md#downloads) · [Sürüm notları](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v3.0.16)
+
+**Dosya → Bilgi** bölümünde geçerli sayfanın boyutunu, sayfa sayısını ve belgedeki diğer bilgileri görebilirsiniz. **Dosya konumunu aç** ile kayıtlı PDF’nin klasörüne gidebilirsiniz.
+
+**Kimlikle aç**, erişebildiğiniz PDF’leri geçici bir sekmede açar. İlk **Ctrl+S** dosyayı İndirilenler’e kaydeder. Başka bir klasör seçmek için **Ctrl+Shift+S** kullanın. [Windows ve Linux’ta üniversite girişi](GUIDE.md#opening-a-paper-by-id)
 
 Vurguyu, alt çizgiyi veya üstü çizili metni başka bir sayfaya uzatmak için mavi tutamacı sürükleyin. **Ctrl+Z** ile tüm hareketi tek adımda geri alabilirsiniz. İki sütunlu makalelerde seçim artık metnin okuma sırasını daha iyi izler.
 
-**Ctrl+S** açık PDF’ye kaydeder. Orijinali korumak için ilk kayıttan önce **Farklı Kaydet** (**Ctrl+Shift+S**) seçeneğini veya kapatırken **Yeni PDF’ye kaydet** düğmesini kullanın.
+Yerel dosyalarda **Ctrl+S** açık PDF’ye kaydeder. Orijinali korumak için ilk kayıttan önce **Farklı Kaydet** (**Ctrl+Shift+S**) seçeneğini veya kapatırken **Yeni PDF’ye kaydet** düğmesini kullanın.
 
 Windows ve Linux’ta dosya yöneticisinden açtığınız belgeler aynı pencerede sekmelere eklenir. Windows’ta taranmış PDF’ler açılırken daha az bellek kullanılır. **OCR → Metni tanı** işlemi hızlandırır. Otomatik tanıma arka planda daha az bellek kullanır.
 
-Linux x64’te 3.0.7, 3.0.10 veya 3.0.11’den güncellemek için **Yardım → Güncelle → İndir ve kur** yolunu izleyin. Kurulum bitince Paper Reader’ı kapatıp yeniden açın. İlk kurulumda Linux arşivini çıkarın ve paket klasöründe `bash install.sh` çalıştırın.
+Linux x64’te 3.0.7, 3.0.10, 3.0.11 veya 3.0.13’ten güncellemek için **Yardım → Güncelle → İndir ve kur** yolunu izleyin. Kurulum bitince Paper Reader’ı kapatıp yeniden açın. İlk kurulumda Linux arşivini çıkarın ve paket klasöründe `bash install.sh` çalıştırın.
 
 Windows kurulumu, yüklü uygulamalara **Paper Reader** kaydını ekler. Güncellemeden önce açık Paper Reader pencerelerini kapat. 2.2.6 yüklü kalabilir. Yerel Qwen model dosyası ayrıca indirilir.
 

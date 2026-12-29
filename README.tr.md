@@ -1,24 +1,23 @@
 [English](README.md) · **Türkçe** 　/　 [İndir](#kurulum-paketleri) · [Özellikler](#özellikler) · [Ekran görüntüleri](GALLERY.tr.md) · [Performans](#performans) · [Kurulum](GUIDE.md)
 
-![Paper Reader — Windows ve Linux için PDF okuyucu](media/cover.svg)
+![Paper Reader — Masaüstü PDF okuyucu](media/cover.svg)
 
 **Paper Reader**, bir makaleyi okurken not alabileceğin, seçtiğin metni Türkçeye çevirebileceğin ve yanıtların kaynağına dönebileceğin bir **PDF okuyucu**. Okumak, not almak ve belgede arama yapmak için hesap açman gerekmez.
 
 ## Kurulum paketleri
 
 <p align="center">
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.6/PaperReader-2.2.6-Windows-Setup.exe"><img src="media/windows.svg" width="32%" alt="Windows kurulumunu indir"></a>
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Linux.deb"><img src="media/debian.svg" width="32%" alt="Linux DEB paketini indir"></a>
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Linux.tar.gz"><img src="media/archive.svg" width="32%" alt="Linux arşivini indir"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/rust-v0.6.7/PaperReader-Rust-0.6.7-Windows-x64-Setup.exe"><img src="media/rust-windows.svg" width="32%" alt="Windows x64 kurulumu"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/rust-v0.6.7/PaperReader-Rust-0.6.7-Linux-x64.tar.gz"><img src="media/rust-archive.svg" width="32%" alt="Linux x64 kurulumu"></a>
 </p>
 
-**Windows 2.2.6** · Windows 10 (1809+) ve 11 x64 · **Linux 2.2.1** · x86-64 · [Sistem gereksinimleri ve SHA-256](GUIDE.md#downloads) · [Sürüm notları](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v2.2.6)
+**Paper Reader Rust 0.6.7** · [Kurulum ve doğrulama](GUIDE.md#downloads) · [Sürüm notları](https://github.com/OrkunElcin/Paper-Reader/releases/tag/rust-v0.6.7)
 
-**Windows 2.2.6 ile yeni** · DjVu ve DJV dosyalarını çevrimdışı açabilirsin. Dahili Rust okuyucusu yalnızca bu dosyaları açtığında yüklenir. Metin ararken sıkıştırılmış sayfa görselleri belleğe kopyalanmaz. [Kitap biçimleri ve sınırlamalar](GUIDE.md#epub-and-djvu-on-windows)
+Windows kurulumu, yüklü uygulamalara **Paper Reader Rust** kaydını ekler. Güncellemeden önce açık Rust pencerelerini kapat. 2.2.6 yüklü kalabilir. Yerel Qwen model dosyası ayrıca indirilir.
 
-**Şekil, tablo ve denklemler** · Grafiğe, tabloya veya numaralı denkleme doğrudan git. Sağ tıklayarak yüksek çözünürlükte kopyala veya PNG olarak kaydet. [Görsel rehberi aç](GALLERY.tr.md)
+Paketlerde doğrulanmış yayıncı imzası yok. Kurulumdan önce SHA-256 değerini kontrol et. Aşağıdaki ekran görüntüleri önceki sürümlerden. Denetimler ve özellikler platforma göre değişebilir.
 
-Paketlerde doğrulanmış yayıncı imzası yok. Önceki GitHub hesabından yüklediysen güncellemeleri yeni adresten almak için bu paketi bir kez elle kur. Bu sürüm için macOS paketi yok. Mac sürümü için Apple Silicon (M1 veya sonrası) ve macOS 15 ya da üzeri gerekiyor. Intel işlemcili Mac’ler desteklenmiyor.
+Önceki sürümler · [Windows 2.2.6](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v2.2.6) · [Linux 2.2.1](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v2.2.1)
 
 [![Başlıklar, makaledeki grafik ve yerel Qwen’in kaynaklı yanıtı](media/v224/interval.png)](media/v224/interval.png)
 
@@ -70,22 +69,22 @@ Windows’ta başka bir uygulamadan metin seçip **Ctrl + sağ tık** kullan. [G
 
 ## Performans
 
-Pencere üç saniye küçültüldükten sonra düzenlenen sayfa Rust 0.6.6’da **53,04 ms**, 0.6.5’te **92,25 ms** içinde geri geldi. Ortanca bekleme süresi **%42,5 kısaldı**. Beşer denemede süreler sırasıyla 45,95–59,49 ms ve 83,35–107,73 ms aralığındaydı.
+**Windows 11** · Paper Reader Rust 0.6.7, SumatraPDF 3.6.1 ve ücretli bir PDF editörü aynı belgelerle denendi. On PDF testinde süre son sekmenin ilk sayfası göründüğünde durdu. Grafikte her satırın ölçeği ayrı.
 
-İki Rust sürümü aynı Windows bilgisayarda ölçüldü. 2.2.4 önizlemesinin değerleri önceki testten alındı. Değişiklik pencerenin geri gelmesine odaklanıyor. Açılış ve sekme geçişindeki küçük farklar denemeler arasında değişebilir.
+Rust bu dört testte en az özel fiziksel belleği kullandı. Tek PDF’te fark yalnızca 0,38 MiB oldu. SumatraPDF simge durumundaki pencereyi 4,36 ms daha erken açtı. Ücretli editör daha küçük bir pencerede açıldı. Sayfa görüntülemeyi ölçtük. Yapay zekâ çalıştırmadık. Küçük süre farkları ölçüm belirsizliği içinde kalabilir.
 
-![Sayfanın görünme süresi](media/rust-066/time.svg)
+![Sayfanın görünme süresi](media/rust-067/time.svg)
 
-![Uygulamaya özel fiziksel bellek](media/rust-066/memory.svg)
+![Uygulamaya özel fiziksel bellek](media/rust-067/memory.svg)
 
-[Ayrıntılı rapor](benchmarks/windows-rust-066.tr.md) · [Ölçümler](benchmarks/windows-rust-066.csv) · [Beşer deneme](benchmarks/windows-rust-066-runs.csv) · [Sekme geçişleri](benchmarks/windows-rust-066-switches.csv) · [Ham örnekler](benchmarks/windows-rust-066-samples.csv) · [Ücretli editör karşılaştırması](benchmarks/windows-rust-066.tr.md#ücretli-editörle-geçmiş-ölçümlere-dayalı-karşılaştırma)
+[Yöntem ve sonuçlar](benchmarks/windows-rust-067.tr.md) · [Ortancalar](benchmarks/windows-rust-067.csv) · [Denemeler](benchmarks/windows-rust-067-runs.csv) · [Örnekler](benchmarks/windows-rust-067-samples.csv) · [Düzenlemeler](benchmarks/windows-rust-067-edited.csv)
 
 ## İlk belgeni aç
 
-1. Kurulumun sonunda **Uygulamalı turu başlat** seçeneğini işaretle. Daha sonra **Yardım → Uygulamalı tur** yoluyla da açabilirsin.
+1. Örnek bir belgeyle denemek için **Yardım → Uygulamalı tur** seçeneğini aç.
 2. Bir PDF’yi pencereye sürükle. Bir paragraf seçip soru sor veya sohbet panelinden **Türkçe özetle** seçeneğini kullan. Özet için bir model gerekir.
 3. Tarayıcıda bir yazı seçip kısayola bas. **Sayfayı özetle** seçeneğinde uygulamanın alabildiği metni kontrol et. Eksik bölümleri ekledikten sonra onayla.
 
-**Gizlilik.** Çevrimiçi çeviriyi etkinleştirirsen çevrilecek metin Google’a gönderilebilir. Bulut modelleri sorunu ve ilgili bölümleri seçtiğin sağlayıcıya iletebilir. Hassas belgeler için çevrimdışı çeviriyi ve yerel modeli kullan. Önemli bilgileri kaynak sayfadan kontrol et.
+**Gizlilik.** Önce Google seçeneği açıkken çeviri komutu seçilen metni doğrudan Google’a gönderir. Bulut modelleri sorunu ve ilgili bölümleri seçtiğin sağlayıcıya iletebilir. Hassas belgeler için çevrimdışı çeviriyi ve yerel modeli kullan. Önemli bilgileri kaynak sayfadan kontrol et.
 
 [Kurulum, güncelleme ve kaldırma](GUIDE.md) · [Hata bildir](https://github.com/OrkunElcin/Paper-Reader/issues)

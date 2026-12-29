@@ -1,0 +1,76 @@
+Program,Task,Run,Time (ms),"With helpers (MiB, window median or whole switch pass)"
+Paid PDF editor,Open one PDF,1,9418.03,64.11
+Paid PDF editor,Open one PDF,2,5311.97,64.62
+Paid PDF editor,Open one PDF,3,5314.25,64.34
+Paid PDF editor,Open one PDF,4,5199.69,63.94
+Paid PDF editor,Open one PDF,5,5190.0,64.8
+Paid PDF editor,Open ten PDFs,1,7281.48,82.46
+Paid PDF editor,Open ten PDFs,2,7250.66,83.09
+Paid PDF editor,Open ten PDFs,3,6754.81,82.48
+Paid PDF editor,Open ten PDFs,4,6956.97,82.79
+Paid PDF editor,Open ten PDFs,5,6910.11,81.39
+Paid PDF editor,Switch tabs,1,202.76,502.89
+Paid PDF editor,Switch tabs,2,236.27,502.89
+Paid PDF editor,Switch tabs,3,230.04,502.89
+Paid PDF editor,Switch tabs,4,209.93,502.89
+Paid PDF editor,Switch tabs,5,211.59,502.89
+Paid PDF editor,Switch tabs,6,211.48,502.89
+Paid PDF editor,Switch tabs,7,201.21,502.89
+Paid PDF editor,Switch tabs,8,198.03,502.89
+Paid PDF editor,Switch tabs,9,185.2,502.89
+Paid PDF editor,Switch tabs,10,220.92,502.89
+Paid PDF editor,Restore window,1,210.28,480.42
+Paid PDF editor,Restore window,2,211.77,479.49
+Paid PDF editor,Restore window,3,210.97,445.79
+Paid PDF editor,Restore window,4,211.8,445.81
+Paid PDF editor,Restore window,5,194.53,448.96
+SumatraPDF 3.6.1,Open one PDF,1,326.2,11.38
+SumatraPDF 3.6.1,Open one PDF,2,387.77,11.4
+SumatraPDF 3.6.1,Open one PDF,3,394.0,11.38
+SumatraPDF 3.6.1,Open one PDF,4,367.08,11.39
+SumatraPDF 3.6.1,Open one PDF,5,356.49,11.39
+SumatraPDF 3.6.1,Open ten PDFs,1,2415.94,95.52
+SumatraPDF 3.6.1,Open ten PDFs,2,2457.94,96.51
+SumatraPDF 3.6.1,Open ten PDFs,3,2198.69,95.46
+SumatraPDF 3.6.1,Open ten PDFs,4,2126.02,96.56
+SumatraPDF 3.6.1,Open ten PDFs,5,2467.29,95.37
+SumatraPDF 3.6.1,Switch tabs,1,75.44,96.99
+SumatraPDF 3.6.1,Switch tabs,2,54.37,96.99
+SumatraPDF 3.6.1,Switch tabs,3,60.24,96.99
+SumatraPDF 3.6.1,Switch tabs,4,59.28,96.99
+SumatraPDF 3.6.1,Switch tabs,5,45.69,96.99
+SumatraPDF 3.6.1,Switch tabs,6,52.27,96.99
+SumatraPDF 3.6.1,Switch tabs,7,57.01,96.99
+SumatraPDF 3.6.1,Switch tabs,8,80.16,96.99
+SumatraPDF 3.6.1,Switch tabs,9,42.29,96.99
+SumatraPDF 3.6.1,Switch tabs,10,43.48,96.99
+SumatraPDF 3.6.1,Restore window,1,46.54,96.43
+SumatraPDF 3.6.1,Restore window,2,49.67,96.43
+SumatraPDF 3.6.1,Restore window,3,52.12,96.44
+SumatraPDF 3.6.1,Restore window,4,47.66,96.44
+SumatraPDF 3.6.1,Restore window,5,51.68,96.4
+Paper Reader Rust 0.6.7,Open one PDF,1,378.55,11.01
+Paper Reader Rust 0.6.7,Open one PDF,2,142.61,11.32
+Paper Reader Rust 0.6.7,Open one PDF,3,143.54,10.91
+Paper Reader Rust 0.6.7,Open one PDF,4,137.98,10.78
+Paper Reader Rust 0.6.7,Open one PDF,5,119.37,11.3
+Paper Reader Rust 0.6.7,Open ten PDFs,1,121.61,13.78
+Paper Reader Rust 0.6.7,Open ten PDFs,2,137.32,14.14
+Paper Reader Rust 0.6.7,Open ten PDFs,3,141.27,14.42
+Paper Reader Rust 0.6.7,Open ten PDFs,4,137.32,13.91
+Paper Reader Rust 0.6.7,Open ten PDFs,5,133.02,13.8
+Paper Reader Rust 0.6.7,Switch tabs,1,25.88,20.22
+Paper Reader Rust 0.6.7,Switch tabs,2,29.42,20.22
+Paper Reader Rust 0.6.7,Switch tabs,3,32.92,20.22
+Paper Reader Rust 0.6.7,Switch tabs,4,44.64,20.22
+Paper Reader Rust 0.6.7,Switch tabs,5,35.93,20.22
+Paper Reader Rust 0.6.7,Switch tabs,6,27.08,20.22
+Paper Reader Rust 0.6.7,Switch tabs,7,39.25,20.22
+Paper Reader Rust 0.6.7,Switch tabs,8,24.77,20.22
+Paper Reader Rust 0.6.7,Switch tabs,9,49.1,20.22
+Paper Reader Rust 0.6.7,Switch tabs,10,36.71,20.22
+Paper Reader Rust 0.6.7,Restore window,1,48.08,16.53
+Paper Reader Rust 0.6.7,Restore window,2,47.38,16.53
+Paper Reader Rust 0.6.7,Restore window,3,55.47,16.53
+Paper Reader Rust 0.6.7,Restore window,4,56.23,16.53
+Paper Reader Rust 0.6.7,Restore window,5,54.03,16.52

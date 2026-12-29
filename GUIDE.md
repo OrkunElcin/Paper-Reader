@@ -1,27 +1,43 @@
-[← Paper Reader](README.md) · [Türkçe](README.tr.md) · [Benchmark](benchmarks/README.md)
+[← Paper Reader](README.md) · [Türkçe](README.tr.md) · [Benchmark](benchmarks/windows-rust-067.md)
 
 # Download and setup guide
 
-[Installation](#installation) · [Guided tour](#guided-tour) · [First paper](#first-paper) · [Technical glossary](#technical-glossary) · [Uninstall](#uninstall-paper-reader)
+[Installation](#installation) · [First paper](#first-paper) · [Technical glossary](#technical-glossary) · [Uninstall](#uninstall-paper-reader)
 
 ## Downloads
 
-| Download | Supported desktop | Size | Verify |
-| :--- | :--- | ---: | :--- |
-| [**Windows 2.2.6 setup**](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.6/PaperReader-2.2.6-Windows-Setup.exe) | Windows 10 (1809+) or 11 · x64 | 272 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.6/PaperReader-2.2.6-Windows-Setup.exe.sha256) |
-| [**Linux 2.2.1 package**](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Linux.deb) | Ubuntu 22.04 or newer and similar · x86-64 | 296 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Linux.deb.sha256) |
-| [**Linux 2.2.1 archive**](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Linux.tar.gz) | Linux x86-64 · glibc 2.35+, libgomp1, OpenSSL 3 | 318 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Linux.tar.gz.sha256) |
+| Rust 0.6.7 | Size | Verify |
+|:--|--:|:--|
+| [Windows x64](https://github.com/OrkunElcin/Paper-Reader/releases/download/rust-v0.6.7/PaperReader-Rust-0.6.7-Windows-x64-Setup.exe) | 78.1 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/rust-v0.6.7/PaperReader-Rust-0.6.7-Windows-x64-Setup.exe.sha256) |
+| [Linux x64](https://github.com/OrkunElcin/Paper-Reader/releases/download/rust-v0.6.7/PaperReader-Rust-0.6.7-Linux-x64.tar.gz) | 99.7 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/rust-v0.6.7/PaperReader-Rust-0.6.7-Linux-x64.tar.gz.sha256) |
 
-
-No verified publisher signature is provided. Your operating system may warn before opening a package. Check that you trust the download source and compare its SHA-256 checksum before installation.
-
-Use the application downloads above. GitHub's automatically generated source archives on the download page contain the public page files from the release tag. Paper Reader’s application source stays private.
-
-**Moving from the previous download page?** Install this package once, even if Windows already shows 2.1.4. Earlier installers check the previous GitHub account for updates. This build checks OrkunElcin/Paper-Reader when you choose **Help → Update**.
-
-**Eski indirme sayfasından geçiş** · Windows’ta 2.1.4 yüklü olsa bile bu sayfadaki paketi bir kez kurun. Yeni kurulum **Yardım → Güncelleme** seçeneğinde bu depoyu kontrol eder.
+These packages are unsigned. Check the SHA-256 value against the matching file. GitHub’s automatic source archives contain the public website. The application source is private.
 
 ## Installation
+
+### Windows x64
+
+Close any running Rust copy, save your edits and run the setup file. You can keep 2.2.6 installed. Select **Paper Reader Rust** in Windows Settings → Apps → Installed apps to remove the Rust reader. To update, run the newer installer in the same folder.
+
+**Türkçe** · Düzenlemelerini kaydet, açık Rust pencerelerini kapat ve kurulum dosyasını çalıştır. Güncellemek için aynı klasörü seç. Windows Ayarlar → Uygulamalar → Yüklü uygulamalar bölümünden **Paper Reader Rust** adıyla kaldırabilirsin.
+
+The Windows PDF reader is written in Rust. Some dialogs and local AI use native C++ components. Qwen weights and OPUS-MT translation data are separate. See the installed Guide.txt for shortcuts, model setup and language options.
+
+### Unix desktop packages
+
+Extract the archive for your processor, open a terminal inside its folder and run `bash install.sh`. To download local Qwen weights as well, run `bash install.sh --model`. The model download may be several gigabytes. The installer runs under your account.
+
+**Türkçe** · İşlemcine uygun arşivi aç. Çıkan klasörde terminalden `bash install.sh` çalıştır. Yerel Qwen modelini de indirmek için `bash install.sh --model` kullan. Model indirmesi birkaç GB olabilir.
+
+Linux x64 was built on Ubuntu 24.04. X11 desktops need libxkbcommon-x11-0. The launcher is `~/.local/bin/paper-reader`. The keyboard shortcut helper is `~/.local/bin/paper-reader-selection`.
+
+## Previous releases
+
+[Windows 2.2.6](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v2.2.6) · [Linux 2.2.1](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v2.2.1)
+
+The remaining notes describe the previous desktop releases. Their setup screens and bundled models differ from those above.
+
+## Installation for previous versions
 
 Windows can use CUDA on supported NVIDIA systems or Vulkan on compatible GPUs, including AMD and Intel Arc. Setup can download the matching CUDA components. CPU fallback is available. Install a Qwen model separately through setup or settings. To share the model, run both apps under the same Windows account and select the same GGUF file. Compatible requests with up to 8,192 tokens of context run one at a time. Loading the model after an idle period can add time. On Linux 2.2.1, the local Qwen3.5 4B engine runs on the CPU.
 

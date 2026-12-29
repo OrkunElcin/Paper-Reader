@@ -1,3 +1,24 @@
+[← Paper Reader](../README.md) · [Türkçe](README.tr.md)
+
+# PDF performance on Windows
+
+## Paper Reader Rust 0.6.7
+
+**Windows 11** · Paper Reader Rust 0.6.7, SumatraPDF 3.6.1 and a paid PDF editor opened the same documents. The ten-PDF test stops at the first page of the last tab. Each chart row has its own scale.
+
+Rust used the least private memory in these four tests. The gap on one PDF was just 0.38 MiB. SumatraPDF restored the minimized window 4.36 ms sooner. The paid editor opened in a smaller window. These measurements cover page display and exclude AI inference. Small timing differences can fall within measurement noise.
+
+![Time to visible page](../media/rust-067/time.svg)
+
+![Private working set](../media/rust-067/memory.svg)
+
+[Method and results](windows-rust-067.md) · [Medians](windows-rust-067.csv) · [Runs](windows-rust-067-runs.csv) · [Samples](windows-rust-067-samples.csv) · [Edits](windows-rust-067-edited.csv)
+
+[Previous Rust benchmark](windows-rust-066.md)
+
+<details>
+<summary>Archive · Paper Reader 2.1.4</summary>
+
 [← Paper Reader](../README.md) · [Türkçe](README.tr.md) · [Six launches](installed-trials.csv) · [Memory and CPU samples](installed-timeline.csv)
 
 # Opening an 11-page PDF on Windows
@@ -41,3 +62,5 @@ Each value below is the median of three launches. A window can appear before the
 In the CSV files, E identifies the editor and P identifies Paper Reader. Negative times mark the baseline just before selection. An empty page capture field means we could not confirm the time visually.
 
 The [separate test with 4- and 80-page PDFs](synthetic.md) starts both readers as new processes and excludes update services. It uses a different comparison product. The two tests measure different scenarios.
+
+</details>

@@ -1,0 +1,13 @@
+Task,Reader,Time (ms),Main private working set (MiB),With helpers (MiB),Timed actions
+Open one PDF,Paid PDF editor,5311.97,64.34,64.34,5
+Open one PDF,SumatraPDF 3.6.1,367.08,11.39,11.39,5
+Open one PDF,Paper Reader Rust 0.6.7,142.61,11.01,11.01,5
+Open ten PDFs,Paid PDF editor,6956.97,82.46,82.48,5
+Open ten PDFs,SumatraPDF 3.6.1,2415.94,95.52,95.52,5
+Open ten PDFs,Paper Reader Rust 0.6.7,137.32,13.91,13.91,5
+Switch tabs,Paid PDF editor,210.7,338.2,502.89,10
+Switch tabs,SumatraPDF 3.6.1,55.69,96.99,96.99,10
+Switch tabs,Paper Reader Rust 0.6.7,34.42,20.22,20.22,10
+Restore window,Paid PDF editor,210.97,301.59,448.96,5
+Restore window,SumatraPDF 3.6.1,49.67,96.43,96.43,5
+Restore window,Paper Reader Rust 0.6.7,54.03,16.53,16.53,5

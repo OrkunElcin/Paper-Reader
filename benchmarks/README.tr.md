@@ -1,3 +1,24 @@
+[← Paper Reader](../README.tr.md) · [English](README.md)
+
+# Windows’ta PDF performansı
+
+## Paper Reader Rust 0.6.7
+
+**Windows 11** · Paper Reader Rust 0.6.7, SumatraPDF 3.6.1 ve ücretli bir PDF editörü aynı belgelerle denendi. On PDF testinde süre son sekmenin ilk sayfası göründüğünde durdu. Grafikte her satırın ölçeği ayrı.
+
+Rust bu dört testte en az özel fiziksel belleği kullandı. Tek PDF’te fark yalnızca 0,38 MiB oldu. SumatraPDF simge durumundaki pencereyi 4,36 ms daha erken açtı. Ücretli editör daha küçük bir pencerede açıldı. Sayfa görüntülemeyi ölçtük. Yapay zekâ çalıştırmadık. Küçük süre farkları ölçüm belirsizliği içinde kalabilir.
+
+![Sayfanın görünme süresi](../media/rust-067/time.svg)
+
+![Uygulamaya özel fiziksel bellek](../media/rust-067/memory.svg)
+
+[Yöntem ve sonuçlar](windows-rust-067.tr.md) · [Ortancalar](windows-rust-067.csv) · [Denemeler](windows-rust-067-runs.csv) · [Örnekler](windows-rust-067-samples.csv) · [Düzenlemeler](windows-rust-067-edited.csv)
+
+[Önceki Rust ölçümleri](windows-rust-066.tr.md)
+
+<details>
+<summary>Arşiv · Paper Reader 2.1.4</summary>
+
 [← Paper Reader](../README.tr.md) · [English](README.md) · [Altı açılış](installed-trials.csv) · [Bellek ve işlemci ölçümleri](installed-timeline.csv)
 
 # Windows’ta 11 sayfalık bir PDF açmak
@@ -41,3 +62,5 @@ Tablodaki her değer üç açılışın ortancasıdır. İlk pencere, PDF okunab
 CSV dosyalarında E editörü, P ise Paper Reader’ı gösterir. Eksi zaman değerleri seçimden hemen önceki ölçümdür. Sayfa görüntüsü süresinin boş olması, sürenin görsel olarak doğrulanamadığını belirtir.
 
 [4 ve 80 sayfalık örneklerle yapılan ayrı testte](synthetic.tr.md) her iki okuyucu da yeni bir işlem başlattı. O testte farklı bir PDF okuyucu kullandık ve güncelleme hizmetlerini ölçüm dışında tuttuk. İki test farklı kullanım koşullarını gösteriyor.
+
+</details>

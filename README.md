@@ -1,24 +1,23 @@
 **English** · [Türkçe](README.tr.md) 　/　 [Download](#download) · [Features](#features) · [Screenshots](GALLERY.md) · [Benchmark](#benchmark) · [Setup guide](GUIDE.md)
 
-![Paper Reader — A PDF reader for Windows and Linux](media/cover.svg)
+![Paper Reader — Desktop PDF reader](media/cover.svg)
 
-**Paper Reader** is a desktop **PDF reader** for Windows and Linux. Annotate a paper, translate a passage into Turkish and follow an answer back to the page it came from. Reading, searching and taking notes work without an account.
+**Paper Reader** is a desktop **PDF reader**. Annotate a paper, translate a passage into Turkish and follow an answer back to the page it came from. Reading, searching and taking notes work without an account.
 
 ## Download
 
 <p align="center">
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.6/PaperReader-2.2.6-Windows-Setup.exe"><img src="media/windows.svg" width="32%" alt="Download Windows setup"></a>
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Linux.deb"><img src="media/debian.svg" width="32%" alt="Download Linux DEB"></a>
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v2.2.1/PaperReader-2.2.1-Linux.tar.gz"><img src="media/archive.svg" width="32%" alt="Download Linux archive"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/rust-v0.6.7/PaperReader-Rust-0.6.7-Windows-x64-Setup.exe"><img src="media/rust-windows.svg" width="32%" alt="Windows x64 setup"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/rust-v0.6.7/PaperReader-Rust-0.6.7-Linux-x64.tar.gz"><img src="media/rust-archive.svg" width="32%" alt="Linux x64 installer"></a>
 </p>
 
-**Windows 2.2.6** · Windows 10 (1809+) and 11 x64 · **Linux 2.2.1** · x86-64 · [Requirements and SHA-256](GUIDE.md#downloads) · [Release notes](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v2.2.6)
+**Paper Reader Rust 0.6.7** · [Install and verify](GUIDE.md#downloads) · [Release notes](https://github.com/OrkunElcin/Paper-Reader/releases/tag/rust-v0.6.7)
 
-**New in Windows 2.2.6** · Open DjVu and DJV files offline with the built-in Rust reader. It loads when you open a DjVu book. Text search now skips the compressed images. [Book formats and limitations](GUIDE.md#epub-and-djvu-on-windows)
+The Windows installer adds **Paper Reader Rust** to Installed apps. Close the Rust app before updating. You can keep 2.2.6 installed. Local Qwen weights are a separate download.
 
-**Figures, tables and equations** · Jump straight to a chart, table or numbered equation. Right-click to copy it at high resolution or save a PNG. [Explore the screenshots](GALLERY.md)
+These packages are unsigned. Check the SHA-256 value before installation. The screenshots below show earlier versions. Controls and available features vary by platform.
 
-The packages have no verified publisher signature. If you installed from the previous GitHub account, install this build once to switch update checks to this repository. No macOS package is available for this release. The planned Mac build requires macOS 15 or later with Apple Silicon (M1 or newer). Intel Macs are unsupported.
+Earlier releases · [Windows 2.2.6](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v2.2.6) · [Linux 2.2.1](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v2.2.1)
 
 [![Paper Reader showing the document outline, a chart and an answer from local Qwen](media/v224/interval.png)](media/v224/interval.png)
 
@@ -70,22 +69,22 @@ On Windows, use **Ctrl + right-click** to work with text from another app. The [
 
 ## Benchmark
 
-After three seconds minimized, the edited page returned in **53.04 ms** in Rust 0.6.6 and **92.25 ms** in 0.6.5. That is **42.5% less waiting** across the two medians. The five individual times ranged from 45.95 to 59.49 ms and from 83.35 to 107.73 ms respectively.
+**Windows 11** · Paper Reader Rust 0.6.7, SumatraPDF 3.6.1 and a paid PDF editor opened the same documents. The ten-PDF test stops at the first page of the last tab. Each chart row has its own scale.
 
-Both Rust versions ran on the same Windows PC. The older 2.2.4 preview figures are historical. The main change targets window restore. Small launch or tab differences may vary from run to run.
+Rust used the least private memory in these four tests. The gap on one PDF was just 0.38 MiB. SumatraPDF restored the minimized window 4.36 ms sooner. The paid editor opened in a smaller window. These measurements cover page display and exclude AI inference. Small timing differences can fall within measurement noise.
 
-![Time to page display](media/rust-066/time.svg)
+![Time to visible page](media/rust-067/time.svg)
 
-![Private working set](media/rust-066/memory.svg)
+![Private working set](media/rust-067/memory.svg)
 
-[Full report](benchmarks/windows-rust-066.md) · [Measurements](benchmarks/windows-rust-066.csv) · [Five runs](benchmarks/windows-rust-066-runs.csv) · [Tab switches](benchmarks/windows-rust-066-switches.csv) · [Raw samples](benchmarks/windows-rust-066-samples.csv) · [Paid editor comparison](benchmarks/windows-rust-066.md#historical-paid-editor-comparison)
+[Method and results](benchmarks/windows-rust-067.md) · [Medians](benchmarks/windows-rust-067.csv) · [Runs](benchmarks/windows-rust-067-runs.csv) · [Samples](benchmarks/windows-rust-067-samples.csv) · [Edits](benchmarks/windows-rust-067-edited.csv)
 
 ## Try it with a paper
 
-1. Select **Start the guided tour** at the end of setup, or open **Help → Guided tour** later.
+1. Open **Help → Guided tour** to try a sample paper.
 2. Drop a PDF into the reader. Select a paragraph to ask about it, or choose **Summarize** in the chat panel. Summaries require a model.
 3. Select a passage in your browser and press the shortcut. Choose **Summarize page** to review the text the browser made available. Add any missing sections before you confirm.
 
-**Privacy.** Online translation can send text to Google. Cloud models may receive your question and relevant excerpts. For confidential material, choose offline translation and a local model. Verify important claims against the linked source pages.
+**Privacy.** With Google first enabled, translating a selection sends that text directly to Google. Cloud models may receive your question and relevant excerpts. For confidential material, choose offline translation and a local model. Verify important claims against the linked source pages.
 
 [Installation, updates and removal](GUIDE.md) · [Report an issue](https://github.com/OrkunElcin/Paper-Reader/issues)

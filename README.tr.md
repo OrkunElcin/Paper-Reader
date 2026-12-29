@@ -70,15 +70,15 @@ Windows’ta başka bir uygulamadan metin seçip **Ctrl + sağ tık** kullan. [G
 
 ## Performans
 
-Windows üzerinde **Paper Reader Rust 0.6.5** ile 11 sayfalık tek PDF **0,120 sn** içinde göründü. On PDF ile başlatıldığında son sekme **0,137 sn** içinde görüntülendi. Sekme geçişlerinin ortancası **35,0 ms**, her sekmede kaydedilmemiş bir görsel varken **46,5 ms** oldu. Küçültülen pencereyi geri getirme süresi eski ölçümde 65,5 ms, Rust’ta **91,2 ms** idi.
+Pencere üç saniye küçültüldükten sonra düzenlenen sayfa Rust 0.6.6’da **53,04 ms**, 0.6.5’te **92,25 ms** içinde geri geldi. Ortanca bekleme süresi **%42,5 kısaldı**. Beşer denemede süreler sırasıyla 45,95–59,49 ms ve 83,35–107,73 ms aralığındaydı.
 
-Yalnızca Rust yeniden ölçüldü. 2.2.4 önizlemesi ve ücretli düzenleyicinin sonuçları geçmiş oturumlara ait. Önbellek, odak ve tuş gönderme yöntemi sonuçları etkileyebilir.
+İki Rust sürümü aynı Windows bilgisayarda ölçüldü. 2.2.4 önizlemesinin değerleri önceki testten alındı. Değişiklik pencerenin geri gelmesine odaklanıyor. Açılış ve sekme geçişindeki küçük farklar denemeler arasında değişebilir.
 
-![Sayfa gösterim süresi](media/rust-065/time.svg)
+![Sayfanın görünme süresi](media/rust-066/time.svg)
 
-![Özel bellek](media/rust-065/memory.svg)
+![Uygulamaya özel fiziksel bellek](media/rust-066/memory.svg)
 
-[Yöntem ve veriler](benchmarks/windows-rust-065.tr.md) · [Ölçümler](benchmarks/windows-rust-065.csv) · [Sekme süreleri](benchmarks/windows-rust-065-switches.csv) · [Ham örnekler](benchmarks/windows-rust-065-samples.csv) · [Önceki test](benchmarks/windows-224.md)
+[Ayrıntılı rapor](benchmarks/windows-rust-066.tr.md) · [Ölçümler](benchmarks/windows-rust-066.csv) · [Beşer deneme](benchmarks/windows-rust-066-runs.csv) · [Sekme geçişleri](benchmarks/windows-rust-066-switches.csv) · [Ham örnekler](benchmarks/windows-rust-066-samples.csv) · [Ücretli editör karşılaştırması](benchmarks/windows-rust-065.tr.md)
 
 ## İlk belgeni aç
 

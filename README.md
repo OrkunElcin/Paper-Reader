@@ -70,15 +70,15 @@ On Windows, use **Ctrl + right-click** to work with text from another app. The [
 
 ## Benchmark
 
-On Windows, **Paper Reader Rust 0.6.5** displayed one 11-page PDF in **0.120 s**. When launched with ten PDFs, it showed the last tab in **0.137 s**. Median tab switches took **35.0 ms** before edits and **46.5 ms** with an unsaved image on every tab. Restoring the minimized window took **91.2 ms**, up from 65.5 ms in the earlier test.
+After three seconds minimized, the edited page returned in **53.04 ms** in Rust 0.6.6 and **92.25 ms** in 0.6.5. That is **42.5% less waiting** across the two medians. The five individual times ranged from 45.95 to 59.49 ms and from 83.35 to 107.73 ms respectively.
 
-Only Rust was measured again. The 2.2.4 preview and paid editor results are historical. Caching, focus and input delivery can affect the comparison.
+Both Rust versions ran on the same Windows PC. The older 2.2.4 preview figures are historical. The main change targets window restore. Small launch or tab differences may vary from run to run.
 
-![Time to page display](media/rust-065/time.svg)
+![Time to page display](media/rust-066/time.svg)
 
-![Private working set](media/rust-065/memory.svg)
+![Private working set](media/rust-066/memory.svg)
 
-[Method and data](benchmarks/windows-rust-065.md) · [Measurements](benchmarks/windows-rust-065.csv) · [Individual switches](benchmarks/windows-rust-065-switches.csv) · [Samples and events](benchmarks/windows-rust-065-samples.csv) · [Previous benchmark](benchmarks/windows-224.md)
+[Full report](benchmarks/windows-rust-066.md) · [Measurements](benchmarks/windows-rust-066.csv) · [Five runs](benchmarks/windows-rust-066-runs.csv) · [Tab switches](benchmarks/windows-rust-066-switches.csv) · [Raw samples](benchmarks/windows-rust-066-samples.csv) · [Paid editor comparison](benchmarks/windows-rust-065.md)
 
 ## Try it with a paper
 

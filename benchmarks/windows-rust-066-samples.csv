@@ -1,0 +1,1353 @@
+Rust build,Session,Run,Since launch (ms),Event,"Page marker (0 pending, -1 minimized, -2 inactive)",Private MiB with helpers
+0.6.5,Navigation,1,3.52,launch,,
+0.6.5,Navigation,1,14.53,mb,,1.15
+0.6.5,Navigation,1,107.73,page,10,
+0.6.5,Navigation,1,279.48,mb,,21.57
+0.6.5,Navigation,1,548.99,mb,,13.8
+0.6.5,Navigation,1,822.89,mb,,13.8
+0.6.5,Navigation,1,1093.87,mb,,13.8
+0.6.5,Navigation,1,1370.68,mb,,13.8
+0.6.5,Navigation,1,1654.51,mb,,13.8
+0.6.5,Navigation,1,1922.92,mb,,13.8
+0.6.5,Navigation,1,2202.59,mb,,13.8
+0.6.5,Navigation,1,2470.87,mb,,13.8
+0.6.5,Navigation,1,2735.27,mb,,13.8
+0.6.5,Navigation,1,3002.67,mb,,13.8
+0.6.5,Navigation,1,3283.88,mb,,13.8
+0.6.5,Navigation,1,3558.36,mb,,13.8
+0.6.5,Navigation,1,3831.2,mb,,13.8
+0.6.5,Navigation,1,4113.37,mb,,13.8
+0.6.5,Navigation,1,4387.36,mb,,13.8
+0.6.5,Navigation,1,4665.69,mb,,13.8
+0.6.5,Navigation,1,4936.78,mb,,13.8
+0.6.5,Navigation,1,5210.14,mb,,13.8
+0.6.5,Navigation,1,5485.87,mb,,13.8
+0.6.5,Navigation,1,5753.78,mb,,13.8
+0.6.5,Navigation,1,5814.97,page,1,
+0.6.5,Navigation,1,6032.37,mb,,13.16
+0.6.5,Navigation,1,6300.62,mb,,13.16
+0.6.5,Navigation,1,6566.41,mb,,13.16
+0.6.5,Navigation,1,6836.08,mb,,10.34
+0.6.5,Navigation,1,6873.68,page,2,
+0.6.5,Navigation,1,7111.21,mb,,15.13
+0.6.5,Navigation,1,7397.19,mb,,15.13
+0.6.5,Navigation,1,7679.16,mb,,15.13
+0.6.5,Navigation,1,7947.08,page,3,
+0.6.5,Navigation,1,7969.16,mb,,17.7
+0.6.5,Navigation,1,8229.5,mb,,13.93
+0.6.5,Navigation,1,8498.58,mb,,13.93
+0.6.5,Navigation,1,8771.58,mb,,13.93
+0.6.5,Navigation,1,9024.16,page,4,
+0.6.5,Navigation,1,9043.78,mb,,18.23
+0.6.5,Navigation,1,9308.91,mb,,16.47
+0.6.5,Navigation,1,9575.27,mb,,16.47
+0.6.5,Navigation,1,9834.39,mb,,16.47
+0.6.5,Navigation,1,10066.66,page,5,
+0.6.5,Navigation,1,10103.95,mb,,15.65
+0.6.5,Navigation,1,10388.11,mb,,16.14
+0.6.5,Navigation,1,10664.98,mb,,16.14
+0.6.5,Navigation,1,10928.86,mb,,16.14
+0.6.5,Navigation,1,11134.76,page,6,
+0.6.5,Navigation,1,11191.63,mb,,16.23
+0.6.5,Navigation,1,11462.43,mb,,16.3
+0.6.5,Navigation,1,11736.75,mb,,16.3
+0.6.5,Navigation,1,12000.42,mb,,16.3
+0.6.5,Navigation,1,12186.84,page,7,
+0.6.5,Navigation,1,12263.6,mb,,15.26
+0.6.5,Navigation,1,12529.17,mb,,16.04
+0.6.5,Navigation,1,12803.57,mb,,16.04
+0.6.5,Navigation,1,13069.79,mb,,16.04
+0.6.5,Navigation,1,13243.32,page,8,
+0.6.5,Navigation,1,13337.89,mb,,17.78
+0.6.5,Navigation,1,13597.38,mb,,17.7
+0.6.5,Navigation,1,13858.06,mb,,17.7
+0.6.5,Navigation,1,14133.82,mb,,17.7
+0.6.5,Navigation,1,14298.69,page,9,
+0.6.5,Navigation,1,14409.62,mb,,17.42
+0.6.5,Navigation,1,14667.35,mb,,15.29
+0.6.5,Navigation,1,14926.6,mb,,15.29
+0.6.5,Navigation,1,15207.48,mb,,15.29
+0.6.5,Navigation,1,15348.43,page,10,
+0.6.5,Navigation,1,15471.79,mb,,14.49
+0.6.5,Navigation,1,15746.85,mb,,17.21
+0.6.5,Navigation,1,16016.12,mb,,17.21
+0.6.5,Navigation,1,16282.45,mb,,17.21
+0.6.5,Navigation,1,16413.46,page,1,
+0.6.5,Navigation,1,16552.35,mb,,22.66
+0.6.5,Navigation,1,16819.6,mb,,22.66
+0.6.5,Navigation,1,17087.98,mb,,22.66
+0.6.5,Navigation,1,17358.64,mb,,22.66
+0.6.5,Navigation,1,17452.97,page,2,
+0.6.5,Navigation,1,17630.6,mb,,15.97
+0.6.5,Navigation,1,17905.71,mb,,15.97
+0.6.5,Navigation,1,18167.15,mb,,15.97
+0.6.5,Navigation,1,18431.1,mb,,15.97
+0.6.5,Navigation,1,18521.55,page,3,
+0.6.5,Navigation,1,18698.77,mb,,16.01
+0.6.5,Navigation,1,18971.74,mb,,16.01
+0.6.5,Navigation,1,19249.85,mb,,16.01
+0.6.5,Navigation,1,19523.12,mb,,16.01
+0.6.5,Navigation,1,19595.47,page,4,
+0.6.5,Navigation,1,19794.41,mb,,16.09
+0.6.5,Navigation,1,20063.84,mb,,16.09
+0.6.5,Navigation,1,20324.12,mb,,16.09
+0.6.5,Navigation,1,20587.21,mb,,16.09
+0.6.5,Navigation,1,20658.64,page,5,
+0.6.5,Navigation,1,20858.13,mb,,16.83
+0.6.5,Navigation,1,21126.75,mb,,16.83
+0.6.5,Navigation,1,21391.82,mb,,16.83
+0.6.5,Navigation,1,21658.37,mb,,16.83
+0.6.5,Navigation,1,21710.0,page,6,
+0.6.5,Navigation,1,21929.63,mb,,19.58
+0.6.5,Navigation,1,22204.86,mb,,19.58
+0.6.5,Navigation,1,22473.05,mb,,19.58
+0.6.5,Navigation,1,22742.68,mb,,19.22
+0.6.5,Navigation,1,22778.68,page,7,
+0.6.5,Navigation,1,23020.87,mb,,16.52
+0.6.5,Navigation,1,23280.4,mb,,16.52
+0.6.5,Navigation,1,23549.7,mb,,16.52
+0.6.5,Navigation,1,23817.61,mb,,16.88
+0.6.5,Navigation,1,23829.85,page,8,
+0.6.5,Navigation,1,24086.71,mb,,16.75
+0.6.5,Navigation,1,24354.42,mb,,16.75
+0.6.5,Navigation,1,24625.47,mb,,16.75
+0.6.5,Navigation,1,24895.51,mb,,16.39
+0.6.5,Navigation,1,24906.59,page,9,
+0.6.5,Navigation,1,25162.41,mb,,18.5
+0.6.5,Navigation,1,25427.49,mb,,18.5
+0.6.5,Navigation,1,25688.02,mb,,18.5
+0.6.5,Navigation,1,25960.07,mb,,18.24
+0.6.5,Navigation,1,25971.74,page,10,
+0.6.5,Navigation,1,26236.54,mb,,20.24
+0.6.5,Navigation,1,26515.19,mb,,20.24
+0.6.5,Navigation,1,26779.77,mb,,20.24
+0.6.5,Navigation,1,27054.68,mb,,20.24
+0.6.5,Navigation,1,27172.44,page,1,
+0.6.5,Navigation,1,27334.66,mb,,25.12
+0.6.5,Navigation,1,27602.73,mb,,25.12
+0.6.5,Navigation,1,27878.7,mb,,25.12
+0.6.5,Navigation,1,28155.64,mb,,25.12
+0.6.5,Navigation,1,28424.42,mb,,26.18
+0.6.5,Navigation,1,28691.68,mb,,26.18
+0.6.5,Navigation,1,28959.72,mb,,26.18
+0.6.5,Navigation,1,29217.5,page,2,
+0.6.5,Navigation,1,29234.57,mb,,26.18
+0.6.5,Navigation,1,29503.92,mb,,17.53
+0.6.5,Navigation,1,29766.55,mb,,17.53
+0.6.5,Navigation,1,30029.12,mb,,17.48
+0.6.5,Navigation,1,30295.01,mb,,17.12
+0.6.5,Navigation,1,30559.19,mb,,17.12
+0.6.5,Navigation,1,30829.72,mb,,17.12
+0.6.5,Navigation,1,31102.44,mb,,17.12
+0.6.5,Navigation,1,31233.59,page,3,
+0.6.5,Navigation,1,31373.28,mb,,17.39
+0.6.5,Navigation,1,31642.49,mb,,17.39
+0.6.5,Navigation,1,31909.4,mb,,17.39
+0.6.5,Navigation,1,32174.06,mb,,17.39
+0.6.5,Navigation,1,32447.18,mb,,20.39
+0.6.5,Navigation,1,32718.78,mb,,20.39
+0.6.5,Navigation,1,32983.44,mb,,20.39
+0.6.5,Navigation,1,33253.43,mb,,20.45
+0.6.5,Navigation,1,33265.5,page,4,
+0.6.5,Navigation,1,33526.75,mb,,17.41
+0.6.5,Navigation,1,33795.53,mb,,17.41
+0.6.5,Navigation,1,34064.56,mb,,17.41
+0.6.5,Navigation,1,34330.2,mb,,21.05
+0.6.5,Navigation,1,34592.54,mb,,21.05
+0.6.5,Navigation,1,34863.69,mb,,21.05
+0.6.5,Navigation,1,35132.9,mb,,21.05
+0.6.5,Navigation,1,35276.86,page,5,
+0.6.5,Navigation,1,35410.57,mb,,21.16
+0.6.5,Navigation,1,35688.32,mb,,17.48
+0.6.5,Navigation,1,35956.33,mb,,17.48
+0.6.5,Navigation,1,36227.03,mb,,17.48
+0.6.5,Navigation,1,36507.6,mb,,21.58
+0.6.5,Navigation,1,36788.83,mb,,21.58
+0.6.5,Navigation,1,37052.4,mb,,21.58
+0.6.5,Navigation,1,37293.74,page,6,
+0.6.5,Navigation,1,37334.46,mb,,21.46
+0.6.5,Navigation,1,37614.32,mb,,24.47
+0.6.5,Navigation,1,37892.66,mb,,24.47
+0.6.5,Navigation,1,38166.43,mb,,24.47
+0.6.5,Navigation,1,38448.66,mb,,25.89
+0.6.5,Navigation,1,38722.68,mb,,25.89
+0.6.5,Navigation,1,38995.41,mb,,25.89
+0.6.5,Navigation,1,39267.69,mb,,25.89
+0.6.5,Navigation,1,39327.89,page,7,
+0.6.5,Navigation,1,39532.55,mb,,30.04
+0.6.5,Navigation,1,39810.85,mb,,30.04
+0.6.5,Navigation,1,40084.96,mb,,30.04
+0.6.5,Navigation,1,40354.82,mb,,26.95
+0.6.5,Navigation,1,40629.44,mb,,18.89
+0.6.5,Navigation,1,40910.59,mb,,18.89
+0.6.5,Navigation,1,41183.83,mb,,18.89
+0.6.5,Navigation,1,41367.94,page,8,
+0.6.5,Navigation,1,41450.1,mb,,19.25
+0.6.5,Navigation,1,41732.36,mb,,23.06
+0.6.5,Navigation,1,41997.81,mb,,23.06
+0.6.5,Navigation,1,42276.83,mb,,23.06
+0.6.5,Navigation,1,42544.65,mb,,25.51
+0.6.5,Navigation,1,42817.18,mb,,25.51
+0.6.5,Navigation,1,43092.57,mb,,25.51
+0.6.5,Navigation,1,43365.88,mb,,25.15
+0.6.5,Navigation,1,43402.35,page,9,
+0.6.5,Navigation,1,43645.73,mb,,26.44
+0.6.5,Navigation,1,43912.4,mb,,26.44
+0.6.5,Navigation,1,44180.53,mb,,26.44
+0.6.5,Navigation,1,44444.57,mb,,26.5
+0.6.5,Navigation,1,44722.48,mb,,26.5
+0.6.5,Navigation,1,44989.9,mb,,26.5
+0.6.5,Navigation,1,45263.95,mb,,26.5
+0.6.5,Navigation,1,45428.63,page,10,
+0.6.5,Navigation,1,45535.81,mb,,26.24
+0.6.5,Navigation,1,45811.12,mb,,27.68
+0.6.5,Navigation,1,46082.77,mb,,27.68
+0.6.5,Navigation,1,46355.54,mb,,27.68
+0.6.5,Navigation,1,46631.74,mb,,28.52
+0.6.5,Navigation,1,46909.82,mb,,28.52
+0.6.5,Navigation,1,47184.8,mb,,28.52
+0.6.5,Navigation,1,47438.13,page,1,
+0.6.5,Navigation,1,47457.46,mb,,29.14
+0.6.5,Navigation,1,47740.16,mb,,29.87
+0.6.5,Navigation,1,48023.41,mb,,29.87
+0.6.5,Navigation,1,48301.56,mb,,29.87
+0.6.5,Navigation,1,48520.37,page,2,
+0.6.5,Navigation,1,48562.81,mb,,29.87
+0.6.5,Navigation,1,48826.96,mb,,18.26
+0.6.5,Navigation,1,49109.46,mb,,18.26
+0.6.5,Navigation,1,49375.88,mb,,18.26
+0.6.5,Navigation,1,49596.37,page,3,
+0.6.5,Navigation,1,49636.41,mb,,21.5
+0.6.5,Navigation,1,49914.58,mb,,23.81
+0.6.5,Navigation,1,50180.44,mb,,23.81
+0.6.5,Navigation,1,50453.49,mb,,23.81
+0.6.5,Navigation,1,50681.13,page,4,
+0.6.5,Navigation,1,50722.55,mb,,26.02
+0.6.5,Navigation,1,51000.49,mb,,33.14
+0.6.5,Navigation,1,51269.98,mb,,33.14
+0.6.5,Navigation,1,51546.04,mb,,33.14
+0.6.5,Navigation,1,51746.48,page,5,
+0.6.5,Navigation,1,51810.24,mb,,34.9
+0.6.5,Navigation,1,52084.71,mb,,18.7
+0.6.5,Navigation,1,52346.68,mb,,18.7
+0.6.5,Navigation,1,52618.61,mb,,18.7
+0.6.5,Navigation,1,52810.13,page,6,
+0.6.5,Navigation,1,52906.97,mb,,21.53
+0.6.5,Navigation,1,53189.83,mb,,21.08
+0.6.5,Navigation,1,53466.73,mb,,21.08
+0.6.5,Navigation,1,53744.23,mb,,21.08
+0.6.5,Navigation,1,53887.61,page,7,
+0.6.5,Navigation,1,54012.4,mb,,21.95
+0.6.5,Navigation,1,54279.57,mb,,27.38
+0.6.5,Navigation,1,54547.66,mb,,27.38
+0.6.5,Navigation,1,54823.72,mb,,27.38
+0.6.5,Navigation,1,54969.74,page,8,
+0.6.5,Navigation,1,55100.15,mb,,30.02
+0.6.5,Navigation,1,55373.89,mb,,29.99
+0.6.5,Navigation,1,55647.43,mb,,29.99
+0.6.5,Navigation,1,55926.41,mb,,29.99
+0.6.5,Navigation,1,56027.83,page,9,
+0.6.5,Navigation,1,56200.78,mb,,30.81
+0.6.5,Navigation,1,56479.72,mb,,30.78
+0.6.5,Navigation,1,56749.83,mb,,30.78
+0.6.5,Navigation,1,57020.58,mb,,30.78
+0.6.5,Navigation,1,57117.1,page,10,
+0.6.5,Navigation,1,57283.75,mb,,31.47
+0.6.5,Navigation,1,57544.62,mb,,31.47
+0.6.5,Navigation,1,57824.5,mb,,31.47
+0.6.5,Navigation,1,58108.58,mb,,31.47
+0.6.5,Navigation,1,58157.13,page,-1,
+0.6.5,Navigation,1,58369.62,mb,,24.37
+0.6.5,Navigation,1,58634.57,mb,,24.37
+0.6.5,Navigation,1,58901.63,mb,,24.37
+0.6.5,Navigation,1,59168.03,mb,,24.37
+0.6.5,Navigation,1,59433.5,mb,,24.37
+0.6.5,Navigation,1,59696.46,mb,,24.37
+0.6.5,Navigation,1,59959.6,mb,,24.37
+0.6.5,Navigation,1,60225.61,mb,,24.37
+0.6.5,Navigation,1,60489.84,mb,,24.37
+0.6.5,Navigation,1,60755.81,mb,,24.37
+0.6.5,Navigation,1,61017.4,mb,,24.37
+0.6.5,Navigation,1,61235.64,page,0,
+0.6.5,Navigation,1,61279.85,mb,,31.07
+0.6.5,Navigation,1,61320.51,page,10,
+0.6.5,Navigation,1,61556.51,mb,,29.96
+0.6.5,Navigation,1,61830.72,mb,,29.96
+0.6.5,Navigation,1,62110.76,mb,,29.96
+0.6.5,Navigation,1,62387.07,mb,,29.96
+0.6.5,Navigation,1,62655.63,mb,,29.96
+0.6.5,Navigation,1,62932.93,mb,,29.96
+0.6.5,Navigation,1,63204.43,mb,,29.96
+0.6.5,Navigation,1,63469.76,mb,,29.96
+0.6.5,Navigation,1,63736.52,mb,,29.96
+0.6.5,Navigation,1,63996.78,mb,,29.96
+0.6.5,Navigation,1,64268.6,mb,,29.96
+0.6.5,Navigation,1,64546.51,mb,,29.96
+0.6.5,Navigation,1,64823.8,mb,,29.96
+0.6.5,Navigation,1,65099.46,mb,,29.96
+0.6.5,Navigation,1,65377.4,mb,,29.96
+0.6.5,Navigation,1,65649.41,mb,,29.96
+0.6.5,Navigation,1,65713.49,page,-1,
+0.6.5,Navigation,1,65912.38,mb,,24.58
+0.6.5,Navigation,1,66178.55,mb,,24.58
+0.6.5,Navigation,1,66448.5,mb,,24.58
+0.6.5,Navigation,1,66714.83,mb,,24.58
+0.6.5,Navigation,1,66980.61,mb,,24.58
+0.6.5,Navigation,1,67247.85,mb,,24.58
+0.6.5,Navigation,1,67512.72,mb,,24.58
+0.6.5,Navigation,1,67777.45,mb,,24.58
+0.6.5,Navigation,1,68044.83,mb,,24.58
+0.6.5,Navigation,1,68307.13,mb,,24.58
+0.6.5,Navigation,1,68573.79,mb,,24.58
+0.6.5,Navigation,1,68777.01,page,0,
+0.6.5,Navigation,1,68846.81,mb,,29.96
+0.6.5,Navigation,1,68857.13,page,10,
+0.6.5,Navigation,1,69113.41,mb,,29.96
+0.6.5,Navigation,1,69378.87,mb,,29.96
+0.6.5,Navigation,1,69649.69,mb,,29.96
+0.6.5,Navigation,1,69915.13,mb,,29.96
+0.6.5,Navigation,1,70183.88,mb,,29.96
+0.6.5,Navigation,1,70456.47,mb,,29.96
+0.6.5,Navigation,1,70724.68,mb,,29.96
+0.6.5,Navigation,1,70991.54,mb,,29.96
+0.6.5,Navigation,1,71267.45,mb,,29.96
+0.6.5,Navigation,1,71536.08,mb,,29.96
+0.6.5,Navigation,1,71802.37,mb,,29.96
+0.6.5,Navigation,1,72077.74,mb,,29.96
+0.6.5,Navigation,1,72345.98,mb,,29.96
+0.6.5,Navigation,1,72611.61,mb,,29.96
+0.6.5,Navigation,1,72890.57,mb,,29.96
+0.6.5,Navigation,1,73163.52,mb,,29.96
+0.6.5,Navigation,1,73269.59,page,-1,
+0.6.5,Navigation,1,73424.43,mb,,11.26
+0.6.5,Navigation,1,73689.14,mb,,11.26
+0.6.5,Navigation,1,73954.37,mb,,11.26
+0.6.5,Navigation,1,74221.49,mb,,11.26
+0.6.5,Navigation,1,74483.89,mb,,11.26
+0.6.5,Navigation,1,74747.9,mb,,11.26
+0.6.5,Navigation,1,75011.5,mb,,11.26
+0.6.5,Navigation,1,75277.25,mb,,11.26
+0.6.5,Navigation,1,75544.7,mb,,11.26
+0.6.5,Navigation,1,75811.75,mb,,11.26
+0.6.5,Navigation,1,76077.57,mb,,11.26
+0.6.5,Navigation,1,76346.43,mb,,13.27
+0.6.5,Navigation,1,76365.78,page,0,
+0.6.5,Navigation,1,76436.02,page,10,
+0.6.5,Navigation,1,76619.68,mb,,21.55
+0.6.5,Navigation,1,76880.99,mb,,21.55
+0.6.5,Navigation,1,77144.94,mb,,21.55
+0.6.5,Navigation,1,77417.64,mb,,21.55
+0.6.5,Navigation,1,77692.78,mb,,21.55
+0.6.5,Navigation,1,77956.45,mb,,21.55
+0.6.5,Navigation,1,78229.64,mb,,21.55
+0.6.5,Navigation,1,78511.78,mb,,21.55
+0.6.5,Navigation,1,78778.11,mb,,21.55
+0.6.5,Navigation,1,79047.8,mb,,21.55
+0.6.5,Navigation,1,79311.17,mb,,21.55
+0.6.5,Navigation,1,79576.65,mb,,21.55
+0.6.5,Navigation,1,79846.79,mb,,21.55
+0.6.5,Navigation,1,80112.57,mb,,21.55
+0.6.5,Navigation,1,80372.61,mb,,21.55
+0.6.5,Navigation,1,80651.76,mb,,21.55
+0.6.5,Navigation,1,80835.94,page,-1,
+0.6.5,Navigation,1,80913.44,mb,,16.17
+0.6.5,Navigation,1,81179.72,mb,,16.17
+0.6.5,Navigation,1,81440.56,mb,,16.17
+0.6.5,Navigation,1,81705.44,mb,,16.17
+0.6.5,Navigation,1,81969.42,mb,,16.17
+0.6.5,Navigation,1,82233.89,mb,,16.17
+0.6.5,Navigation,1,82498.57,mb,,16.17
+0.6.5,Navigation,1,82762.81,mb,,16.17
+0.6.5,Navigation,1,83027.78,mb,,16.17
+0.6.5,Navigation,1,83290.85,mb,,16.17
+0.6.5,Navigation,1,83556.37,mb,,16.17
+0.6.5,Navigation,1,83822.72,mb,,16.17
+0.6.5,Navigation,1,83924.56,page,0,
+0.6.5,Navigation,1,83989.97,page,10,
+0.6.5,Navigation,1,84093.33,mb,,21.68
+0.6.5,Navigation,1,84363.87,mb,,21.68
+0.6.5,Navigation,1,84638.72,mb,,21.68
+0.6.5,Navigation,1,84915.01,mb,,21.68
+0.6.5,Navigation,1,85193.36,mb,,21.68
+0.6.5,Navigation,1,85466.78,mb,,21.68
+0.6.5,Navigation,1,85740.18,mb,,21.68
+0.6.5,Navigation,1,86010.35,mb,,21.68
+0.6.5,Navigation,1,86291.73,mb,,21.68
+0.6.5,Navigation,1,86566.19,mb,,21.68
+0.6.5,Navigation,1,86837.43,mb,,21.68
+0.6.5,Navigation,1,87111.39,mb,,21.68
+0.6.5,Navigation,1,87376.51,mb,,21.68
+0.6.5,Navigation,1,87646.78,mb,,21.68
+0.6.5,Navigation,1,87922.95,mb,,21.68
+0.6.5,Navigation,1,88187.26,mb,,21.68
+0.6.5,Navigation,1,88400.92,page,-1,
+0.6.5,Navigation,1,88453.47,mb,,16.3
+0.6.5,Navigation,1,88717.57,mb,,16.3
+0.6.5,Navigation,1,88980.91,mb,,16.3
+0.6.5,Navigation,1,89245.07,mb,,16.3
+0.6.5,Navigation,1,89511.43,mb,,16.3
+0.6.5,Navigation,1,89781.38,mb,,16.3
+0.6.5,Navigation,1,90052.72,mb,,16.3
+0.6.5,Navigation,1,90317.72,mb,,16.3
+0.6.5,Navigation,1,90579.74,mb,,16.3
+0.6.5,Navigation,1,90843.72,mb,,16.3
+0.6.5,Navigation,1,91107.42,mb,,16.3
+0.6.5,Navigation,1,91374.53,mb,,16.3
+0.6.5,Navigation,1,91484.08,page,0,
+0.6.5,Navigation,1,91555.03,page,10,
+0.6.5,Navigation,1,91635.57,mb,,21.69
+0.6.5,Navigation,1,91909.32,mb,,21.69
+0.6.5,Navigation,1,92188.51,mb,,21.69
+0.6.5,Navigation,1,92451.82,mb,,21.69
+0.6.5,Navigation,1,92721.79,mb,,21.69
+0.6.5,Navigation,1,92991.5,mb,,21.69
+0.6.5,Navigation,1,93262.44,mb,,21.69
+0.6.5,Navigation,1,93532.43,mb,,21.69
+0.6.5,Navigation,1,93795.07,mb,,21.69
+0.6.5,Navigation,1,94068.01,mb,,21.69
+0.6.5,Navigation,1,94334.76,mb,,21.69
+0.6.5,Navigation,1,94608.92,mb,,21.69
+0.6.5,Navigation,1,94872.55,mb,,21.69
+0.6.5,Navigation,1,95143.13,mb,,21.69
+0.6.5,Navigation,1,95407.56,mb,,21.69
+0.6.5,Navigation,1,95685.55,mb,,21.69
+0.6.5,Navigation,1,95953.72,mb,,21.69
+0.6.5,One PDF,1,4.06,launch,,
+0.6.5,One PDF,1,14.06,mb,,1.16
+0.6.5,One PDF,1,90.65,page,0,
+0.6.5,One PDF,1,112.25,page,1,
+0.6.5,One PDF,1,274.37,mb,,11.1
+0.6.5,One PDF,1,545.26,mb,,11.1
+0.6.5,One PDF,1,811.49,mb,,11.1
+0.6.5,One PDF,1,1079.03,mb,,11.1
+0.6.5,One PDF,1,1340.93,mb,,11.1
+0.6.5,One PDF,1,1607.97,mb,,11.1
+0.6.5,One PDF,1,1878.76,mb,,11.1
+0.6.5,One PDF,1,2153.06,mb,,11.1
+0.6.5,One PDF,1,2428.63,mb,,11.1
+0.6.5,One PDF,1,2687.07,mb,,11.1
+0.6.5,One PDF,1,2953.13,mb,,11.1
+0.6.5,One PDF,1,3219.08,mb,,11.1
+0.6.5,One PDF,1,3491.29,mb,,11.1
+0.6.5,One PDF,1,3756.06,mb,,11.1
+0.6.5,One PDF,1,4021.82,mb,,11.1
+0.6.5,One PDF,1,4283.52,mb,,11.1
+0.6.5,One PDF,1,4545.73,mb,,11.1
+0.6.5,One PDF,1,4812.45,mb,,11.1
+0.6.5,One PDF,1,5080.8,mb,,11.1
+0.6.5,One PDF,1,5342.68,mb,,11.1
+0.6.5,One PDF,1,5611.39,mb,,11.1
+0.6.5,One PDF,2,4.01,launch,,
+0.6.5,One PDF,2,13.02,mb,,1.28
+0.6.5,One PDF,2,92.68,page,1,
+0.6.5,One PDF,2,275.14,mb,,11.01
+0.6.5,One PDF,2,541.57,mb,,11.01
+0.6.5,One PDF,2,804.7,mb,,11.01
+0.6.5,One PDF,2,1086.03,mb,,11.01
+0.6.5,One PDF,2,1358.53,mb,,11.01
+0.6.5,One PDF,2,1630.85,mb,,11.01
+0.6.5,One PDF,2,1899.59,mb,,11.01
+0.6.5,One PDF,2,2164.56,mb,,11.01
+0.6.5,One PDF,2,2421.89,mb,,11.01
+0.6.5,One PDF,2,2687.05,mb,,11.01
+0.6.5,One PDF,2,2960.6,mb,,11.01
+0.6.5,One PDF,2,3228.27,mb,,11.01
+0.6.5,One PDF,2,3491.61,mb,,11.01
+0.6.5,One PDF,2,3754.82,mb,,11.01
+0.6.5,One PDF,2,4018.25,mb,,11.01
+0.6.5,One PDF,2,4282.71,mb,,11.01
+0.6.5,One PDF,2,4550.24,mb,,11.01
+0.6.5,One PDF,2,4817.24,mb,,11.01
+0.6.5,One PDF,2,5079.32,mb,,11.01
+0.6.5,One PDF,2,5343.52,mb,,11.01
+0.6.5,One PDF,2,5605.5,mb,,11.01
+0.6.5,One PDF,3,3.46,launch,,
+0.6.5,One PDF,3,12.34,mb,,1.28
+0.6.5,One PDF,3,92.63,page,1,
+0.6.5,One PDF,3,283.58,mb,,10.95
+0.6.5,One PDF,3,551.63,mb,,10.95
+0.6.5,One PDF,3,818.43,mb,,10.95
+0.6.5,One PDF,3,1082.38,mb,,10.95
+0.6.5,One PDF,3,1349.46,mb,,10.95
+0.6.5,One PDF,3,1613.8,mb,,10.95
+0.6.5,One PDF,3,1885.09,mb,,10.95
+0.6.5,One PDF,3,2148.18,mb,,10.95
+0.6.5,One PDF,3,2413.36,mb,,10.95
+0.6.5,One PDF,3,2674.81,mb,,10.95
+0.6.5,One PDF,3,2935.5,mb,,10.95
+0.6.5,One PDF,3,3197.18,mb,,10.95
+0.6.5,One PDF,3,3461.91,mb,,10.95
+0.6.5,One PDF,3,3725.75,mb,,10.95
+0.6.5,One PDF,3,3989.1,mb,,10.95
+0.6.5,One PDF,3,4253.05,mb,,10.95
+0.6.5,One PDF,3,4518.29,mb,,10.95
+0.6.5,One PDF,3,4790.12,mb,,10.95
+0.6.5,One PDF,3,5051.56,mb,,10.95
+0.6.5,One PDF,3,5313.28,mb,,10.95
+0.6.5,One PDF,3,5589.65,mb,,10.95
+0.6.5,One PDF,4,4.0,launch,,
+0.6.5,One PDF,4,12.38,mb,,1.26
+0.6.5,One PDF,4,99.83,page,1,
+0.6.5,One PDF,4,282.92,mb,,11.16
+0.6.5,One PDF,4,551.8,mb,,11.16
+0.6.5,One PDF,4,818.98,mb,,11.16
+0.6.5,One PDF,4,1087.53,mb,,11.16
+0.6.5,One PDF,4,1356.31,mb,,11.16
+0.6.5,One PDF,4,1617.47,mb,,11.16
+0.6.5,One PDF,4,1883.0,mb,,11.16
+0.6.5,One PDF,4,2150.11,mb,,11.16
+0.6.5,One PDF,4,2410.3,mb,,11.16
+0.6.5,One PDF,4,2668.52,mb,,11.16
+0.6.5,One PDF,4,2936.18,mb,,11.16
+0.6.5,One PDF,4,3198.93,mb,,11.16
+0.6.5,One PDF,4,3457.8,mb,,11.16
+0.6.5,One PDF,4,3718.11,mb,,11.16
+0.6.5,One PDF,4,3979.93,mb,,11.16
+0.6.5,One PDF,4,4241.2,mb,,11.16
+0.6.5,One PDF,4,4505.5,mb,,11.16
+0.6.5,One PDF,4,4764.88,mb,,11.16
+0.6.5,One PDF,4,5031.25,mb,,11.16
+0.6.5,One PDF,4,5295.41,mb,,11.16
+0.6.5,One PDF,4,5553.91,mb,,11.16
+0.6.5,One PDF,5,4.0,launch,,
+0.6.5,One PDF,5,13.49,mb,,1.27
+0.6.5,One PDF,5,88.84,page,0,
+0.6.5,One PDF,5,130.77,page,1,
+0.6.5,One PDF,5,273.09,mb,,11.51
+0.6.5,One PDF,5,537.5,mb,,11.51
+0.6.5,One PDF,5,798.23,mb,,11.51
+0.6.5,One PDF,5,1059.88,mb,,11.51
+0.6.5,One PDF,5,1322.69,mb,,11.51
+0.6.5,One PDF,5,1588.58,mb,,11.51
+0.6.5,One PDF,5,1853.1,mb,,11.51
+0.6.5,One PDF,5,2113.38,mb,,11.51
+0.6.5,One PDF,5,2374.36,mb,,11.51
+0.6.5,One PDF,5,2641.07,mb,,11.51
+0.6.5,One PDF,5,2918.98,mb,,11.51
+0.6.5,One PDF,5,3180.02,mb,,11.51
+0.6.5,One PDF,5,3447.46,mb,,11.51
+0.6.5,One PDF,5,3712.9,mb,,11.51
+0.6.5,One PDF,5,3973.68,mb,,11.51
+0.6.5,One PDF,5,4241.37,mb,,11.51
+0.6.5,One PDF,5,4508.29,mb,,11.51
+0.6.5,One PDF,5,4767.01,mb,,11.51
+0.6.5,One PDF,5,5026.61,mb,,11.51
+0.6.5,One PDF,5,5290.31,mb,,11.51
+0.6.5,One PDF,5,5552.51,mb,,11.51
+0.6.5,Ten PDFs,1,34.0,launch,,
+0.6.5,Ten PDFs,1,45.47,mb,,0.14
+0.6.5,Ten PDFs,1,143.26,page,0,
+0.6.5,Ten PDFs,1,228.07,page,10,
+0.6.5,Ten PDFs,1,309.16,mb,,17.28
+0.6.5,Ten PDFs,1,588.97,mb,,13.93
+0.6.5,Ten PDFs,1,858.96,mb,,13.93
+0.6.5,Ten PDFs,1,1134.11,mb,,13.93
+0.6.5,Ten PDFs,1,1398.54,mb,,13.93
+0.6.5,Ten PDFs,1,1662.71,mb,,13.93
+0.6.5,Ten PDFs,1,1939.8,mb,,13.93
+0.6.5,Ten PDFs,1,2201.63,mb,,13.93
+0.6.5,Ten PDFs,1,2463.63,mb,,13.93
+0.6.5,Ten PDFs,1,2727.12,mb,,13.93
+0.6.5,Ten PDFs,1,2988.75,mb,,13.93
+0.6.5,Ten PDFs,1,3257.98,mb,,13.93
+0.6.5,Ten PDFs,1,3519.09,mb,,13.93
+0.6.5,Ten PDFs,1,3780.7,mb,,13.93
+0.6.5,Ten PDFs,1,4040.69,mb,,13.93
+0.6.5,Ten PDFs,1,4301.95,mb,,13.93
+0.6.5,Ten PDFs,1,4560.6,mb,,13.93
+0.6.5,Ten PDFs,1,4822.31,mb,,13.93
+0.6.5,Ten PDFs,1,5083.92,mb,,13.93
+0.6.5,Ten PDFs,1,5347.91,mb,,13.93
+0.6.5,Ten PDFs,1,5614.2,mb,,13.93
+0.6.5,Ten PDFs,1,5883.59,mb,,13.93
+0.6.5,Ten PDFs,2,5.31,launch,,
+0.6.5,Ten PDFs,2,14.78,mb,,1.28
+0.6.5,Ten PDFs,2,103.55,page,0,
+0.6.5,Ten PDFs,2,163.17,page,10,
+0.6.5,Ten PDFs,2,288.09,mb,,20.5
+0.6.5,Ten PDFs,2,566.71,mb,,14.0
+0.6.5,Ten PDFs,2,829.77,mb,,14.0
+0.6.5,Ten PDFs,2,1089.28,mb,,14.0
+0.6.5,Ten PDFs,2,1348.19,mb,,14.0
+0.6.5,Ten PDFs,2,1618.34,mb,,14.0
+0.6.5,Ten PDFs,2,1876.87,mb,,14.0
+0.6.5,Ten PDFs,2,2146.54,mb,,14.0
+0.6.5,Ten PDFs,2,2407.67,mb,,14.0
+0.6.5,Ten PDFs,2,2672.38,mb,,14.0
+0.6.5,Ten PDFs,2,2933.15,mb,,14.0
+0.6.5,Ten PDFs,2,3202.98,mb,,14.0
+0.6.5,Ten PDFs,2,3463.4,mb,,14.0
+0.6.5,Ten PDFs,2,3720.82,mb,,14.0
+0.6.5,Ten PDFs,2,3981.89,mb,,14.0
+0.6.5,Ten PDFs,2,4248.95,mb,,14.0
+0.6.5,Ten PDFs,2,4510.66,mb,,14.0
+0.6.5,Ten PDFs,2,4775.51,mb,,14.0
+0.6.5,Ten PDFs,2,5039.42,mb,,14.0
+0.6.5,Ten PDFs,2,5302.76,mb,,14.0
+0.6.5,Ten PDFs,2,5565.86,mb,,14.0
+0.6.5,Ten PDFs,2,5830.12,mb,,14.0
+0.6.5,Ten PDFs,3,3.0,launch,,
+0.6.5,Ten PDFs,3,13.0,mb,,1.22
+0.6.5,Ten PDFs,3,90.04,page,0,
+0.6.5,Ten PDFs,3,132.57,page,10,
+0.6.5,Ten PDFs,3,277.73,mb,,20.99
+0.6.5,Ten PDFs,3,553.04,mb,,13.63
+0.6.5,Ten PDFs,3,818.21,mb,,13.63
+0.6.5,Ten PDFs,3,1079.77,mb,,13.63
+0.6.5,Ten PDFs,3,1342.52,mb,,13.63
+0.6.5,Ten PDFs,3,1611.96,mb,,13.63
+0.6.5,Ten PDFs,3,1876.86,mb,,13.63
+0.6.5,Ten PDFs,3,2145.79,mb,,13.63
+0.6.5,Ten PDFs,3,2423.44,mb,,13.63
+0.6.5,Ten PDFs,3,2696.43,mb,,13.63
+0.6.5,Ten PDFs,3,2958.25,mb,,13.63
+0.6.5,Ten PDFs,3,3235.73,mb,,13.63
+0.6.5,Ten PDFs,3,3501.54,mb,,13.63
+0.6.5,Ten PDFs,3,3768.58,mb,,13.63
+0.6.5,Ten PDFs,3,4030.57,mb,,13.63
+0.6.5,Ten PDFs,3,4294.48,mb,,13.63
+0.6.5,Ten PDFs,3,4561.67,mb,,13.63
+0.6.5,Ten PDFs,3,4824.41,mb,,13.63
+0.6.5,Ten PDFs,3,5087.64,mb,,13.63
+0.6.5,Ten PDFs,3,5351.55,mb,,13.63
+0.6.5,Ten PDFs,3,5611.36,mb,,13.63
+0.6.5,Ten PDFs,4,5.0,launch,,
+0.6.5,Ten PDFs,4,16.3,mb,,1.29
+0.6.5,Ten PDFs,4,97.46,page,0,
+0.6.5,Ten PDFs,4,118.94,page,10,
+0.6.5,Ten PDFs,4,281.38,mb,,20.99
+0.6.5,Ten PDFs,4,545.7,mb,,14.18
+0.6.5,Ten PDFs,4,816.09,mb,,14.18
+0.6.5,Ten PDFs,4,1080.34,mb,,14.18
+0.6.5,Ten PDFs,4,1343.55,mb,,14.18
+0.6.5,Ten PDFs,4,1608.3,mb,,14.18
+0.6.5,Ten PDFs,4,1866.92,mb,,14.18
+0.6.5,Ten PDFs,4,2131.31,mb,,14.18
+0.6.5,Ten PDFs,4,2392.11,mb,,14.18
+0.6.5,Ten PDFs,4,2650.18,mb,,14.18
+0.6.5,Ten PDFs,4,2912.45,mb,,14.18
+0.6.5,Ten PDFs,4,3188.39,mb,,14.18
+0.6.5,Ten PDFs,4,3461.51,mb,,14.18
+0.6.5,Ten PDFs,4,3720.86,mb,,14.18
+0.6.5,Ten PDFs,4,3995.98,mb,,14.18
+0.6.5,Ten PDFs,4,4257.28,mb,,14.18
+0.6.5,Ten PDFs,4,4520.04,mb,,14.18
+0.6.5,Ten PDFs,4,4781.6,mb,,14.18
+0.6.5,Ten PDFs,4,5042.65,mb,,14.18
+0.6.5,Ten PDFs,4,5301.12,mb,,14.18
+0.6.5,Ten PDFs,4,5574.96,mb,,14.18
+0.6.5,Ten PDFs,5,4.39,launch,,
+0.6.5,Ten PDFs,5,13.39,mb,,1.21
+0.6.5,Ten PDFs,5,97.3,page,0,
+0.6.5,Ten PDFs,5,138.33,page,10,
+0.6.5,Ten PDFs,5,282.15,mb,,20.43
+0.6.5,Ten PDFs,5,551.98,mb,,13.81
+0.6.5,Ten PDFs,5,815.08,mb,,13.81
+0.6.5,Ten PDFs,5,1077.02,mb,,13.81
+0.6.5,Ten PDFs,5,1340.18,mb,,13.81
+0.6.5,Ten PDFs,5,1606.19,mb,,13.81
+0.6.5,Ten PDFs,5,1876.05,mb,,13.81
+0.6.5,Ten PDFs,5,2138.09,mb,,13.81
+0.6.5,Ten PDFs,5,2400.53,mb,,13.81
+0.6.5,Ten PDFs,5,2662.08,mb,,13.81
+0.6.5,Ten PDFs,5,2921.31,mb,,13.81
+0.6.5,Ten PDFs,5,3184.17,mb,,13.81
+0.6.5,Ten PDFs,5,3446.39,mb,,13.81
+0.6.5,Ten PDFs,5,3710.06,mb,,13.81
+0.6.5,Ten PDFs,5,3973.57,mb,,13.81
+0.6.5,Ten PDFs,5,4232.46,mb,,13.81
+0.6.5,Ten PDFs,5,4497.95,mb,,13.81
+0.6.5,Ten PDFs,5,4758.13,mb,,13.81
+0.6.5,Ten PDFs,5,5018.1,mb,,13.81
+0.6.5,Ten PDFs,5,5278.68,mb,,13.81
+0.6.5,Ten PDFs,5,5547.11,mb,,13.81
+0.6.5,Ten PDFs,5,5808.1,mb,,13.81
+0.6.6,Navigation,1,6.13,launch,,
+0.6.6,Navigation,1,16.51,mb,,1.3
+0.6.6,Navigation,1,96.32,page,0,
+0.6.6,Navigation,1,121.86,page,10,
+0.6.6,Navigation,1,295.85,mb,,22.63
+0.6.6,Navigation,1,571.03,mb,,13.81
+0.6.6,Navigation,1,839.39,mb,,13.81
+0.6.6,Navigation,1,1116.99,mb,,13.81
+0.6.6,Navigation,1,1387.63,mb,,13.81
+0.6.6,Navigation,1,1656.78,mb,,13.81
+0.6.6,Navigation,1,1927.31,mb,,13.81
+0.6.6,Navigation,1,2196.92,mb,,13.81
+0.6.6,Navigation,1,2466.71,mb,,13.81
+0.6.6,Navigation,1,2731.05,mb,,13.81
+0.6.6,Navigation,1,3006.42,mb,,13.81
+0.6.6,Navigation,1,3271.45,mb,,13.81
+0.6.6,Navigation,1,3535.34,mb,,13.81
+0.6.6,Navigation,1,3801.27,mb,,13.81
+0.6.6,Navigation,1,4075.55,mb,,13.81
+0.6.6,Navigation,1,4342.85,mb,,13.81
+0.6.6,Navigation,1,4607.74,mb,,13.81
+0.6.6,Navigation,1,4874.36,mb,,13.81
+0.6.6,Navigation,1,5145.75,mb,,13.81
+0.6.6,Navigation,1,5415.19,mb,,13.81
+0.6.6,Navigation,1,5678.76,mb,,13.81
+0.6.6,Navigation,1,5841.21,page,1,
+0.6.6,Navigation,1,5936.87,mb,,13.98
+0.6.6,Navigation,1,6207.17,mb,,13.48
+0.6.6,Navigation,1,6475.7,mb,,13.48
+0.6.6,Navigation,1,6746.69,mb,,13.48
+0.6.6,Navigation,1,6901.93,page,2,
+0.6.6,Navigation,1,7020.98,mb,,14.74
+0.6.6,Navigation,1,7293.21,mb,,14.43
+0.6.6,Navigation,1,7564.4,mb,,14.43
+0.6.6,Navigation,1,7835.66,mb,,14.43
+0.6.6,Navigation,1,7951.88,page,3,
+0.6.6,Navigation,1,8114.18,mb,,13.93
+0.6.6,Navigation,1,8381.55,mb,,13.93
+0.6.6,Navigation,1,8648.89,mb,,13.93
+0.6.6,Navigation,1,8929.2,mb,,13.93
+0.6.6,Navigation,1,9027.22,page,4,
+0.6.6,Navigation,1,9194.96,mb,,16.03
+0.6.6,Navigation,1,9470.02,mb,,16.03
+0.6.6,Navigation,1,9735.05,mb,,16.03
+0.6.6,Navigation,1,10005.66,mb,,16.03
+0.6.6,Navigation,1,10078.4,page,5,
+0.6.6,Navigation,1,10281.25,mb,,15.46
+0.6.6,Navigation,1,10544.87,mb,,15.46
+0.6.6,Navigation,1,10812.82,mb,,15.46
+0.6.6,Navigation,1,11081.51,mb,,15.46
+0.6.6,Navigation,1,11138.13,page,6,
+0.6.6,Navigation,1,11354.13,mb,,16.11
+0.6.6,Navigation,1,11619.25,mb,,16.11
+0.6.6,Navigation,1,11885.95,mb,,16.11
+0.6.6,Navigation,1,12159.47,mb,,15.38
+0.6.6,Navigation,1,12191.88,page,7,
+0.6.6,Navigation,1,12430.78,mb,,16.11
+0.6.6,Navigation,1,12698.41,mb,,16.11
+0.6.6,Navigation,1,12967.0,mb,,16.11
+0.6.6,Navigation,1,13233.98,mb,,18.38
+0.6.6,Navigation,1,13269.09,page,8,
+0.6.6,Navigation,1,13510.95,mb,,17.51
+0.6.6,Navigation,1,13777.11,mb,,17.51
+0.6.6,Navigation,1,14043.76,mb,,17.51
+0.6.6,Navigation,1,14311.58,mb,,15.22
+0.6.6,Navigation,1,14323.15,page,9,
+0.6.6,Navigation,1,14586.56,mb,,17.32
+0.6.6,Navigation,1,14864.83,mb,,17.32
+0.6.6,Navigation,1,15132.24,mb,,17.32
+0.6.6,Navigation,1,15361.75,page,10,
+0.6.6,Navigation,1,15399.22,mb,,14.71
+0.6.6,Navigation,1,15668.18,mb,,17.22
+0.6.6,Navigation,1,15937.17,mb,,17.22
+0.6.6,Navigation,1,16207.96,mb,,17.22
+0.6.6,Navigation,1,16439.05,page,1,
+0.6.6,Navigation,1,16476.15,mb,,17.84
+0.6.6,Navigation,1,16744.61,mb,,15.25
+0.6.6,Navigation,1,17023.22,mb,,15.25
+0.6.6,Navigation,1,17292.2,mb,,15.25
+0.6.6,Navigation,1,17481.68,page,2,
+0.6.6,Navigation,1,17558.37,mb,,15.25
+0.6.6,Navigation,1,17830.05,mb,,15.59
+0.6.6,Navigation,1,18091.74,mb,,15.59
+0.6.6,Navigation,1,18356.58,mb,,15.59
+0.6.6,Navigation,1,18550.51,page,3,
+0.6.6,Navigation,1,18626.19,mb,,15.54
+0.6.6,Navigation,1,18900.25,mb,,15.66
+0.6.6,Navigation,1,19168.23,mb,,15.66
+0.6.6,Navigation,1,19440.93,mb,,15.66
+0.6.6,Navigation,1,19606.49,page,4,
+0.6.6,Navigation,1,19706.62,mb,,15.71
+0.6.6,Navigation,1,19970.23,mb,,15.5
+0.6.6,Navigation,1,20237.36,mb,,15.5
+0.6.6,Navigation,1,20502.97,mb,,15.5
+0.6.6,Navigation,1,20681.5,page,5,
+0.6.6,Navigation,1,20778.3,mb,,15.61
+0.6.6,Navigation,1,21048.25,mb,,15.56
+0.6.6,Navigation,1,21310.09,mb,,15.56
+0.6.6,Navigation,1,21574.38,mb,,15.56
+0.6.6,Navigation,1,21730.85,page,6,
+0.6.6,Navigation,1,21846.98,mb,,15.45
+0.6.6,Navigation,1,22123.99,mb,,15.75
+0.6.6,Navigation,1,22395.89,mb,,15.75
+0.6.6,Navigation,1,22661.46,mb,,15.75
+0.6.6,Navigation,1,22794.1,page,7,
+0.6.6,Navigation,1,22936.56,mb,,15.71
+0.6.6,Navigation,1,23207.36,mb,,15.42
+0.6.6,Navigation,1,23468.56,mb,,15.42
+0.6.6,Navigation,1,23729.82,mb,,15.42
+0.6.6,Navigation,1,23860.92,page,8,
+0.6.6,Navigation,1,23997.15,mb,,20.39
+0.6.6,Navigation,1,24278.01,mb,,15.9
+0.6.6,Navigation,1,24539.88,mb,,15.9
+0.6.6,Navigation,1,24808.45,mb,,15.9
+0.6.6,Navigation,1,24922.94,page,9,
+0.6.6,Navigation,1,25085.47,mb,,17.68
+0.6.6,Navigation,1,25351.74,mb,,17.68
+0.6.6,Navigation,1,25618.48,mb,,17.68
+0.6.6,Navigation,1,25886.93,mb,,17.68
+0.6.6,Navigation,1,25977.87,page,10,
+0.6.6,Navigation,1,26157.19,mb,,15.54
+0.6.6,Navigation,1,26424.88,mb,,15.54
+0.6.6,Navigation,1,26697.14,mb,,15.54
+0.6.6,Navigation,1,26961.13,mb,,15.54
+0.6.6,Navigation,1,27200.64,page,1,
+0.6.6,Navigation,1,27238.62,mb,,16.17
+0.6.6,Navigation,1,27514.96,mb,,16.66
+0.6.6,Navigation,1,27784.98,mb,,16.66
+0.6.6,Navigation,1,28055.02,mb,,16.66
+0.6.6,Navigation,1,28322.88,mb,,20.82
+0.6.6,Navigation,1,28587.16,mb,,20.82
+0.6.6,Navigation,1,28857.34,mb,,20.82
+0.6.6,Navigation,1,29130.74,mb,,20.82
+0.6.6,Navigation,1,29253.22,page,2,
+0.6.6,Navigation,1,29393.49,mb,,20.82
+0.6.6,Navigation,1,29670.93,mb,,16.38
+0.6.6,Navigation,1,29935.13,mb,,16.38
+0.6.6,Navigation,1,30203.58,mb,,16.41
+0.6.6,Navigation,1,30472.15,mb,,16.41
+0.6.6,Navigation,1,30733.98,mb,,16.41
+0.6.6,Navigation,1,31004.3,mb,,16.41
+0.6.6,Navigation,1,31259.98,page,3,
+0.6.6,Navigation,1,31278.53,mb,,16.36
+0.6.6,Navigation,1,31546.22,mb,,18.88
+0.6.6,Navigation,1,31824.28,mb,,18.88
+0.6.6,Navigation,1,32085.29,mb,,18.88
+0.6.6,Navigation,1,32347.0,mb,,23.3
+0.6.6,Navigation,1,32608.51,mb,,23.3
+0.6.6,Navigation,1,32871.25,mb,,23.3
+0.6.6,Navigation,1,33136.35,mb,,23.3
+0.6.6,Navigation,1,33266.32,page,4,
+0.6.6,Navigation,1,33401.68,mb,,31.23
+0.6.6,Navigation,1,33672.87,mb,,17.49
+0.6.6,Navigation,1,33937.02,mb,,17.49
+0.6.6,Navigation,1,34200.71,mb,,17.49
+0.6.6,Navigation,1,34466.91,mb,,21.09
+0.6.6,Navigation,1,34731.68,mb,,21.09
+0.6.6,Navigation,1,34996.15,mb,,21.09
+0.6.6,Navigation,1,35261.81,mb,,21.2
+0.6.6,Navigation,1,35294.56,page,5,
+0.6.6,Navigation,1,35527.9,mb,,17.57
+0.6.6,Navigation,1,35792.26,mb,,17.57
+0.6.6,Navigation,1,36063.01,mb,,17.57
+0.6.6,Navigation,1,36323.94,mb,,25.52
+0.6.6,Navigation,1,36588.29,mb,,16.97
+0.6.6,Navigation,1,36848.35,mb,,16.97
+0.6.6,Navigation,1,37112.88,mb,,16.97
+0.6.6,Navigation,1,37324.54,page,6,
+0.6.6,Navigation,1,37380.87,mb,,16.85
+0.6.6,Navigation,1,37648.96,mb,,19.79
+0.6.6,Navigation,1,37909.26,mb,,19.79
+0.6.6,Navigation,1,38174.08,mb,,19.79
+0.6.6,Navigation,1,38436.97,mb,,23.5
+0.6.6,Navigation,1,38702.0,mb,,23.5
+0.6.6,Navigation,1,38972.15,mb,,23.5
+0.6.6,Navigation,1,39235.32,mb,,23.5
+0.6.6,Navigation,1,39346.08,page,7,
+0.6.6,Navigation,1,39498.3,mb,,26.7
+0.6.6,Navigation,1,39767.33,mb,,16.89
+0.6.6,Navigation,1,40031.08,mb,,16.89
+0.6.6,Navigation,1,40299.74,mb,,16.89
+0.6.6,Navigation,1,40567.49,mb,,19.18
+0.6.6,Navigation,1,40835.37,mb,,19.18
+0.6.6,Navigation,1,41102.95,mb,,19.18
+0.6.6,Navigation,1,41365.09,mb,,19.54
+0.6.6,Navigation,1,41376.6,page,8,
+0.6.6,Navigation,1,41635.27,mb,,23.05
+0.6.6,Navigation,1,41894.01,mb,,23.05
+0.6.6,Navigation,1,42158.21,mb,,23.05
+0.6.6,Navigation,1,42428.42,mb,,17.52
+0.6.6,Navigation,1,42693.39,mb,,17.52
+0.6.6,Navigation,1,42961.44,mb,,17.52
+0.6.6,Navigation,1,43228.27,mb,,17.52
+0.6.6,Navigation,1,43381.25,page,9,
+0.6.6,Navigation,1,43496.35,mb,,17.16
+0.6.6,Navigation,1,43763.91,mb,,16.95
+0.6.6,Navigation,1,44039.13,mb,,16.95
+0.6.6,Navigation,1,44304.21,mb,,16.95
+0.6.6,Navigation,1,44567.97,mb,,19.23
+0.6.6,Navigation,1,44827.23,mb,,19.23
+0.6.6,Navigation,1,45091.35,mb,,19.23
+0.6.6,Navigation,1,45356.42,mb,,19.23
+0.6.6,Navigation,1,45409.61,page,10,
+0.6.6,Navigation,1,45625.31,mb,,21.17
+0.6.6,Navigation,1,45886.35,mb,,21.17
+0.6.6,Navigation,1,46150.79,mb,,21.17
+0.6.6,Navigation,1,46415.03,mb,,21.17
+0.6.6,Navigation,1,46681.37,mb,,22.01
+0.6.6,Navigation,1,46945.22,mb,,22.01
+0.6.6,Navigation,1,47217.11,mb,,22.01
+0.6.6,Navigation,1,47440.91,page,1,
+0.6.6,Navigation,1,47478.18,mb,,24.08
+0.6.6,Navigation,1,47745.99,mb,,17.41
+0.6.6,Navigation,1,48009.4,mb,,17.41
+0.6.6,Navigation,1,48269.69,mb,,17.41
+0.6.6,Navigation,1,48516.0,page,2,
+0.6.6,Navigation,1,48533.13,mb,,20.39
+0.6.6,Navigation,1,48804.96,mb,,17.67
+0.6.6,Navigation,1,49077.48,mb,,17.67
+0.6.6,Navigation,1,49343.74,mb,,17.67
+0.6.6,Navigation,1,49595.31,page,3,
+0.6.6,Navigation,1,49611.77,mb,,20.91
+0.6.6,Navigation,1,49878.89,mb,,17.16
+0.6.6,Navigation,1,50146.22,mb,,17.16
+0.6.6,Navigation,1,50405.81,mb,,17.16
+0.6.6,Navigation,1,50654.33,page,4,
+0.6.6,Navigation,1,50671.28,mb,,20.18
+0.6.6,Navigation,1,50935.42,mb,,17.38
+0.6.6,Navigation,1,51199.1,mb,,17.38
+0.6.6,Navigation,1,51465.28,mb,,17.38
+0.6.6,Navigation,1,51726.53,mb,,20.44
+0.6.6,Navigation,1,51738.48,page,5,
+0.6.6,Navigation,1,51994.97,mb,,26.58
+0.6.6,Navigation,1,52259.53,mb,,26.58
+0.6.6,Navigation,1,52528.25,mb,,26.58
+0.6.6,Navigation,1,52791.15,mb,,26.69
+0.6.6,Navigation,1,52826.3,page,6,
+0.6.6,Navigation,1,53050.25,mb,,27.18
+0.6.6,Navigation,1,53311.94,mb,,27.18
+0.6.6,Navigation,1,53576.85,mb,,27.18
+0.6.6,Navigation,1,53835.85,mb,,27.18
+0.6.6,Navigation,1,53889.21,page,7,
+0.6.6,Navigation,1,54109.4,mb,,18.02
+0.6.6,Navigation,1,54369.09,mb,,18.02
+0.6.6,Navigation,1,54629.95,mb,,18.02
+0.6.6,Navigation,1,54889.01,mb,,18.02
+0.6.6,Navigation,1,54962.21,page,8,
+0.6.6,Navigation,1,55150.51,mb,,21.44
+0.6.6,Navigation,1,55423.32,mb,,21.44
+0.6.6,Navigation,1,55693.95,mb,,21.44
+0.6.6,Navigation,1,55963.14,mb,,21.44
+0.6.6,Navigation,1,56034.98,page,9,
+0.6.6,Navigation,1,56233.27,mb,,23.54
+0.6.6,Navigation,1,56499.27,mb,,23.54
+0.6.6,Navigation,1,56757.81,mb,,23.54
+0.6.6,Navigation,1,57019.79,mb,,23.54
+0.6.6,Navigation,1,57112.89,page,10,
+0.6.6,Navigation,1,57285.32,mb,,24.41
+0.6.6,Navigation,1,57550.52,mb,,24.41
+0.6.6,Navigation,1,57816.36,mb,,24.41
+0.6.6,Navigation,1,58079.97,mb,,24.41
+0.6.6,Navigation,1,58142.0,page,-1,
+0.6.6,Navigation,1,58346.25,mb,,22.16
+0.6.6,Navigation,1,58609.09,mb,,22.16
+0.6.6,Navigation,1,58873.92,mb,,22.16
+0.6.6,Navigation,1,59136.17,mb,,22.16
+0.6.6,Navigation,1,59399.73,mb,,22.16
+0.6.6,Navigation,1,59661.57,mb,,22.16
+0.6.6,Navigation,1,59923.26,mb,,22.16
+0.6.6,Navigation,1,60183.94,mb,,22.11
+0.6.6,Navigation,1,60446.32,mb,,22.11
+0.6.6,Navigation,1,60708.06,mb,,22.11
+0.6.6,Navigation,1,60970.63,mb,,22.11
+0.6.6,Navigation,1,61206.21,page,0,
+0.6.6,Navigation,1,61251.19,mb,,22.12
+0.6.6,Navigation,1,61263.74,page,10,
+0.6.6,Navigation,1,61524.22,mb,,22.12
+0.6.6,Navigation,1,61791.53,mb,,22.12
+0.6.6,Navigation,1,62061.17,mb,,22.12
+0.6.6,Navigation,1,62324.89,mb,,22.12
+0.6.6,Navigation,1,62594.98,mb,,22.12
+0.6.6,Navigation,1,62861.41,mb,,22.12
+0.6.6,Navigation,1,63136.08,mb,,22.12
+0.6.6,Navigation,1,63402.1,mb,,22.12
+0.6.6,Navigation,1,63661.98,mb,,22.12
+0.6.6,Navigation,1,63927.54,mb,,22.12
+0.6.6,Navigation,1,64197.45,mb,,22.12
+0.6.6,Navigation,1,64457.75,mb,,22.12
+0.6.6,Navigation,1,64717.89,mb,,22.12
+0.6.6,Navigation,1,64977.64,mb,,22.12
+0.6.6,Navigation,1,65245.81,mb,,22.12
+0.6.6,Navigation,1,65518.61,mb,,22.12
+0.6.6,Navigation,1,65736.24,page,-1,
+0.6.6,Navigation,1,65780.04,mb,,22.12
+0.6.6,Navigation,1,66042.09,mb,,22.12
+0.6.6,Navigation,1,66303.14,mb,,22.12
+0.6.6,Navigation,1,66566.09,mb,,22.12
+0.6.6,Navigation,1,66829.71,mb,,22.12
+0.6.6,Navigation,1,67092.9,mb,,22.12
+0.6.6,Navigation,1,67357.08,mb,,22.12
+0.6.6,Navigation,1,67618.09,mb,,22.12
+0.6.6,Navigation,1,67879.71,mb,,22.12
+0.6.6,Navigation,1,68141.01,mb,,22.12
+0.6.6,Navigation,1,68406.6,mb,,22.12
+0.6.6,Navigation,1,68672.06,mb,,22.12
+0.6.6,Navigation,1,68815.8,page,0,
+0.6.6,Navigation,1,68838.25,page,10,
+0.6.6,Navigation,1,68936.5,mb,,22.12
+0.6.6,Navigation,1,69205.7,mb,,22.12
+0.6.6,Navigation,1,69471.5,mb,,22.12
+0.6.6,Navigation,1,69747.16,mb,,22.12
+0.6.6,Navigation,1,70013.83,mb,,22.12
+0.6.6,Navigation,1,70279.62,mb,,22.12
+0.6.6,Navigation,1,70547.08,mb,,22.12
+0.6.6,Navigation,1,70814.63,mb,,22.12
+0.6.6,Navigation,1,71085.04,mb,,22.12
+0.6.6,Navigation,1,71347.66,mb,,22.12
+0.6.6,Navigation,1,71610.56,mb,,22.12
+0.6.6,Navigation,1,71876.23,mb,,22.12
+0.6.6,Navigation,1,72134.28,mb,,22.12
+0.6.6,Navigation,1,72410.93,mb,,22.12
+0.6.6,Navigation,1,72670.72,mb,,22.12
+0.6.6,Navigation,1,72933.65,mb,,22.12
+0.6.6,Navigation,1,73198.9,mb,,22.12
+0.6.6,Navigation,1,73318.21,page,-1,
+0.6.6,Navigation,1,73465.66,mb,,22.12
+0.6.6,Navigation,1,73727.99,mb,,22.12
+0.6.6,Navigation,1,73992.39,mb,,22.12
+0.6.6,Navigation,1,74255.75,mb,,22.12
+0.6.6,Navigation,1,74519.01,mb,,22.12
+0.6.6,Navigation,1,74779.21,mb,,22.12
+0.6.6,Navigation,1,75041.09,mb,,22.12
+0.6.6,Navigation,1,75301.94,mb,,22.12
+0.6.6,Navigation,1,75563.89,mb,,22.12
+0.6.6,Navigation,1,75825.91,mb,,22.12
+0.6.6,Navigation,1,76089.02,mb,,22.12
+0.6.6,Navigation,1,76352.23,mb,,22.12
+0.6.6,Navigation,1,76411.66,page,0,
+0.6.6,Navigation,1,76433.2,page,10,
+0.6.6,Navigation,1,76628.21,mb,,22.12
+0.6.6,Navigation,1,76896.3,mb,,22.12
+0.6.6,Navigation,1,77167.13,mb,,22.12
+0.6.6,Navigation,1,77433.06,mb,,22.12
+0.6.6,Navigation,1,77702.88,mb,,22.12
+0.6.6,Navigation,1,77973.47,mb,,22.12
+0.6.6,Navigation,1,78241.3,mb,,22.12
+0.6.6,Navigation,1,78505.93,mb,,22.12
+0.6.6,Navigation,1,78780.22,mb,,22.12
+0.6.6,Navigation,1,79047.62,mb,,22.12
+0.6.6,Navigation,1,79318.31,mb,,22.12
+0.6.6,Navigation,1,79583.33,mb,,22.12
+0.6.6,Navigation,1,79862.97,mb,,22.12
+0.6.6,Navigation,1,80133.68,mb,,22.12
+0.6.6,Navigation,1,80412.95,mb,,22.12
+0.6.6,Navigation,1,80696.1,mb,,22.12
+0.6.6,Navigation,1,80905.21,page,-1,
+0.6.6,Navigation,1,80959.62,mb,,22.12
+0.6.6,Navigation,1,81229.26,mb,,22.12
+0.6.6,Navigation,1,81491.24,mb,,22.12
+0.6.6,Navigation,1,81758.56,mb,,22.12
+0.6.6,Navigation,1,82028.07,mb,,22.12
+0.6.6,Navigation,1,82297.93,mb,,22.12
+0.6.6,Navigation,1,82563.32,mb,,22.12
+0.6.6,Navigation,1,82826.02,mb,,22.12
+0.6.6,Navigation,1,83086.79,mb,,22.12
+0.6.6,Navigation,1,83349.79,mb,,22.12
+0.6.6,Navigation,1,83610.9,mb,,22.12
+0.6.6,Navigation,1,83872.54,mb,,22.12
+0.6.6,Navigation,1,83997.06,page,0,
+0.6.6,Navigation,1,84020.29,page,10,
+0.6.6,Navigation,1,84148.69,mb,,22.12
+0.6.6,Navigation,1,84411.12,mb,,22.12
+0.6.6,Navigation,1,84682.5,mb,,22.12
+0.6.6,Navigation,1,84949.16,mb,,22.12
+0.6.6,Navigation,1,85213.95,mb,,22.12
+0.6.6,Navigation,1,85482.04,mb,,22.12
+0.6.6,Navigation,1,85744.9,mb,,22.12
+0.6.6,Navigation,1,86020.85,mb,,22.12
+0.6.6,Navigation,1,86285.04,mb,,22.12
+0.6.6,Navigation,1,86552.72,mb,,22.12
+0.6.6,Navigation,1,86822.6,mb,,22.12
+0.6.6,Navigation,1,87088.18,mb,,22.12
+0.6.6,Navigation,1,87360.64,mb,,22.12
+0.6.6,Navigation,1,87625.24,mb,,22.12
+0.6.6,Navigation,1,87887.41,mb,,22.12
+0.6.6,Navigation,1,88147.22,mb,,22.12
+0.6.6,Navigation,1,88413.97,mb,,22.12
+0.6.6,Navigation,1,88472.04,page,-1,
+0.6.6,Navigation,1,88675.04,mb,,22.12
+0.6.6,Navigation,1,88936.6,mb,,22.12
+0.6.6,Navigation,1,89196.61,mb,,22.12
+0.6.6,Navigation,1,89459.75,mb,,22.12
+0.6.6,Navigation,1,89720.53,mb,,22.12
+0.6.6,Navigation,1,89980.98,mb,,22.12
+0.6.6,Navigation,1,90242.51,mb,,22.12
+0.6.6,Navigation,1,90502.77,mb,,22.12
+0.6.6,Navigation,1,90763.7,mb,,22.12
+0.6.6,Navigation,1,91025.44,mb,,22.12
+0.6.6,Navigation,1,91284.74,mb,,22.12
+0.6.6,Navigation,1,91550.04,mb,,22.12
+0.6.6,Navigation,1,91567.05,page,0,
+0.6.6,Navigation,1,91589.93,page,10,
+0.6.6,Navigation,1,91827.23,mb,,22.12
+0.6.6,Navigation,1,92094.88,mb,,22.12
+0.6.6,Navigation,1,92358.31,mb,,22.12
+0.6.6,Navigation,1,92628.17,mb,,22.12
+0.6.6,Navigation,1,92888.85,mb,,22.12
+0.6.6,Navigation,1,93156.65,mb,,22.12
+0.6.6,Navigation,1,93419.77,mb,,22.12
+0.6.6,Navigation,1,93683.75,mb,,22.12
+0.6.6,Navigation,1,93945.37,mb,,22.12
+0.6.6,Navigation,1,94204.21,mb,,22.12
+0.6.6,Navigation,1,94466.46,mb,,22.12
+0.6.6,Navigation,1,94730.43,mb,,22.12
+0.6.6,Navigation,1,94999.75,mb,,22.12
+0.6.6,Navigation,1,95261.96,mb,,22.12
+0.6.6,Navigation,1,95528.76,mb,,22.12
+0.6.6,Navigation,1,95789.94,mb,,22.12
+0.6.6,Navigation,1,96054.15,mb,,22.12
+0.6.6,One PDF,1,4.16,launch,,
+0.6.6,One PDF,1,15.28,mb,,1.2
+0.6.6,One PDF,1,89.42,page,0,
+0.6.6,One PDF,1,131.9,page,1,
+0.6.6,One PDF,1,293.44,mb,,11.59
+0.6.6,One PDF,1,569.9,mb,,11.59
+0.6.6,One PDF,1,837.37,mb,,11.59
+0.6.6,One PDF,1,1106.21,mb,,11.59
+0.6.6,One PDF,1,1370.74,mb,,11.59
+0.6.6,One PDF,1,1630.97,mb,,11.59
+0.6.6,One PDF,1,1899.5,mb,,11.59
+0.6.6,One PDF,1,2164.45,mb,,11.59
+0.6.6,One PDF,1,2426.32,mb,,11.59
+0.6.6,One PDF,1,2691.5,mb,,11.59
+0.6.6,One PDF,1,2960.68,mb,,11.59
+0.6.6,One PDF,1,3225.75,mb,,11.59
+0.6.6,One PDF,1,3487.28,mb,,11.59
+0.6.6,One PDF,1,3753.58,mb,,11.59
+0.6.6,One PDF,1,4018.36,mb,,11.59
+0.6.6,One PDF,1,4282.9,mb,,11.59
+0.6.6,One PDF,1,4547.7,mb,,11.59
+0.6.6,One PDF,1,4811.54,mb,,11.59
+0.6.6,One PDF,1,5073.54,mb,,11.59
+0.6.6,One PDF,1,5336.81,mb,,11.59
+0.6.6,One PDF,1,5596.15,mb,,11.59
+0.6.6,One PDF,2,3.01,launch,,
+0.6.6,One PDF,2,12.43,mb,,1.21
+0.6.6,One PDF,2,94.84,page,1,
+0.6.6,One PDF,2,275.95,mb,,11.21
+0.6.6,One PDF,2,540.15,mb,,11.21
+0.6.6,One PDF,2,802.46,mb,,11.21
+0.6.6,One PDF,2,1062.6,mb,,11.21
+0.6.6,One PDF,2,1331.65,mb,,11.21
+0.6.6,One PDF,2,1598.11,mb,,11.21
+0.6.6,One PDF,2,1865.2,mb,,11.21
+0.6.6,One PDF,2,2133.9,mb,,11.21
+0.6.6,One PDF,2,2395.85,mb,,11.21
+0.6.6,One PDF,2,2656.09,mb,,11.21
+0.6.6,One PDF,2,2932.66,mb,,11.21
+0.6.6,One PDF,2,3198.02,mb,,11.21
+0.6.6,One PDF,2,3466.77,mb,,11.21
+0.6.6,One PDF,2,3729.81,mb,,11.21
+0.6.6,One PDF,2,3989.78,mb,,11.21
+0.6.6,One PDF,2,4254.39,mb,,11.21
+0.6.6,One PDF,2,4518.49,mb,,11.21
+0.6.6,One PDF,2,4787.41,mb,,11.21
+0.6.6,One PDF,2,5057.78,mb,,11.21
+0.6.6,One PDF,2,5319.59,mb,,11.21
+0.6.6,One PDF,2,5586.14,mb,,11.21
+0.6.6,One PDF,3,4.0,launch,,
+0.6.6,One PDF,3,13.46,mb,,1.27
+0.6.6,One PDF,3,94.83,page,1,
+0.6.6,One PDF,3,279.73,mb,,11.33
+0.6.6,One PDF,3,553.1,mb,,11.33
+0.6.6,One PDF,3,820.64,mb,,11.33
+0.6.6,One PDF,3,1082.73,mb,,11.33
+0.6.6,One PDF,3,1342.81,mb,,11.33
+0.6.6,One PDF,3,1605.77,mb,,11.33
+0.6.6,One PDF,3,1870.48,mb,,11.33
+0.6.6,One PDF,3,2133.42,mb,,11.33
+0.6.6,One PDF,3,2398.67,mb,,11.33
+0.6.6,One PDF,3,2660.71,mb,,11.33
+0.6.6,One PDF,3,2926.31,mb,,11.33
+0.6.6,One PDF,3,3200.55,mb,,11.33
+0.6.6,One PDF,3,3469.86,mb,,11.33
+0.6.6,One PDF,3,3736.93,mb,,11.33
+0.6.6,One PDF,3,4006.53,mb,,11.33
+0.6.6,One PDF,3,4269.58,mb,,11.33
+0.6.6,One PDF,3,4531.41,mb,,11.33
+0.6.6,One PDF,3,4792.45,mb,,11.33
+0.6.6,One PDF,3,5052.73,mb,,11.33
+0.6.6,One PDF,3,5317.76,mb,,11.33
+0.6.6,One PDF,3,5576.72,mb,,11.33
+0.6.6,One PDF,4,3.0,launch,,
+0.6.6,One PDF,4,13.17,mb,,1.26
+0.6.6,One PDF,4,95.28,page,1,
+0.6.6,One PDF,4,281.99,mb,,10.88
+0.6.6,One PDF,4,549.15,mb,,10.88
+0.6.6,One PDF,4,813.37,mb,,10.88
+0.6.6,One PDF,4,1078.59,mb,,10.88
+0.6.6,One PDF,4,1340.9,mb,,10.88
+0.6.6,One PDF,4,1615.22,mb,,10.88
+0.6.6,One PDF,4,1888.83,mb,,10.88
+0.6.6,One PDF,4,2148.37,mb,,10.88
+0.6.6,One PDF,4,2413.55,mb,,10.88
+0.6.6,One PDF,4,2675.42,mb,,10.88
+0.6.6,One PDF,4,2942.2,mb,,10.88
+0.6.6,One PDF,4,3209.37,mb,,10.88
+0.6.6,One PDF,4,3470.43,mb,,10.88
+0.6.6,One PDF,4,3733.91,mb,,10.88
+0.6.6,One PDF,4,4002.42,mb,,10.88
+0.6.6,One PDF,4,4271.4,mb,,10.88
+0.6.6,One PDF,4,4534.65,mb,,10.88
+0.6.6,One PDF,4,4798.72,mb,,10.88
+0.6.6,One PDF,4,5061.65,mb,,10.88
+0.6.6,One PDF,4,5328.09,mb,,10.88
+0.6.6,One PDF,4,5590.99,mb,,10.88
+0.6.6,One PDF,5,4.0,launch,,
+0.6.6,One PDF,5,15.0,mb,,1.28
+0.6.6,One PDF,5,96.14,page,1,
+0.6.6,One PDF,5,281.52,mb,,10.93
+0.6.6,One PDF,5,548.13,mb,,10.93
+0.6.6,One PDF,5,809.4,mb,,10.93
+0.6.6,One PDF,5,1074.02,mb,,10.93
+0.6.6,One PDF,5,1338.19,mb,,10.93
+0.6.6,One PDF,5,1605.54,mb,,10.93
+0.6.6,One PDF,5,1862.89,mb,,10.93
+0.6.6,One PDF,5,2122.63,mb,,10.93
+0.6.6,One PDF,5,2385.32,mb,,10.93
+0.6.6,One PDF,5,2648.9,mb,,10.93
+0.6.6,One PDF,5,2906.81,mb,,10.93
+0.6.6,One PDF,5,3164.74,mb,,10.93
+0.6.6,One PDF,5,3438.2,mb,,10.93
+0.6.6,One PDF,5,3703.12,mb,,10.93
+0.6.6,One PDF,5,3964.01,mb,,10.93
+0.6.6,One PDF,5,4221.31,mb,,10.93
+0.6.6,One PDF,5,4485.43,mb,,10.93
+0.6.6,One PDF,5,4746.96,mb,,10.93
+0.6.6,One PDF,5,5022.2,mb,,10.93
+0.6.6,One PDF,5,5286.35,mb,,10.93
+0.6.6,One PDF,5,5560.91,mb,,10.93
+0.6.6,Ten PDFs,1,276.07,launch,,
+0.6.6,Ten PDFs,1,286.07,mb,,0.22
+0.6.6,Ten PDFs,1,366.12,page,0,
+0.6.6,Ten PDFs,1,411.07,page,10,
+0.6.6,Ten PDFs,1,556.87,mb,,22.22
+0.6.6,Ten PDFs,1,830.9,mb,,14.09
+0.6.6,Ten PDFs,1,1106.48,mb,,14.09
+0.6.6,Ten PDFs,1,1376.73,mb,,14.09
+0.6.6,Ten PDFs,1,1639.27,mb,,14.09
+0.6.6,Ten PDFs,1,1905.24,mb,,14.09
+0.6.6,Ten PDFs,1,2174.55,mb,,14.09
+0.6.6,Ten PDFs,1,2435.39,mb,,14.09
+0.6.6,Ten PDFs,1,2711.68,mb,,14.09
+0.6.6,Ten PDFs,1,2973.66,mb,,14.09
+0.6.6,Ten PDFs,1,3250.87,mb,,14.09
+0.6.6,Ten PDFs,1,3514.26,mb,,14.09
+0.6.6,Ten PDFs,1,3781.53,mb,,14.09
+0.6.6,Ten PDFs,1,4043.38,mb,,14.09
+0.6.6,Ten PDFs,1,4303.95,mb,,14.09
+0.6.6,Ten PDFs,1,4569.45,mb,,14.09
+0.6.6,Ten PDFs,1,4838.3,mb,,14.09
+0.6.6,Ten PDFs,1,5103.6,mb,,14.09
+0.6.6,Ten PDFs,1,5375.47,mb,,14.09
+0.6.6,Ten PDFs,1,5652.81,mb,,14.09
+0.6.6,Ten PDFs,1,5913.55,mb,,14.09
+0.6.6,Ten PDFs,2,4.0,launch,,
+0.6.6,Ten PDFs,2,14.52,mb,,1.29
+0.6.6,Ten PDFs,2,97.42,page,0,
+0.6.6,Ten PDFs,2,120.94,page,10,
+0.6.6,Ten PDFs,2,285.69,mb,,22.2
+0.6.6,Ten PDFs,2,562.28,mb,,14.46
+0.6.6,Ten PDFs,2,834.36,mb,,14.46
+0.6.6,Ten PDFs,2,1106.31,mb,,14.46
+0.6.6,Ten PDFs,2,1380.06,mb,,14.46
+0.6.6,Ten PDFs,2,1653.61,mb,,14.46
+0.6.6,Ten PDFs,2,1932.36,mb,,14.46
+0.6.6,Ten PDFs,2,2201.86,mb,,14.46
+0.6.6,Ten PDFs,2,2471.6,mb,,14.46
+0.6.6,Ten PDFs,2,2738.0,mb,,14.46
+0.6.6,Ten PDFs,2,3004.12,mb,,14.46
+0.6.6,Ten PDFs,2,3270.15,mb,,14.46
+0.6.6,Ten PDFs,2,3537.45,mb,,14.46
+0.6.6,Ten PDFs,2,3802.36,mb,,14.46
+0.6.6,Ten PDFs,2,4062.84,mb,,14.46
+0.6.6,Ten PDFs,2,4323.93,mb,,14.46
+0.6.6,Ten PDFs,2,4586.56,mb,,14.46
+0.6.6,Ten PDFs,2,4853.74,mb,,14.46
+0.6.6,Ten PDFs,2,5121.52,mb,,14.46
+0.6.6,Ten PDFs,2,5388.07,mb,,14.46
+0.6.6,Ten PDFs,2,5651.45,mb,,14.46
+0.6.6,Ten PDFs,3,4.0,launch,,
+0.6.6,Ten PDFs,3,12.97,mb,,1.25
+0.6.6,Ten PDFs,3,91.74,page,0,
+0.6.6,Ten PDFs,3,114.25,page,10,
+0.6.6,Ten PDFs,3,290.76,mb,,22.68
+0.6.6,Ten PDFs,3,554.13,mb,,14.21
+0.6.6,Ten PDFs,3,818.72,mb,,14.21
+0.6.6,Ten PDFs,3,1084.96,mb,,14.21
+0.6.6,Ten PDFs,3,1345.5,mb,,14.21
+0.6.6,Ten PDFs,3,1607.24,mb,,14.21
+0.6.6,Ten PDFs,3,1867.88,mb,,14.21
+0.6.6,Ten PDFs,3,2144.47,mb,,14.21
+0.6.6,Ten PDFs,3,2402.58,mb,,14.21
+0.6.6,Ten PDFs,3,2677.99,mb,,14.21
+0.6.6,Ten PDFs,3,2936.81,mb,,14.21
+0.6.6,Ten PDFs,3,3212.08,mb,,14.21
+0.6.6,Ten PDFs,3,3470.82,mb,,14.21
+0.6.6,Ten PDFs,3,3728.91,mb,,14.21
+0.6.6,Ten PDFs,3,3992.58,mb,,14.21
+0.6.6,Ten PDFs,3,4253.73,mb,,14.21
+0.6.6,Ten PDFs,3,4517.24,mb,,14.21
+0.6.6,Ten PDFs,3,4791.94,mb,,14.21
+0.6.6,Ten PDFs,3,5049.6,mb,,14.21
+0.6.6,Ten PDFs,3,5324.78,mb,,14.21
+0.6.6,Ten PDFs,3,5585.59,mb,,14.21
+0.6.6,Ten PDFs,4,4.0,launch,,
+0.6.6,Ten PDFs,4,15.0,mb,,1.29
+0.6.6,Ten PDFs,4,94.07,page,0,
+0.6.6,Ten PDFs,4,116.46,page,10,
+0.6.6,Ten PDFs,4,284.94,mb,,19.76
+0.6.6,Ten PDFs,4,560.87,mb,,14.26
+0.6.6,Ten PDFs,4,834.39,mb,,14.26
+0.6.6,Ten PDFs,4,1094.14,mb,,14.26
+0.6.6,Ten PDFs,4,1354.49,mb,,14.26
+0.6.6,Ten PDFs,4,1618.62,mb,,14.26
+0.6.6,Ten PDFs,4,1884.42,mb,,14.26
+0.6.6,Ten PDFs,4,2148.51,mb,,14.26
+0.6.6,Ten PDFs,4,2412.75,mb,,14.26
+0.6.6,Ten PDFs,4,2673.92,mb,,14.26
+0.6.6,Ten PDFs,4,2950.29,mb,,14.26
+0.6.6,Ten PDFs,4,3222.57,mb,,14.26
+0.6.6,Ten PDFs,4,3484.39,mb,,14.26
+0.6.6,Ten PDFs,4,3745.72,mb,,14.26
+0.6.6,Ten PDFs,4,4008.13,mb,,14.26
+0.6.6,Ten PDFs,4,4268.01,mb,,14.26
+0.6.6,Ten PDFs,4,4533.52,mb,,14.26
+0.6.6,Ten PDFs,4,4796.02,mb,,14.26
+0.6.6,Ten PDFs,4,5072.4,mb,,14.26
+0.6.6,Ten PDFs,4,5335.04,mb,,14.26
+0.6.6,Ten PDFs,4,5597.42,mb,,14.26
+0.6.6,Ten PDFs,5,4.0,launch,,
+0.6.6,Ten PDFs,5,16.17,mb,,1.3
+0.6.6,Ten PDFs,5,93.58,page,0,
+0.6.6,Ten PDFs,5,139.77,page,10,
+0.6.6,Ten PDFs,5,288.48,mb,,20.65
+0.6.6,Ten PDFs,5,549.41,mb,,13.77
+0.6.6,Ten PDFs,5,821.66,mb,,13.77
+0.6.6,Ten PDFs,5,1083.94,mb,,13.77
+0.6.6,Ten PDFs,5,1345.78,mb,,13.77
+0.6.6,Ten PDFs,5,1613.95,mb,,13.77
+0.6.6,Ten PDFs,5,1876.01,mb,,13.77
+0.6.6,Ten PDFs,5,2148.71,mb,,13.77
+0.6.6,Ten PDFs,5,2410.42,mb,,13.77
+0.6.6,Ten PDFs,5,2671.95,mb,,13.77
+0.6.6,Ten PDFs,5,2937.31,mb,,13.77
+0.6.6,Ten PDFs,5,3198.25,mb,,13.77
+0.6.6,Ten PDFs,5,3460.82,mb,,13.77
+0.6.6,Ten PDFs,5,3721.93,mb,,13.77
+0.6.6,Ten PDFs,5,3981.97,mb,,13.77
+0.6.6,Ten PDFs,5,4241.56,mb,,13.77
+0.6.6,Ten PDFs,5,4513.37,mb,,13.77
+0.6.6,Ten PDFs,5,4789.36,mb,,13.77
+0.6.6,Ten PDFs,5,5054.22,mb,,13.77
+0.6.6,Ten PDFs,5,5313.85,mb,,13.77
+0.6.6,Ten PDFs,5,5581.63,mb,,13.77
+0.6.6,Initial launch outside alternating series,1,295.66,launch,,
+0.6.6,Initial launch outside alternating series,1,305.09,mb,,0.8
+0.6.6,Initial launch outside alternating series,1,400.22,page,1,
+0.6.6,Initial launch outside alternating series,1,571.55,mb,,11.16
+0.6.6,Initial launch outside alternating series,1,837.77,mb,,11.16
+0.6.6,Initial launch outside alternating series,1,1102.93,mb,,11.16
+0.6.6,Initial launch outside alternating series,1,1369.62,mb,,11.16
+0.6.6,Initial launch outside alternating series,1,1633.16,mb,,11.16
+0.6.6,Initial launch outside alternating series,1,1906.82,mb,,11.16
+0.6.6,Initial launch outside alternating series,1,2182.96,mb,,11.16
+0.6.6,Initial launch outside alternating series,1,2448.98,mb,,11.16
+0.6.6,Initial launch outside alternating series,1,2722.05,mb,,11.16
+0.6.6,Initial launch outside alternating series,1,2987.72,mb,,11.16
+0.6.6,Initial launch outside alternating series,1,3258.48,mb,,11.16
+0.6.6,Initial launch outside alternating series,1,3518.83,mb,,11.16
+0.6.6,Initial launch outside alternating series,1,3783.06,mb,,11.16
+0.6.6,Initial launch outside alternating series,1,4048.17,mb,,11.16
+0.6.6,Initial launch outside alternating series,1,4309.16,mb,,11.16
+0.6.6,Initial launch outside alternating series,1,4577.66,mb,,11.16
+0.6.6,Initial launch outside alternating series,1,4846.75,mb,,11.16
+0.6.6,Initial launch outside alternating series,1,5117.9,mb,,11.16
+0.6.6,Initial launch outside alternating series,1,5382.99,mb,,11.16
+0.6.6,Initial launch outside alternating series,1,5650.25,mb,,11.16
+0.6.6,Initial launch outside alternating series,1,5912.99,mb,,11.16

@@ -1,0 +1,61 @@
+﻿Task,Reader,Switch number,Time (ms)
+Switch tabs,Reader · 2.2.4 preview,1,40.32
+Switch tabs,Reader · 2.2.4 preview,2,43.07
+Switch tabs,Reader · 2.2.4 preview,3,42.42
+Switch tabs,Reader · 2.2.4 preview,4,43.2
+Switch tabs,Reader · 2.2.4 preview,5,52.71
+Switch tabs,Reader · 2.2.4 preview,6,40.43
+Switch tabs,Reader · 2.2.4 preview,7,30.48
+Switch tabs,Reader · 2.2.4 preview,8,47.42
+Switch tabs,Reader · 2.2.4 preview,9,50.67
+Switch tabs,Reader · 2.2.4 preview,10,54.78
+Switch tabs,Reader · Rust 0.6.5,1,39.68
+Switch tabs,Reader · Rust 0.6.5,2,26.19
+Switch tabs,Reader · Rust 0.6.5,3,35.77
+Switch tabs,Reader · Rust 0.6.5,4,45.69
+Switch tabs,Reader · Rust 0.6.5,5,50.86
+Switch tabs,Reader · Rust 0.6.5,6,39.22
+Switch tabs,Reader · Rust 0.6.5,7,48.9
+Switch tabs,Reader · Rust 0.6.5,8,37.07
+Switch tabs,Reader · Rust 0.6.5,9,51.81
+Switch tabs,Reader · Rust 0.6.5,10,54.96
+Switch tabs,Reader · Rust 0.6.6,1,42.8
+Switch tabs,Reader · Rust 0.6.6,2,28.43
+Switch tabs,Reader · Rust 0.6.6,3,35.26
+Switch tabs,Reader · Rust 0.6.6,4,28.24
+Switch tabs,Reader · Rust 0.6.6,5,43.25
+Switch tabs,Reader · Rust 0.6.6,6,31.6
+Switch tabs,Reader · Rust 0.6.6,7,34.85
+Switch tabs,Reader · Rust 0.6.6,8,39.67
+Switch tabs,Reader · Rust 0.6.6,9,42.69
+Switch tabs,Reader · Rust 0.6.6,10,36.62
+Switch after edits,Reader · 2.2.4 preview,1,71.44
+Switch after edits,Reader · 2.2.4 preview,2,51.11
+Switch after edits,Reader · 2.2.4 preview,3,52.14
+Switch after edits,Reader · 2.2.4 preview,4,52.84
+Switch after edits,Reader · 2.2.4 preview,5,52.61
+Switch after edits,Reader · 2.2.4 preview,6,54.02
+Switch after edits,Reader · 2.2.4 preview,7,31.68
+Switch after edits,Reader · 2.2.4 preview,8,55.74
+Switch after edits,Reader · 2.2.4 preview,9,31.68
+Switch after edits,Reader · 2.2.4 preview,10,32.92
+Switch after edits,Reader · Rust 0.6.5,1,42.35
+Switch after edits,Reader · Rust 0.6.5,2,42.59
+Switch after edits,Reader · Rust 0.6.5,3,46.59
+Switch after edits,Reader · Rust 0.6.5,4,54.35
+Switch after edits,Reader · Rust 0.6.5,5,51.7
+Switch after edits,Reader · Rust 0.6.5,6,42.35
+Switch after edits,Reader · Rust 0.6.5,7,37.83
+Switch after edits,Reader · Rust 0.6.5,8,42.96
+Switch after edits,Reader · Rust 0.6.5,9,34.05
+Switch after edits,Reader · Rust 0.6.5,10,54.32
+Switch after edits,Reader · Rust 0.6.6,1,37.66
+Switch after edits,Reader · Rust 0.6.6,2,37.75
+Switch after edits,Reader · Rust 0.6.6,3,40.06
+Switch after edits,Reader · Rust 0.6.6,4,36.08
+Switch after edits,Reader · Rust 0.6.6,5,47.23
+Switch after edits,Reader · Rust 0.6.6,6,48.05
+Switch after edits,Reader · Rust 0.6.6,7,37.96
+Switch after edits,Reader · Rust 0.6.6,8,35.96
+Switch after edits,Reader · Rust 0.6.6,9,37.73
+Switch after edits,Reader · Rust 0.6.6,10,38.64

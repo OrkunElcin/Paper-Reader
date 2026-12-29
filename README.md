@@ -78,7 +78,7 @@ Both Rust versions ran on the same Windows PC. The older 2.2.4 preview figures a
 
 ![Private working set](media/rust-066/memory.svg)
 
-[Full report](benchmarks/windows-rust-066.md) · [Measurements](benchmarks/windows-rust-066.csv) · [Five runs](benchmarks/windows-rust-066-runs.csv) · [Tab switches](benchmarks/windows-rust-066-switches.csv) · [Raw samples](benchmarks/windows-rust-066-samples.csv) · [Paid editor comparison](benchmarks/windows-rust-065.md)
+[Full report](benchmarks/windows-rust-066.md) · [Measurements](benchmarks/windows-rust-066.csv) · [Five runs](benchmarks/windows-rust-066-runs.csv) · [Tab switches](benchmarks/windows-rust-066-switches.csv) · [Raw samples](benchmarks/windows-rust-066-samples.csv) · [Paid editor comparison](benchmarks/windows-rust-066.md#historical-paid-editor-comparison)
 
 ## Try it with a paper
 

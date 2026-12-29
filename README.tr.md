@@ -78,7 +78,7 @@ Pencere üç saniye küçültüldükten sonra düzenlenen sayfa Rust 0.6.6’da 
 
 ![Uygulamaya özel fiziksel bellek](media/rust-066/memory.svg)
 
-[Ayrıntılı rapor](benchmarks/windows-rust-066.tr.md) · [Ölçümler](benchmarks/windows-rust-066.csv) · [Beşer deneme](benchmarks/windows-rust-066-runs.csv) · [Sekme geçişleri](benchmarks/windows-rust-066-switches.csv) · [Ham örnekler](benchmarks/windows-rust-066-samples.csv) · [Ücretli editör karşılaştırması](benchmarks/windows-rust-065.tr.md)
+[Ayrıntılı rapor](benchmarks/windows-rust-066.tr.md) · [Ölçümler](benchmarks/windows-rust-066.csv) · [Beşer deneme](benchmarks/windows-rust-066-runs.csv) · [Sekme geçişleri](benchmarks/windows-rust-066-switches.csv) · [Ham örnekler](benchmarks/windows-rust-066-samples.csv) · [Ücretli editör karşılaştırması](benchmarks/windows-rust-066.tr.md#ücretli-editörle-geçmiş-ölçümlere-dayalı-karşılaştırma)
 
 ## İlk belgeni aç
 

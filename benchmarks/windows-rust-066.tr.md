@@ -34,3 +34,15 @@ Her açılış senaryosu beş tur tekrarlandı. Her turda sürümlerin sırası 
 - Bir ısınma turundan sonra on Ctrl+Tab işleminin ortancası hesaplandı. Her sekmeye aynı 480 × 264 görsel sıkıştırılmamış bitmap olarak yapıştırıldı, kaydedilmedi. İkinci turda görseller ve yaklaşık üç saniye küçültme sonrası son görsel kontrol edildi.
 - Rust denemesinde Ctrl+Tab doğrudan test penceresinin giriş kuyruğuna gönderildi. Uygulama penceresinden sayfa işareti okundu. Geçmiş testlerin ön plan ve klavye otomasyonu farklıydı. Odak kaybı ücretli düzenleyicinin geçmiş açılış sürelerine dahildir. Özellikle küçük farklar tek başına hızlanma kanıtı değildir.
 - Bellek ölçümü ana süreç ve alt süreçlerin özel fiziksel belleğinin ortancasıdır. Yaklaşık 250 ms aralıklarla, açılış ve dönüşten 2–4 saniye sonra, geçişlerdeyse ilk komuttan son sayfaya kadar örneklendi. Paylaşılan sayfalar ve bağımsız güncelleyici hariç. Yapay zekâ çalıştırılmadı.
+
+## 15 saniye sonra
+
+Düzenleme yapılmamış on PDF ile yapılan ayrı denemede küçültülmüş pencerenin özel bellek ortancası 2–13. saniyelerde 11,28 MiB, 16–18. saniyelerde 6,43 MiB oldu. 18,5 saniye sonra aynı sayfa yeniden göründü. Bu deneme süre sınırını kontrol ediyor ve düzenlenmiş sekmelerle yapılan beş geri dönüşün dışında tutuldu.
+
+## Ücretli editörle geçmiş ölçümlere dayalı karşılaştırma
+
+Aşağıda yalnızca Rust 0.6.6 için yeni ölçümler kullanıldı. Ücretli editörün geçmiş açılış süreleri odaklanma gecikmesini de içeriyor. [Önceki yöntem](windows-224.md) · [Değerler](windows-rust-066-paid.csv)
+
+![Süre](../media/rust-066/time-paid.svg)
+
+![Bellek](../media/rust-066/memory-paid.svg)

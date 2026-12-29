@@ -34,3 +34,15 @@ For the launch comparison we alternated the order of the two builds over five ro
 - After one warm-up pass we measured the median of ten Ctrl+Tab switches, pasted the same 480 × 264 uncompressed bitmap into each tab without saving, and repeated the pass. We checked the image on every return and after restoring the window, minimized for about three seconds.
 - Rust received targeted Ctrl+Tab events through its window input queue. We sampled the page marker directly on its window. Historical tests used different foreground and keyboard automation. The paid editor’s historical launch times include focus delays. Small differences cannot establish a speedup on their own.
 - Memory is median private working set for the main process and its children. Samples were taken roughly every 250 ms, from two to four seconds after display on launch and restore, and from the first command through the last destination during each switch pass. Shared pages and the separate updater are excluded. No AI inference ran.
+
+## After 15 seconds
+
+In a separate check with ten unedited PDFs, median private memory during the longer minimize interval was 11.28 MiB between seconds 2 and 13, then 6.43 MiB between seconds 16 and 18. The same page came back after 18.5 seconds. This check exercises the timeout and is excluded from the five edited-tab restores.
+
+## Historical paid editor comparison
+
+Only the Rust 0.6.6 column uses these new measurements. The historical editor launch measurements include a focus delay. See the [earlier methodology](windows-224.md) and [values](windows-rust-066-paid.csv).
+
+![Time](../media/rust-066/time-paid.svg)
+
+![Memory](../media/rust-066/memory-paid.svg)

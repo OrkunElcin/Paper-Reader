@@ -7,13 +7,13 @@
 ## Kurulum paketleri
 
 <p align="center">
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.8/PaperReader-3.0.8-Windows-x64-Setup.exe"><img src="media/reader-windows.svg" width="32%" alt="Windows x64 kurulumu"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.10/PaperReader-3.0.10-Windows-x64-Setup.exe"><img src="media/reader-windows.svg" width="32%" alt="Windows x64 kurulumu"></a>
 <a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.7/PaperReader-3.0.7-Linux-x64.tar.gz"><img src="media/reader-archive.svg" width="32%" alt="Linux x64 kurulumu"></a>
 </p>
 
-**Paper Reader · Windows 3.0.8 / Linux 3.0.7** · [Kurulum ve doğrulama](GUIDE.md#downloads) · [Sürüm notları](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v3.0.8)
+**Paper Reader · Windows 3.0.10 / Linux 3.0.7** · [Kurulum ve doğrulama](GUIDE.md#downloads) · [Sürüm notları](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v3.0.10)
 
-Windows’ta şekil çizerken ve silerken sayfa görünür kalır. Yeni kaydetme penceresi seçtiğiniz temaya uyar. Linux x64 için glibc 2.35 veya üstü gerekir.
+Windows’ta Dosya Gezgini’nden açtığınız belgeler aynı pencerede sekmelere eklenir. Taranmış PDF’ler açılırken daha az bellek kullanılır. **OCR → Metni tanı** işlemi hızlandırır. Otomatik tanıma arka planda daha az bellek kullanır. Linux x64 için glibc 2.35 veya üstü gerekir.
 
 Windows kurulumu, yüklü uygulamalara **Paper Reader** kaydını ekler. Güncellemeden önce açık Paper Reader pencerelerini kapat. 2.2.6 yüklü kalabilir. Yerel Qwen model dosyası ayrıca indirilir.
 

@@ -8,7 +8,7 @@
 
 | Paper Reader | Size | Verify |
 |:--|--:|:--|
-| [Windows x64 · 3.0.1](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.1/PaperReader-3.0.1-Windows-x64-Setup.exe) | 78.1 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.1/PaperReader-3.0.1-Windows-x64-Setup.exe.sha256) |
+| [Windows x64 · 3.0.2](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.2/PaperReader-3.0.2-Windows-x64-Setup.exe) | 78.2 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.2/PaperReader-3.0.2-Windows-x64-Setup.exe.sha256) |
 | [Linux x64 · 3.0.0](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.0/PaperReader-3.0.0-Linux-x64.tar.gz) | 99.7 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.0/PaperReader-3.0.0-Linux-x64.tar.gz.sha256) |
 
 These packages are unsigned. Check the SHA-256 value against the matching file. GitHub’s automatic source archives contain the public website. The application source is private.
@@ -21,11 +21,11 @@ Save your edits, close Paper Reader and run the setup file. You can keep 2.2.6 i
 
 **Türkçe** · Düzenlemelerini kaydet, açık Paper Reader pencerelerini kapat ve kurulum dosyasını çalıştır. İki kayıt varsa kaldırmadan önce sürüm numarasına bak. Windows Ayarlar → Uygulamalar → Yüklü uygulamalar bölümünden **Paper Reader** adıyla kaldırabilirsin.
 
-**Windows 3.0.1** · Choose a writable installation folder such as D:\Paper Reader. ReaderData inside that folder stores Qwen models, downloaded CUDA components, local settings and app caches. With Local Qwen enabled, setup copies verified models from the old Windows profile and leaves the originals in place. Allow enough space for the copy. Install other models from Help → Local models. Uninstall keeps ReaderData. Windows retains its own shortcuts, credentials and installer records.
+**Windows 3.0.2** · Close Paper Reader and select a new folder, an existing empty folder or your current Paper Reader installation. For example, use `D:\PROGRAMLAR\Paper Reader`. ReaderData holds new models, settings and caches. With Local Qwen enabled, setup checks supported models in the current and previous installations, Review Research Studio, RRS_GGUF_DIR and the legacy user profile. It verifies the files and saves their paths. If none are usable, setup downloads one model (up to 2.75 GB). Keep shared files in place. If a model moves, run setup again. Compatible CUDA packs are probed before downloading. Matching engine files can share disk space using hard links on the same volume. Uninstall keeps ReaderData. Windows maintains shortcuts, credentials and installer records.
 
 Open **AI → Qwen GPU** to compare the adapters Windows sees with the devices available to llama.cpp. On a laptop, a discrete card may be available even when Intel drives the screen. CUDA requires a supported NVIDIA card and driver. AMD uses Vulkan. If a GPU is missing, check the power mode and graphics drivers, then rerun setup with GPU support enabled.
 
-**Windows 3.0.1 Türkçe** · D:\Paper Reader gibi yazma izniniz olan bir klasör seçin. Qwen modelleri, indirilen CUDA bileşenleri, yerel ayarlar ve önbellek bu klasörün içindeki ReaderData altında tutulur. Yerel Qwen seçiliyse kurulum eski profildeki doğrulanmış modelleri kopyalar ve asıllarını korur. Kopya için yeterli boş alan bırakın. Diğer modelleri Yardım → Yerel modeller ile indirebilirsiniz. Kaldırma işlemi ReaderData’yı korur. Windows kısayolları, kimlik bilgileri ve kurulum kayıtları kullanıcı hesabında kalır.
+**Windows 3.0.2 Türkçe** · Paper Reader’ı kapatın. Yeni bir yol, önceden oluşturduğunuz boş klasör veya mevcut Paper Reader kurulumunu seçin. Örneğin `D:\PROGRAMLAR\Paper Reader` kullanılabilir. Yeni modeller, ayarlar ve önbellek ReaderData altında tutulur. Yerel Qwen seçiliyse kurucu mevcut ve önceki Reader kurulumlarını, Review Research Studio’yu, RRS_GGUF_DIR yolunu ve eski kullanıcı klasörünü kontrol eder. Doğrulanmış modellerin yollarını kaydeder. Uyumlu model bulunamazsa tek model indirir (en fazla 2,75 GB). Ortak dosyaları koruyun. Modeli taşırsanız kurulumu yeniden çalıştırın. Kurucu indirmeden önce uyumlu CUDA paketlerini sınar. Aynı birimdeki eşleşen motor dosyaları sabit bağlantıyla tek kopya olarak kullanılabilir. Kaldırma işlemi ReaderData’yı korur. Windows kısayolları, kimlik bilgileri ve kurulum kayıtları kullanıcı hesabında kalır.
 
 **Yapay Zekâ → Qwen GPU** bölümünde Windows’un gördüğü kartlar ile llama.cpp’nin kullanabildiği aygıtlar ayrı listelenir. Uyumlu NVIDIA kartlar CUDA, AMD kartlar Vulkan kullanabilir. Eksik kart varsa güç modunu ve ekran kartı sürücülerini kontrol edin, kurulumu GPU desteğiyle yeniden çalıştırın.
 
@@ -47,7 +47,7 @@ The remaining notes describe the previous desktop releases. Their setup screens 
 
 ## Installation for previous versions
 
-Windows can use CUDA on supported NVIDIA systems or Vulkan on compatible GPUs, including AMD and Intel Arc. Setup can download the matching CUDA components. CPU fallback is available. Install a Qwen model separately through setup or settings. To share the model, run both apps under the same Windows account and select the same GGUF file. Compatible requests with up to 8,192 tokens of context run one at a time. Loading the model after an idle period can add time. On Linux 2.2.1, the local Qwen3.5 4B engine runs on the CPU.
+Windows can use CUDA on supported NVIDIA systems or Vulkan on compatible GPUs, including AMD and Intel Arc. Setup can download the matching CUDA components. CPU fallback is available. Use Local Qwen in setup or Help → Local models. Run both apps under the same Windows account to share a supported GGUF file. Compatible requests with up to 8,192 tokens of context run one at a time. Loading the model after an idle period can add time. On Linux 2.2.1, the local Qwen3.5 4B engine runs on the CPU.
 
 Windows 2.2.6 shares both Qwen timers with Review Research Studio 3.0.4. Open **Settings** to change them. By default, Qwen sleeps after 45 seconds of inactivity if memory is low and closes after 300 seconds of inactivity.
 

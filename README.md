@@ -7,11 +7,13 @@
 ## Download
 
 <p align="center">
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.16/PaperReader-3.0.16-Windows-x64-Setup.exe"><img src="media/reader-windows.svg" width="32%" alt="Windows x64 setup"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.18/PaperReader-3.0.18-Windows-x64-Setup.exe"><img src="media/reader-windows.svg" width="32%" alt="Windows x64 setup"></a>
 <a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.16/PaperReader-3.0.16-Linux-x64.tar.gz"><img src="media/reader-archive.svg" width="32%" alt="Linux x64 installer"></a>
 </p>
 
-**Paper Reader · 3.0.16 · Windows & Linux** · [Install and verify](GUIDE.md#downloads) · [Release notes](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v3.0.16)
+**Paper Reader** · [Windows 3.0.18](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v3.0.18) · [Linux 3.0.16](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v3.0.16) · [Install and verify](GUIDE.md#downloads)
+
+**New on Windows** · Text and figures are clearer on 1080p displays. In chat, **Ctrl+A** selects your draft. Local Qwen chat finds more relevant passages for questions about materials and methods and keeps completed answers visible.
 
 **File → Info** shows the current page size, page count and available document properties. **Open file location** opens the folder containing a saved PDF.
 

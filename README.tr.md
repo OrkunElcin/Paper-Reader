@@ -7,13 +7,13 @@
 ## Kurulum paketleri
 
 <p align="center">
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.18/PaperReader-3.0.18-Windows-x64-Setup.exe"><img src="media/reader-windows.svg" width="32%" alt="Windows x64 kurulumu"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.19/PaperReader-3.0.19-Windows-x64-Setup.exe"><img src="media/reader-windows.svg" width="32%" alt="Windows x64 kurulumu"></a>
 <a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.16/PaperReader-3.0.16-Linux-x64.tar.gz"><img src="media/reader-archive.svg" width="32%" alt="Linux x64 kurulumu"></a>
 </p>
 
-**Paper Reader** · [Windows 3.0.18](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v3.0.18) · [Linux 3.0.16](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v3.0.16) · [Kurulum ve doğrulama](GUIDE.md#downloads)
+**Paper Reader** · [Windows 3.0.19](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v3.0.19) · [Linux 3.0.16](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v3.0.16) · [Kurulum ve doğrulama](GUIDE.md#downloads)
 
-**Windows’taki yenilikler** · Yazılar ve şekiller 1080p ekranlarda daha net görünüyor. Sohbet kutusunda **Ctrl+A** yazdığınız metnin tamamını seçiyor. Yerel Qwen sohbeti, malzeme ve yöntem sorularında ilgili bölümleri daha iyi buluyor ve tamamlanan yanıtları ekranda tutuyor.
+**Windows’taki yenilikler** · Sohbette yeşil kaynak bağlantısına tıklayınca PDF’de ilgili sayfa açılıyor. Eşleşen cümleler sarıyla vurgulanıyor. **Esc** ile kaldırabileceğiniz bu geçici vurgu PDF’yi değiştirmiyor. Yerel Qwen, yöntemler, literatürdeki eksikler ve çalışmanın sınırlılıklarıyla ilgili sorular için kaynakları sıralıyor.
 
 **Dosya → Bilgi** bölümünde geçerli sayfanın boyutunu, sayfa sayısını ve belgedeki diğer bilgileri görebilirsiniz. **Dosya konumunu aç** ile kayıtlı PDF’nin klasörüne gidebilirsiniz.
 

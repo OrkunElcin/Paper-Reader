@@ -7,17 +7,19 @@
 ## Kurulum paketleri
 
 <p align="center">
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.23/PaperReader-3.0.23-Windows-x64-Setup.exe"><img src="media/reader-windows.svg" width="32%" alt="Windows x64 kurulumu"></a>
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.21/PaperReader-3.0.21-Linux-x64.tar.gz"><img src="media/reader-archive.svg" width="32%" alt="Linux x64 kurulumu"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.24/PaperReader-3.0.24-Windows-x64-Setup.exe"><img src="media/reader-windows.svg" width="32%" alt="Windows x64 kurulumu"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.24/PaperReader-3.0.24-Linux-x64.tar.gz"><img src="media/reader-archive.svg" width="32%" alt="Linux x64 kurulumu"></a>
 </p>
 
-**Paper Reader** · [Windows 3.0.23 · Vision](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.23/PaperReader-3.0.23-Windows-x64-Setup.exe) · [Linux 3.0.21](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v3.0.21) · [Kurulum ve doğrulama](GUIDE.md#downloads)
+**Paper Reader** · [Windows 3.0.24 · Vision](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.24/PaperReader-3.0.24-Windows-x64-Setup.exe) · [Linux 3.0.24](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v3.0.24) · [Kurulum ve doğrulama](GUIDE.md#downloads)
 
 Windows kurucusu (77,7 MB), yerel Qwen 3.5 4B için gereken Vision bileşenini (672 MB) yalnızca eksikse veya doğrulanamazsa indirir.
 
 **Linux x64** · Arşivi açın ve klasöründe `bash install.sh` çalıştırın. Yerel Qwen’i de kurmak için `bash install.sh --model` kullanın. Vision için Qwen 3.5 4B ve otomatik yerel motor gerekir.
 
-**Windows’taki yenilikler** · Sohbette yeşil kaynak bağlantısına tıklayınca PDF’de ilgili sayfa açılıyor. Eşleşen cümleler sarıyla vurgulanıyor. **Esc** ile kaldırabileceğiniz bu geçici vurgu PDF’yi değiştirmiyor. Yerel Qwen’e Paper Reader’ın seçtiği kısa pasajlar gidiyor ve çoğu soru tek istekte yanıtlanıyor. Sayılar, birimler ve artış ya da azalış yönü kaynakla karşılaştırılıyor.
+**Windows ve Linux’ta bulut sohbeti** · Özet veya yanıttaki yeşil kaynağa tıklayınca PDF’de ilgili sayfa açılır. Eşleşen cümle geçici olarak sarıyla vurgulanır. PDF değişmez. [Linux’ta ChatGPT kullanımı](GUIDE.md#linux-x64)
+
+**Windows** · Yerel Qwen’e Paper Reader’ın seçtiği kısa pasajlar gidiyor ve çoğu soru tek istekte yanıtlanıyor. Sayılar, birimler ve artış ya da azalış yönü kaynakla karşılaştırılıyor.
 
 **Dosya → Bilgi** bölümünde geçerli sayfanın boyutunu, sayfa sayısını ve belgedeki diğer bilgileri görebilirsiniz. **Dosya konumunu aç** ile kayıtlı PDF’nin klasörüne gidebilirsiniz.
 

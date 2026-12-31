@@ -9,7 +9,7 @@
 | Paper Reader | Size | Verify |
 |:--|--:|:--|
 | [Windows x64 · 3.0.21 · Vision](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.21/PaperReader-3.0.21-Windows-x64-Setup.exe) | 77.1 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.21/PaperReader-3.0.21-Windows-x64-Setup.exe.sha256) |
-| [Linux x64 · 3.0.16](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.16/PaperReader-3.0.16-Linux-x64.tar.gz) | 100.1 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.16/PaperReader-3.0.16-Linux-x64.tar.gz.sha256) |
+| [Linux x64 · 3.0.21](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.21/PaperReader-3.0.21-Linux-x64.tar.gz) | 100.1 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.21/PaperReader-3.0.21-Linux-x64.tar.gz.sha256) |
 
 These packages are unsigned. Check the SHA-256 value against the matching file. GitHub’s automatic source archives contain the public website. The application source is private.
 
@@ -79,9 +79,9 @@ In-app updates require internet access, `curl`, `tar` and Bash. If GitHub cannot
 
 ### First installation or manual upgrade
 
-Extract the archive for your processor, open a terminal inside its folder and run `bash install.sh`. To download local Qwen weights as well, run `bash install.sh --model`. The model download may be several gigabytes. The installer runs under your account.
+Extract the archive for your processor, open a terminal inside its folder and run `bash install.sh`. To download local Qwen weights as well, run `bash install.sh --model`. With Qwen 3.5 4B, setup also verifies or downloads the 672 MB Vision adapter. Choose the automatic local engine for numbered figures and equations. Check the interpretation against the PDF. The 2B model is text-only. The installer runs under your account.
 
-**Türkçe** · İşlemcine uygun arşivi aç. Çıkan klasörde terminalden `bash install.sh` çalıştır. Yerel Qwen modelini de indirmek için `bash install.sh --model` kullan. Model indirmesi birkaç GB olabilir.
+**Türkçe** · İşlemcine uygun arşivi aç. Çıkan klasörde terminalden `bash install.sh` çalıştır. Yerel Qwen modelini de indirmek için `bash install.sh --model` kullan. Qwen 3.5 4B kullanılıyorsa kurucu 672 MB Vision bileşenini de doğrular ve gerekirse indirir. Numaralı şekil ve denklemler için otomatik yerel motoru seçin. Görsel yorumlarını PDF ile karşılaştırın. 2B model yalnızca metin içindir.
 
 Linux x64 was built and tested on Ubuntu 24.04. The main executable requires glibc 2.35 or later. X11 desktops need libxkbcommon-x11-0. The launcher is `~/.local/bin/paper-reader`. The keyboard shortcut helper is `~/.local/bin/paper-reader-selection`.
 

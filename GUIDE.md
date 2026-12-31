@@ -8,8 +8,7 @@
 
 | Paper Reader | Size | Verify |
 |:--|--:|:--|
-| [Windows x64 · 3.0.21](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.21/PaperReader-3.0.21-Windows-x64-Setup.exe) | 77.1 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.21/PaperReader-3.0.21-Windows-x64-Setup.exe.sha256) |
-| [Windows x64 · 3.0.21 with figure reading](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.21/PaperReader-3.0.21-Windows-x64-Vision-Setup.exe) | 782.6 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.21/PaperReader-3.0.21-Windows-x64-Vision-Setup.exe.sha256) |
+| [Windows x64 · 3.0.21 · Vision](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.21/PaperReader-3.0.21-Windows-x64-Vision-Setup.exe) | 782.6 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.21/PaperReader-3.0.21-Windows-x64-Vision-Setup.exe.sha256) |
 | [Linux x64 · 3.0.16](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.16/PaperReader-3.0.16-Linux-x64.tar.gz) | 100.1 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.16/PaperReader-3.0.16-Linux-x64.tar.gz.sha256) |
 
 These packages are unsigned. Check the SHA-256 value against the matching file. GitHub’s automatic source archives contain the public website. The application source is private.

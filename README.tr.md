@@ -7,13 +7,15 @@
 ## Kurulum paketleri
 
 <p align="center">
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.24/PaperReader-3.0.24-Windows-x64-Setup.exe"><img src="media/reader-windows.svg" width="32%" alt="Windows x64 kurulumu"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.28/PaperReader-3.0.28-Windows-x64-Setup.exe"><img src="media/reader-windows.svg" width="32%" alt="Windows x64 kurulumu"></a>
 <a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.24/PaperReader-3.0.24-Linux-x64.tar.gz"><img src="media/reader-archive.svg" width="32%" alt="Linux x64 kurulumu"></a>
 </p>
 
-**Paper Reader** · [Windows 3.0.24 · Vision](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.24/PaperReader-3.0.24-Windows-x64-Setup.exe) · [Linux 3.0.24](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v3.0.24) · [Kurulum ve doğrulama](GUIDE.md#downloads)
+**Paper Reader** · [Windows 3.0.28 · Vision](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.28/PaperReader-3.0.28-Windows-x64-Setup.exe) · [Linux 3.0.24](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v3.0.24) · [Kurulum ve doğrulama](GUIDE.md#downloads)
 
-Windows kurucusu (77,7 MB), yerel Qwen 3.5 4B için gereken Vision bileşenini (672 MB) yalnızca eksikse veya doğrulanamazsa indirir.
+Windows kurucusu (77,8 MB), yerel Qwen 3.5 4B için gereken Vision bileşenini (672 MB) yalnızca eksikse veya doğrulanamazsa indirir.
+
+**Windows · Dosya → Yazdır** ekranında seçtiğiniz sayfaları önizleyebilirsiniz. **Özel** alanına sayfa aralığını yazıp bu sayfaları yazdırabilir veya [PDF olarak kaydedebilirsiniz](GUIDE.md#printing-and-saving-selected-pages-on-windows).
 
 **Linux x64** · Arşivi açın ve klasöründe `bash install.sh` çalıştırın. Yerel Qwen’i de kurmak için `bash install.sh --model` kullanın. Vision için Qwen 3.5 4B ve otomatik yerel motor gerekir.
 

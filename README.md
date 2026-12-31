@@ -7,13 +7,13 @@
 ## Download
 
 <p align="center">
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.19/PaperReader-3.0.19-Windows-x64-Setup.exe"><img src="media/reader-windows.svg" width="32%" alt="Windows x64 setup"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.21/PaperReader-3.0.21-Windows-x64-Setup.exe"><img src="media/reader-windows.svg" width="32%" alt="Windows x64 setup"></a>
 <a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.16/PaperReader-3.0.16-Linux-x64.tar.gz"><img src="media/reader-archive.svg" width="32%" alt="Linux x64 installer"></a>
 </p>
 
-**Paper Reader** · [Windows 3.0.19](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v3.0.19) · [Linux 3.0.16](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v3.0.16) · [Install and verify](GUIDE.md#downloads)
+**Paper Reader** · [Windows 3.0.21](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v3.0.21) · [Linux 3.0.16](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v3.0.16) · [Install and verify](GUIDE.md#downloads)
 
-**New on Windows** · Click a green reference in chat to jump to the source page. Paper Reader highlights matching sentences in yellow. Press **Esc** to clear the temporary highlight. Your PDF stays unchanged. Local Qwen now ranks passages for questions about methods, research gaps and limitations.
+**New on Windows** · Click a green reference in chat to jump to the source page. Paper Reader highlights matching sentences in yellow. Press **Esc** to clear the temporary highlight. Your PDF stays unchanged. Local Qwen receives a short set of passages picked by Paper Reader and answers most questions in one request. Numbers, units and the direction of a change are compared with the source.
 
 **File → Info** shows the current page size, page count and available document properties. **Open file location** opens the folder containing a saved PDF.
 

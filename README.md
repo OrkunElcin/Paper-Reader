@@ -7,13 +7,13 @@
 ## Download
 
 <p align="center">
-<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.21/PaperReader-3.0.21-Windows-x64-Setup.exe"><img src="media/reader-windows.svg" width="32%" alt="Windows x64 setup"></a>
+<a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.23/PaperReader-3.0.23-Windows-x64-Setup.exe"><img src="media/reader-windows.svg" width="32%" alt="Windows x64 setup"></a>
 <a href="https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.21/PaperReader-3.0.21-Linux-x64.tar.gz"><img src="media/reader-archive.svg" width="32%" alt="Linux x64 installer"></a>
 </p>
 
-**Paper Reader** · [Windows 3.0.21 · Vision](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.21/PaperReader-3.0.21-Windows-x64-Setup.exe) · [Linux 3.0.21](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v3.0.21) · [Install and verify](GUIDE.md#downloads)
+**Paper Reader** · [Windows 3.0.23 · Vision](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.23/PaperReader-3.0.23-Windows-x64-Setup.exe) · [Linux 3.0.21](https://github.com/OrkunElcin/Paper-Reader/releases/tag/v3.0.21) · [Install and verify](GUIDE.md#downloads)
 
-Windows setup (77.1 MB) downloads the Vision adapter (672 MB) only if needed for local Qwen 3.5 4B.
+Windows setup (77.7 MB) downloads the Vision adapter (672 MB) only if needed for local Qwen 3.5 4B.
 
 **Linux x64** · Extract the archive and run `bash install.sh` or `bash install.sh --model` to include local Qwen. Vision requires Qwen 3.5 4B and the automatic local engine.
 

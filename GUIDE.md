@@ -8,7 +8,7 @@
 
 | Paper Reader | Size | Verify |
 |:--|--:|:--|
-| [Windows x64 · 3.0.28 · Vision](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.28/PaperReader-3.0.28-Windows-x64-Setup.exe) | 77.8 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.28/PaperReader-3.0.28-Windows-x64-Setup.exe.sha256) |
+| [Windows x64 · 3.0.33 · Vision](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.33/PaperReader-3.0.33-Windows-x64-Setup.exe) | 78.0 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.33/PaperReader-3.0.33-Windows-x64-Setup.exe.sha256) |
 | [Linux x64 · 3.0.24](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.24/PaperReader-3.0.24-Linux-x64.tar.gz) | 100.2 MB | [SHA-256](https://github.com/OrkunElcin/Paper-Reader/releases/download/v3.0.24/PaperReader-3.0.24-Linux-x64.tar.gz.sha256) |
 
 These packages are unsigned. Check the SHA-256 value against the matching file. GitHub’s automatic source archives contain the public website. The application source is private.
@@ -43,6 +43,16 @@ Select an annotation and use **Ctrl+C**, **Ctrl+X** and **Ctrl+V** to copy, cut 
 
 Paper Reader içinde bir işaretlemeyi seçip **Ctrl+C**, **Ctrl+X** ve **Ctrl+V** ile kopyalayabilir, kesebilir ve yapıştırabilirsiniz.
 
+## Forms and digital signatures on Windows
+
+Click a fillable field to enter text. Use the formatting controls to set the font, size and color for that field. Save your changes before signing.
+
+Click an empty signature field or press **Ctrl+Shift+D**. Choose a Windows signing certificate, open a PFX/P12 file or use **Create ID** to make a self-signed personal ID. Recipients may need to verify a personal ID separately. Use **Configure style…** to preview the appearance. **Save signature** keeps the style for later. To sign the document, select a field and choose **Sign and save as…**. The original stays open.
+
+**Türkçe** · Yazmak için doldurulabilir bir alana tıklayın. Yazı tipini, boyutunu ve rengini her alan için ayrı ayarlayabilirsiniz. İmzalamadan önce değişikliklerinizi kaydedin.
+
+Boş imza alanına tıklayın veya **Ctrl+Shift+D** tuşlarına basın. Bir Windows sertifikası seçin, PFX/P12 dosyası açın veya **Kimlik oluştur** ile kendinden imzalı bir kişisel kimlik oluşturun. Alıcının bu kimliği ayrıca doğrulaması gerekebilir. **Stili düzenle…** ile önizlemeyi kontrol edin. **İmzayı kaydet** seçeneği görünümü daha sonra kullanmak üzere saklar. Belgeyi imzalamak için alanı seçip **İmzala ve kaydet…** düğmesine tıklayın. İmzalı PDF ayrı bir dosyaya kaydedilir ve özgün belge açık kalır.
+
 ## Printing and saving selected pages on Windows
 
 Press **Ctrl+P** and choose **All**, **Current** or **Custom**. For example, type `1-3, 5` to select four pages. Check the preview and thumbnails before printing. Use **Save as PDF** with **Original page size** to copy those pages directly from a PDF. Choose a printer for paper output or use **Ctrl+Shift+P** for the Windows dialog.
@@ -59,7 +69,7 @@ Save your edits, close Paper Reader and run the setup file. You can keep 2.2.6 i
 
 **Türkçe** · Düzenlemelerini kaydet, açık Paper Reader pencerelerini kapat ve kurulum dosyasını çalıştır. İki kayıt varsa kaldırmadan önce sürüm numarasına bak. Windows Ayarlar → Uygulamalar → Yüklü uygulamalar bölümünden **Paper Reader** adıyla kaldırabilirsin.
 
-**Windows 3.0.28** · Close Paper Reader and select a new folder, an existing empty folder or your current Paper Reader installation. For example, use `D:\PROGRAMLAR\Paper Reader`. ReaderData holds new models, settings and caches. With Local Qwen enabled, setup checks supported models in the current and previous installations, Review Research Studio, RRS_GGUF_DIR and the legacy user profile. It verifies the files and saves their paths. If none are usable, setup downloads one model (up to 2.75 GB). Keep shared files in place. If a model moves, run setup again. Compatible CUDA packs are probed before downloading. Matching engine files can share disk space using hard links on the same volume. Uninstall keeps ReaderData. Windows maintains shortcuts, credentials and installer records.
+**Windows 3.0.33** · Close Paper Reader and select a new folder, an existing empty folder or your current Paper Reader installation. For example, use `D:\PROGRAMLAR\Paper Reader`. ReaderData holds new models, settings and caches. With Local Qwen enabled, setup checks supported models in the current and previous installations, Review Research Studio, RRS_GGUF_DIR and the legacy user profile. It verifies the files and saves their paths. If none are usable, setup downloads one model (up to 2.75 GB). Keep shared files in place. If a model moves, run setup again. Compatible CUDA packs are probed before downloading. Matching engine files can share disk space using hard links on the same volume. Uninstall keeps ReaderData. Windows maintains shortcuts, credentials and installer records.
 
 Open **Help → Settings → Cloud AI** to choose a provider and model. For **ChatGPT account**, use an up-to-date Codex installation and choose **Reasoning effort** under Model. The list includes the levels the model supports, such as Low, Medium and High. **Model default** leaves the choice to Codex. Select **Save**. The chat model menu uses the same settings. **Disconnect** unlinks ChatGPT from Paper Reader and keeps Codex signed in. Gemini, Claude and DeepSeek share one OpenRouter connection. API keys entered in the app last for the current session.
 
@@ -67,7 +77,7 @@ Open **Help → Settings → Cloud AI** to choose a provider and model. For **Ch
 
 Open **AI → Qwen GPU** to compare the adapters Windows sees with the devices available to llama.cpp. On a laptop, a discrete card may be available even when Intel drives the screen. CUDA requires a supported NVIDIA card and driver. AMD uses Vulkan. If a GPU is missing, check the power mode and graphics drivers, then rerun setup with GPU support enabled.
 
-**Windows 3.0.28 Türkçe** · Paper Reader’ı kapatın. Yeni bir yol, önceden oluşturduğunuz boş klasör veya mevcut Paper Reader kurulumunu seçin. Örneğin `D:\PROGRAMLAR\Paper Reader` kullanılabilir. Yeni modeller, ayarlar ve önbellek ReaderData altında tutulur. Yerel Qwen seçiliyse kurucu mevcut ve önceki Reader kurulumlarını, Review Research Studio’yu, RRS_GGUF_DIR yolunu ve eski kullanıcı klasörünü kontrol eder. Doğrulanmış modellerin yollarını kaydeder. Uyumlu model bulunamazsa tek model indirir (en fazla 2,75 GB). Ortak dosyaları koruyun. Modeli taşırsanız kurulumu yeniden çalıştırın. Kurucu indirmeden önce uyumlu CUDA paketlerini sınar. Aynı birimdeki eşleşen motor dosyaları sabit bağlantıyla tek kopya olarak kullanılabilir. Kaldırma işlemi ReaderData’yı korur. Windows kısayolları, kimlik bilgileri ve kurulum kayıtları kullanıcı hesabında kalır.
+**Windows 3.0.33 Türkçe** · Paper Reader’ı kapatın. Yeni bir yol, önceden oluşturduğunuz boş klasör veya mevcut Paper Reader kurulumunu seçin. Örneğin `D:\PROGRAMLAR\Paper Reader` kullanılabilir. Yeni modeller, ayarlar ve önbellek ReaderData altında tutulur. Yerel Qwen seçiliyse kurucu mevcut ve önceki Reader kurulumlarını, Review Research Studio’yu, RRS_GGUF_DIR yolunu ve eski kullanıcı klasörünü kontrol eder. Doğrulanmış modellerin yollarını kaydeder. Uyumlu model bulunamazsa tek model indirir (en fazla 2,75 GB). Ortak dosyaları koruyun. Modeli taşırsanız kurulumu yeniden çalıştırın. Kurucu indirmeden önce uyumlu CUDA paketlerini sınar. Aynı birimdeki eşleşen motor dosyaları sabit bağlantıyla tek kopya olarak kullanılabilir. Kaldırma işlemi ReaderData’yı korur. Windows kısayolları, kimlik bilgileri ve kurulum kayıtları kullanıcı hesabında kalır.
 
 **Yardım → Ayarlar → Bulut AI** bölümünde sağlayıcıyı ve modeli seçin. **ChatGPT hesabı** için güncel Codex gerekir. Modelin altında **Düşünme düzeyi** alanında Düşük, Orta ve Yüksek gibi desteklenen seçenekler görünür. **Model varsayılanı** seçimi Codex’e bırakır. **Kaydet** ile onaylayın. Sohbetin model menüsü de aynı ayarları kullanır. **Bağlantıyı kes** yalnızca Paper Reader’ın ChatGPT bağlantısını keser. Gemini, Claude ve DeepSeek tek bir OpenRouter bağlantısını paylaşır. Uygulamaya girilen API anahtarları oturum sonuna kadar tutulur.
 
